@@ -52,7 +52,7 @@ final axis output value.
 
 ```
 LS: -4
-RS: -4
+RS: 4
 ```
 
 ## Output Curve
