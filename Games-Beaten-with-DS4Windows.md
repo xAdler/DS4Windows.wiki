@@ -7,6 +7,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Gex (KB controls)
 * .hack//G.U. Last Recode
 * Lego Star Wars: The Complete Saga
+* Narcissu 10th Anniversary (KB+M controls. RS mouse)
 * Rocksmith 2014
 * Turok (KB+M controls. Gyro mouse)
 * Warhammer 40000: Space Marine (KB+M controls. RS mouse)
