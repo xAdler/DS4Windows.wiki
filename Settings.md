@@ -104,3 +104,13 @@ Mouse sensitivity: 34
 ## Use DInput only
 
 When using a fully KB+M configuration in a profile, it would be better to enable **Use DInput only**. Otherwise, the setting should be disabled.
+
+# Steering Wheel
+
+Using the accelerometer built into the DS4, it is possible to play racing and other driving games by holding the DS4 so the lightbar is pointing up towards the ceiling and tilting the DS4 to each side like it were a steering wheel. Although it is possible, I do not think that it is better than the old standby method of using an analog stick for controlling steering. Settings have been found that get the experience pretty close though.
+
+```
+Sixaxis X Deadzone: 0.02
+Sixaxis X Anti-Deadzone: 0.35
+Sixaxis X Max Zone: 0.78
+```
