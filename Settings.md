@@ -107,7 +107,7 @@ When using a fully KB+M configuration in a profile, it would be better to enable
 
 # Steering Wheel
 
-Using the accelerometer built into the DS4, it is possible to play racing and other driving games by holding the DS4 so the lightbar is pointing up towards the ceiling and tilting the DS4 to each side like it were a steering wheel. Although it is possible, I do not think that it is better than the old standby method of using an analog stick for controlling steering. Settings have been found that get the experience pretty close though.
+Using the accelerometer built into the DS4, it is possible to play racing and other driving games by holding the DS4 so the lightbar is pointing up towards the ceiling and tilting the DS4 to each side like it were a steering wheel. Although it is possible, I do not think that it is better than the old standby method of using an analog stick for controlling steering. Settings have been found that get the experience pretty close though. These settings have been tested in the game DiRT Showdown.
 
 ```
 Sixaxis X Deadzone: 0.02
