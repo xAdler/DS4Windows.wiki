@@ -4,6 +4,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Assassin’s Creed 3: Tyranny of King Washington
 * Dead or Alive 5: Last Round
 * Dead Space
+* DiRT Showdown (Gyro stick / Steering Wheel)
 * Gex (KB controls)
 * .hack//G.U. Last Recode
 * Lego Star Wars: The Complete Saga
