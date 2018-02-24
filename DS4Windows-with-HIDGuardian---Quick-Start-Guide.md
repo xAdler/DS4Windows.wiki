@@ -1,7 +1,7 @@
 # **Get DS4Windows Up And Running Quickly**
 
 1.  Download and install the Windows Driver Kit from the Microsoft website.<br/>
-    Microsoft WDK: https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
+    https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
 
 On the Microsoft WDK site, skip over step 1, then download and install the WDK in step 2.  This will install a crucial program called devcon.exe
 
