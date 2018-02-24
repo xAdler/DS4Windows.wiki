@@ -10,7 +10,7 @@ On the Microsoft WDK site, skip over step 1, then download and install the WDK i
 
 3.  Open the folder you created in step 2, then right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
 
-4.  Install DS4Windows.  Minimum recommended version: v1.4.111. Recommended: latest
+4.  Install DS4Windows.  Minimum required version: v1.4.111. Recommended: latest
     DS4Windows Releases: https://github.com/Ryochan7/DS4Windows/releases
 
 5.  You can either update the registry with the list of devices to guard manually, through a pre-compiled .reg file, or via DS4Windows.  See next steps 5a to 5c - pick one only.
