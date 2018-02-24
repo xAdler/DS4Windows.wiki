@@ -3,7 +3,7 @@
 1.  Download and install the Windows Driver Kit from the Microsoft website.<br/>
     https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
 
-On the Microsoft WDK site, skip over step 1, then download and install the WDK in step 2.  This will install a crucial program called devcon.exe
+    On the Microsoft WDK site, skip over step 1, then download and install the WDK in step 2.  This will install a crucial program called devcon.exe
 
 2. Download the following file, and copy the contents to a folder of your choice:<br/>
     [HidGuardian Helper Files.zip](https://github.com/Ryochan7/DS4Windows/files/1753664/HidGuardian.Helper.Files.zip)
