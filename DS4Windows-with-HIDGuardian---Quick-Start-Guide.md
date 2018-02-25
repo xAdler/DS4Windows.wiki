@@ -1,4 +1,4 @@
-## **Get DS4Windows Up And Running With HIDGuardian Quickly**
+## **Get DS4Windows And HIDGuardian Up And Running Quickly**
 
 1.  Download and install the Windows Driver Kit from the Microsoft website.<br/>
     https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
