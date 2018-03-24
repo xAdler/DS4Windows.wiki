@@ -6,6 +6,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Dead Space
 * DiRT Showdown (Gyro stick / Steering Wheel)
 * Gex (KB controls)
+* Grand Theft Auto 4
 * .hack//G.U. Last Recode
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
