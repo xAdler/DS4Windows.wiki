@@ -10,6 +10,8 @@
 
 3.  Open the folder you created in step 2, then right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
 
+Note: Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run this step. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
+
 4.  Install DS4Windows.<br/>
     Minimum required version: v1.4.111<br/>
     Recommended version: latest<br/>
