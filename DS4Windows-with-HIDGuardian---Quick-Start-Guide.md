@@ -17,7 +17,7 @@
 
 5.  You can either update the registry with the list of devices to guard manually, through a pre-compiled .reg file, or via DS4Windows.  See next steps 5a to 5c - pick one only.
 
-    5a. Manual method - If you want to do it this way, you can get the necessary info out of the file mentioned in step 4b.  If you need help using regedit, you probably shouldn't be using regedit ;)
+    5a. Manual method - If you want to do it this way, you can get the necessary info out of the file mentioned in step 5b.  If you need help using regedit, you probably shouldn't be using regedit ;)
 
     5b. Registry file import - double-click on the .reg file 'HID Guardian AffectedDevices' and merge this into your Windows registry.
 
