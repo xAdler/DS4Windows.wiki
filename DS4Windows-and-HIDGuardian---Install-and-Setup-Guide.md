@@ -84,7 +84,7 @@ This installation uses the following software packages:<br>
 
 
 ## Major Windows Updates - HIDGuardian Stops Working ##
-Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run step 3. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
+Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the Install HIDGuardian batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
 
 
 Quick-Start Guide Author: Tristan Young
