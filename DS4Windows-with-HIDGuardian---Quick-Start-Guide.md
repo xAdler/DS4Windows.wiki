@@ -2,6 +2,12 @@
 
 ## **Get DS4Windows And HIDGuardian Up And Running Quickly**
 
+This installation uses the following software packages:<br>
+* DS4Windows
+* HIDGuardian
+* Windows Driver Kit
+* HIDGuardian Helper Files
+
 ## Installing DS4Windows ##
 1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
     https://github.com/Ryochan7/DS4Windows/releases<br/>
@@ -11,15 +17,29 @@
 
 2.  Open the DS4Windows package.
 
-3.  Open another File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
-    For x86 32bit Windows systems:  C:\Program Files (x86)<br/>
-    For x64 64bit Windows systems:  C:\Program Files<br/>
+3.  Open an File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
+    For x86 32bit Windows:  C:\Program Files (x86)<br/>
+    For x64 64bit Windows:  C:\Program Files<br/>
 
     Simply copy and paste the locations one of the above locations to the address bar in Windows File Explorer.
 
 4.  Copy the DS4Windows folder from the window created from step 2 to the window created in step 3.
 
 5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under 'Setting up DS4Windows'.
+
+
+## Installing HIDGuardian ##
+1.  Download the HIDGuardian package:<br/>
+    https://downloads.vigem.org/stable/1.14.0.0/windows/x86_64/HidGuardian_signed_Win7-10_x86_x64_v1.14.0.0.zip<br/>
+
+2.  Open the HIDGuardian package, and navigate to either the x86 or x64 folder.
+
+2.  Open another File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
+    For x86 32bit Windows:  C:\Program Files (x86)<br/>
+    For x64 64bit Windows:  C:\Program Files<br/>
+
+3.  Create a new folder called HIDGuardian, and copy the contents of the HIDGuardian package into this folder.
+
 
 
 ## Installing the Windows Driver Kit ##
@@ -32,30 +52,29 @@
 2.  Install the Windows Driver Kit.
 
 
-## Installing HIDGuardian ##
-1.  Download the HIDGuardian package:<br/>
-*** Work in progress ***
-
-
-## Installing the HIDGuardian Helper Files ##
+## Installing and using the HIDGuardian Helper Files ##
 1. Download the following file:<br/>
     [HidGuardian Helper Files.zip](https://github.com/Ryochan7/DS4Windows/files/1753664/HidGuardian.Helper.Files.zip)
 
-2.  Open another File Explorer window (CTRL-E) and navigate to the DS4Windows installation folder.<br/>
-    For x86 32bit Windows systems:  C:\Program Files (x86)\DS4Windows<br/>
-    For x64 64bit Windows systems:  C:\Program Files\DS4Windows<br/>
+2.  Open a File Explorer window (Press WIN + E) and navigate to the DS4Windows installation folder.<br/>
+    For x86 32bit Windows:  C:\Program Files (x86)\DS4Windows<br/>
+    For x64 64bit Windows:  C:\Program Files\DS4Windows<br/>
 
 3.  Open the HIDGUardian Helper Files package, and copy the contents into the DS4Windows installation folder.
 
 4.  In the DS4Windows installation folder, right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
 
-5.  You can either update the registry with the list of devices to guard manually, through a pre-compiled .reg file, or via DS4Windows.  See next steps 5a to 5c - pick one only.
+5.  If you ever need to uninstall the HIDGuardian filter driver, I've included an uninstaller batch file, which also needs 'Run as administrator'.
 
-    5a. Manual method - If you want to do it this way, you can get the necessary info out of the file mentioned in step 5b.  If you need help using regedit, you probably shouldn't be using regedit ;)
 
-    5b. Registry file import - double-click on the .reg file 'HID Guardian AffectedDevices' and merge this into your Windows registry.
+## Update Windows Registry with list of Affected Devices ##
+1.  You can either update the registry with the list of devices to guard manually, through a pre-compiled .reg file, or via DS4Windows.  See next steps 5a to 5c - pick one only.
 
-    5c. If DS4Windows is running, terminate it.  Then run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   Note, if DS4Windows is not running as administrator, it will not be able to write to the Windows registry.
+    1a. Manual method - If you want to do it this way, you can get the necessary info out of the file mentioned in step 5b.  If you need help using regedit, you probably shouldn't be using regedit ;)
+
+    1b. Registry file import - double-click on the .reg file 'HID Guardian AffectedDevices' and merge this into your Windows registry.
+
+    1c. If DS4Windows is running, terminate it.  Then run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   Note, if DS4Windows is not running as administrator, it will not be able to write to the Windows registry.
 
 
 ## Major Windows Updates - HIDGuardian Stops Working ##
