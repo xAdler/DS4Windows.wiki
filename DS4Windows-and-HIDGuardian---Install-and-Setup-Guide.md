@@ -54,13 +54,13 @@ This installation uses the following software packages:<br>
 1. Download the following file:<br/>
     [HIDGuardian Helper Files.zip](https://github.com/Ryochan7/DS4Windows/files/1913356/HidGuardian.Helper.Files.zip)
 
-2.  Open a File Explorer window (Press WIN + E) and navigate to the DS4Windows installation folder.<br/>
-    For x86 32bit Windows:  C:\Program Files (x86)\DS4Windows<br/>
-    For x64 64bit Windows:  C:\Program Files\DS4Windows<br/>
+2.  Open a File Explorer window (Press WIN + E) and navigate to the HIDGuardian installation folder.<br/>
+    For x86 32bit Windows:  C:\Program Files (x86)\HIDGuardian<br/>
+    For x64 64bit Windows:  C:\Program Files\HIDGuardian<br/>
 
-3.  Open the HIDGUardian Helper Files package, and copy the contents into the DS4Windows installation folder.
+3.  Open the HIDGUardian Helper Files package, and copy the contents into the HIDGUardian installation folder.
 
-4.  In the DS4Windows installation folder, right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
+4.  In the HIDGuardian installation folder, right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
 
 5.  If you ever need to uninstall the HIDGuardian filter driver, I've included an uninstaller batch file, which also needs 'Run as administrator'.
 
