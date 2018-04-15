@@ -1,10 +1,13 @@
 ## **How To Install DS4Windows And HIDGuardian**
+The scope of this document covers installation and setup of the core packages and scripts.  It does not cover configuration of DS4Windows (profiles, mappings, and options).
 
 This installation uses the following software packages:<br>
 * DS4Windows
 * HIDGuardian
 * Windows Driver Kit
 * HIDGuardian Helper Files
+
+
 
 ## Installing DS4Windows ##
 1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
@@ -85,7 +88,6 @@ This installation uses the following software packages:<br>
 
 ## Major Windows Updates - HIDGuardian Stops Working ##
 Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the Install HIDGuardian batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
-
 
 Quick-Start Guide Author: Tristan Young
 Last updated: April 15 2018
