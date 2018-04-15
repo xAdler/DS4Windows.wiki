@@ -1,5 +1,3 @@
-## Note: This guide is a work-in-progress, currently incomplete ##
-
 ## **How To Install DS4Windows And HIDGuardian**
 
 This installation uses the following software packages:<br>
