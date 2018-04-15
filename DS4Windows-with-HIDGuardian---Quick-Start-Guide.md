@@ -1,21 +1,53 @@
+## Note: This guide is a work-in-progress, currently incomplete ##
+
 ## **Get DS4Windows And HIDGuardian Up And Running Quickly**
 
-1.  Download and install the Windows Driver Kit from the Microsoft website.<br/>
+## Installing DS4Windows ##
+1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
+    https://github.com/Ryochan7/DS4Windows/releases<br/>
+
+    Minimum required version for HIDGuardian support: v1.4.111<br/>
+    Recommended version: latest<br/>
+
+2.  Open the DS4Windows package.
+
+3.  Open another File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
+    For x86 32bit Windows systems:  C:\Program Files (x86)<br/>
+    For x64 64bit Windows systems:  C:\Program Files<br/>
+
+    Simply copy and paste the locations one of the above locations to the address bar in Windows File Explorer.
+
+4.  Copy the DS4Windows folder from the window created from step 2 to the window created in step 3.
+
+5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under 'Setting up DS4Windows'.
+
+
+## Installing the Windows Driver Kit ##
+
+1.  Download the Windows Driver Kit from the Microsoft website.<br/>
     https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
 
     On the Microsoft WDK site, skip over step 1, then download and install the WDK in step 2.  This will install a crucial program called devcon.exe
 
-2. Download the following file, and copy the contents to a folder of your choice:<br/>
+2.  Install the Windows Driver Kit.
+
+
+## Installing HIDGuardian ##
+1.  Download the HIDGuardian package:<br/>
+*** Work in progress ***
+
+
+## Installing the HIDGuardian Helper Files ##
+1. Download the following file:<br/>
     [HidGuardian Helper Files.zip](https://github.com/Ryochan7/DS4Windows/files/1753664/HidGuardian.Helper.Files.zip)
 
-3.  Open the folder you created in step 2, then right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
+2.  Open another File Explorer window (CTRL-E) and navigate to the DS4Windows installation folder.<br/>
+    For x86 32bit Windows systems:  C:\Program Files (x86)\DS4Windows<br/>
+    For x64 64bit Windows systems:  C:\Program Files\DS4Windows<br/>
 
-    Note: Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run step 3. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
+3.  Open the HIDGUardian Helper Files package, and copy the contents into the DS4Windows installation folder.
 
-4.  Install DS4Windows.<br/>
-    Minimum required version: v1.4.111<br/>
-    Recommended version: latest<br/>
-    DS4Windows Releases: https://github.com/Ryochan7/DS4Windows/releases
+4.  In the DS4Windows installation folder, right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
 
 5.  You can either update the registry with the list of devices to guard manually, through a pre-compiled .reg file, or via DS4Windows.  See next steps 5a to 5c - pick one only.
 
@@ -25,7 +57,10 @@
 
     5c. If DS4Windows is running, terminate it.  Then run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   Note, if DS4Windows is not running as administrator, it will not be able to write to the Windows registry.
 
-You should be good to go.
+
+## Major Windows Updates - HIDGuardian Stops Working ##
+Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run step 3. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
+
 
 Quick-Start Guide Author: Tristan Young
-Last updated: February 23 2018
+Last updated: April 15 2018
