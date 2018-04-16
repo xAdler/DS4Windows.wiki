@@ -44,7 +44,8 @@ This installation uses the following software packages:<br>
 
 
 ## Installing the Windows Driver Kit ##
-The Windows Driver Kit includes the devcon.exe command-line utility.  Due to copyright, this program cannot be redistributed.
+The Windows Driver Kit includes the devcon.exe command-line utility.<br/>
+Due to copyright, this program cannot be redistributed.
 
 1.  Download the Windows Driver Kit from the Microsoft website.<br/>
     https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
