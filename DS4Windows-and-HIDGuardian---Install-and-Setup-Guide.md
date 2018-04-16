@@ -94,3 +94,8 @@ Performing a major Windows update clears the HIDGuardian filter driver.  To fix,
 
 Quick-Start Guide Author: Tristan Young<br/>
 Last updated: April 15 2018
+
+The author of this help file can be reached through his discord server.
+https://discord.gg/8nXCd
+
+Please keep all Dualshock 4, DS4Windows and HIDGuardian related discussions to the appropriate dualshock-4 group.  This is not a bug tracker for the above packages.  Thank you.
