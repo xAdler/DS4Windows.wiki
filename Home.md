@@ -19,7 +19,7 @@ No warranty is provided with this free software.  Use at your own risk.
 
 Sony is a registered trademark of Sony Corporation.<br/>
 Playstation and DualShock are registered trademarks of Sony Interactive Entertainment Inc.<br/>
-Microsoft and XBox are the registered trademarks of Microsoft Corporation.<br/>
+Microsoft, Windows and XBox are the registered trademarks of Microsoft Corporation.<br/>
 USB is the registered trademark of the USB Implementer's Forum, Inc.<br/>
 Bluetooth is the registered trademark of Bluetooth SIG, Inc.<br/>
 All other trademarks are the property of their respective owners.<br/>
