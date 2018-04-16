@@ -44,13 +44,15 @@ This installation uses the following software packages:<br>
 
 
 ## Installing the Windows Driver Kit ##
+The Windows Driver Kit includes the devcon.exe command-line utility.  Due to copyright, this program cannot be redistributed.
 
 1.  Download the Windows Driver Kit from the Microsoft website.<br/>
     https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
 
-    On the Microsoft WDK site, skip over step 1, then download and install the WDK in step 2.  This will install a crucial program called devcon.exe
+    On the Microsoft WDK site, skip over step 1, download the WDK in step 2.
 
 2.  Install the Windows Driver Kit.
+
 
 
 ## Installing and using the HIDGuardian Helper Files ##
@@ -89,5 +91,5 @@ This installation uses the following software packages:<br>
 ## Major Windows Updates - HIDGuardian Stops Working ##
 Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the 'Install HIDGuardian' batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
 
-Quick-Start Guide Author: Tristan Young
+Quick-Start Guide Author: Tristan Young<br/>
 Last updated: April 15 2018
