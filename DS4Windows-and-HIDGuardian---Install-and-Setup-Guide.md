@@ -31,7 +31,8 @@ This installation uses the following software packages:<br>
 
 ## Installing HIDGuardian ##
 1.  Download the HIDGuardian package:<br/>
-    https://downloads.vigem.org/stable/1.14.0.0/windows/x86_64/HidGuardian_signed_Win7-10_x86_x64_v1.14.0.0.zip<br/>
+    For x86 32bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x86/x86.zip<br/>
+    For x64 64bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x64/HidGuardian.zip<br />
 
 2.  Open the HIDGuardian package, and navigate to either the x86 or x64 folder.
 
