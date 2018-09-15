@@ -1,4 +1,9 @@
 ## **How To Install DS4Windows And HIDGuardian**
+
+Note: This is the old way to set up HIDGuardian.  It is still valid, however Ryochan7 has created an HIDGuardian installer which is easier to use. (link to be added shortly)
+
+If you wish to use the old method, read on.
+
 The scope of this document covers installation and setup of the core packages and scripts.  It does not cover configuration of DS4Windows (profiles, mappings, and options).
 
 This installation uses the following software packages:<br>
@@ -59,7 +64,7 @@ Due to copyright, this program cannot be redistributed.
 
 ## Installing and using the HIDGuardian Helper Files ##
 1. Download the following file:<br/>
-    [HIDGuardian Helper Files.zip](https://github.com/Ryochan7/DS4Windows/files/1913356/HidGuardian.Helper.Files.zip)
+    [HIDGuardian Helper Files.zip](https://github.com/TristanYoung/HIDGuardian-Helper-Files/raw/master/HIDGuardian%20Helper%20Files.zip)
 
 2.  Open a File Explorer window (Press WIN + E) and navigate to the HIDGuardian installation folder.<br/>
     For x86 32bit Windows:  C:\Program Files (x86)\HIDGuardian<br/>
