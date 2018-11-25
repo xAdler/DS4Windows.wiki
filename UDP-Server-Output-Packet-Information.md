@@ -212,15 +212,15 @@ Work in Progress
     <td colspan="8">Accelerometer Z Inverted</td>
   </tr>
 <tr>
-    <td>[90-93]</td>
+    <td>[88-91]</td>
     <td colspan="8">Gyro Angular Velocity Pitch</td>
   </tr>
 <tr>
-    <td>[94-97]</td>
+    <td>[92-95]</td>
     <td colspan="8">Gyro Angular Velocity Yaw</td>
   </tr>
 <tr>
-    <td>[98-100]</td>
+    <td>[96-99]</td>
     <td colspan="8">Gyro Angular Velocity Roll</td>
   </tr>
   </tbody>
