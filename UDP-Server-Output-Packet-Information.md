@@ -107,118 +107,108 @@ Work in Progress
   </tr>
 <tr>
     <td>[41]</td>
-    <td colspan="8">Left Stick Y</td>
-  </tr>
-<tr>
-    <td>[42]</td>
     <td colspan="8">Left Stick Y Inverted</td>
   </tr>
-<tr>
-    <td>[43]</td>
+    <td>[42]</td>
     <td colspan="8">Right Stick X</td>
   </tr>
 <tr>
-    <td>[44]</td>
-    <td colspan="8">Right Stick Y</td>
-  </tr>
-<tr>
-    <td>[45]</td>
+    <td>[43]</td>
     <td colspan="8">Right Stick Y Inverted</td>
   </tr>
-<tr>
-    <td>[46]</td>
+    <td>[44]</td>
     <td colspan="8">DPad Left Button</td>
   </tr>
 <tr>
-    <td>[47]</td>
+    <td>[45]</td>
     <td colspan="8">DPad Down Button</td>
   </tr>
 <tr>
-    <td>[48]</td>
+    <td>[46]</td>
     <td colspan="8">DPad Right Button</td>
   </tr>
 <tr>
-    <td>[49]</td>
+    <td>[47]</td>
     <td colspan="8">DPad Up Button</td>
   </tr>
 <tr>
-    <td>[50]</td>
+    <td>[48]</td>
     <td colspan="8">Square Button</td>
   </tr>
 <tr>
-    <td>[51]</td>
+    <td>[49]</td>
     <td colspan="8">Cross Button</td>
   </tr>
 <tr>
-    <td>[52]</td>
+    <td>[50]</td>
     <td colspan="8">Circle Button</td>
   </tr>
 <tr>
-    <td>[53]</td>
+    <td>[51]</td>
     <td colspan="8">Triangle Button</td>
   </tr>
 <tr>
-    <td>[54]</td>
+    <td>[52]</td>
     <td colspan="8">R1 Button</td>
   </tr>
 <tr>
-    <td>[55]</td>
+    <td>[53]</td>
     <td colspan="8">L1 Button</td>
   </tr>
 <tr>
-    <td>[56]</td>
+    <td>[54]</td>
     <td colspan="8">R2</td>
   </tr>
 <tr>
-    <td>[57]</td>
+    <td>[55]</td>
     <td colspan="8">L2</td>
   </tr>
 <tr>
-    <td>[58]</td>
+    <td>[56]</td>
     <td colspan="8">Touch 1 Active</td>
   </tr>
 <tr>
-    <td>[59]</td>
+    <td>[57]</td>
     <td colspan="8">Touch 1 Id</td>
   </tr>
 <tr>
-    <td>[60-61]</td>
+    <td>[58-59]</td>
     <td colspan="8">Touch 1 X</td>
   </tr>
 <tr>
-    <td>[62-63]</td>
+    <td>[60-61]</td>
     <td colspan="8">Touch 1 Y</td>
   </tr>
 <tr>
-    <td>[64]</td>
+    <td>[62]</td>
     <td colspan="8">Touch 2 Active</td>
   </tr>
 <tr>
-    <td>[65]</td>
+    <td>[63]</td>
     <td colspan="8">Touch 2 Id</td>
   </tr>
 <tr>
-    <td>[66-67]</td>
+    <td>[64-65]</td>
     <td colspan="8">Touch 2 X</td>
   </tr>
 <tr>
-    <td>[68-69]</td>
+    <td>[66-67]</td>
     <td colspan="8">Touch 2 Y</td>
   </tr>
 <tr>
-    <td>[70-77]</td>
+    <td>[68-75]</td>
     <td colspan="8">Total Micro Seconds</td>
   </tr>
 <tr>
-    <td>[78-81]</td>
+    <td>[76-79]</td>
     <td colspan="8">Accelerometer X</td>
   </tr>
 <tr>
-    <td>[82-85]</td>
+    <td>[80-83]</td>
     <td colspan="8">Accelerometer Y</td>
   </tr>
 <tr>
-    <td>[86-89]</td>
+    <td>[84-87]</td>
     <td colspan="8">Accelerometer Z Inverted</td>
   </tr>
 <tr>
