@@ -11,6 +11,7 @@ Just a raw list for now
 
 * XInput device output support
 * Mixed XInput + virtual mouse output support
+* Map multiple bindings to one input control (Shift+Tab mapped to Share Button)
 * Action set support in profiles
 
 ### Games for Mapping Examples
