@@ -16,7 +16,7 @@ Just a raw list for now
 
 ### Games for Mapping Examples
 
-Over my time using and working on mapping programs, I have come across various games that have needed mapping tweaks to either improve the gameplay experience or make using a controller feasible.
+Over my time using and working on mapping programs, I have come across various games that have needed mapping tweaks to either improve the gameplay experience or make using a controller feasible. The following list contains some examples of games that require more mapping work than a basic mapping to XInput or KB+M allows. Each game in the list should define at least one explicit feature that is needed that has not been mentioned in any other example given.
 
 **Civilization 5**
 
