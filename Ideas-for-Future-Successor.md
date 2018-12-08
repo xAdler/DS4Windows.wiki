@@ -5,6 +5,14 @@
 * Dispatcher use for better utility thread control
 * HttpClient rather than WebClient
 
+### Desired Output Capabilities
+
+Just a raw list for now
+
+* XInput device output support
+* Mixed XInput + virtual mouse output support
+* Action set support in profiles
+
 ### Games for Mapping Examples
 
 Over my time using and working on mapping programs, I have come across various games that have needed mapping tweaks to either improve the gameplay experience or make using a controller feasible.
