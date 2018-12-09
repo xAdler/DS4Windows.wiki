@@ -24,7 +24,7 @@ Good settings for touchpad support and Right Stick mouse support will need to be
 
 **Elder Scrolls 4: Oblivion**
 
-This is one game that is not feasible to play using DS4Windows. The current mapping capabilities are not sufficient for using the spell casting wheel or allowing different controls for in-game and menu navigation. **Action set support** would greatly improve the experience so different control schemes could be defined for different situations in one profile. I believe there are other edge cases for that game but I would have to check. This part of the post will have to be updated.
+This is one game that is not feasible to play using DS4Windows. The current mapping capabilities are not sufficient for using the spell casting wheel or allowing different controls for in-game and menu navigation. **Action set support** would greatly improve the experience so different control schemes could be defined for different situations in one profile. **8-way DPad mode** would have to be an option to make using the spell casting wheel easier. **Button holds** should be an option to prevent quick save and quick load options from getting fired accidentally.
 
 **Euro Truck Simulator**
 
