@@ -26,7 +26,7 @@ Good settings for touchpad support and Right Stick mouse support will need to be
 
 This is one game that is not feasible to play using DS4Windows. The current mapping capabilities are not sufficient for using the spell casting wheel or allowing different controls for in-game and menu navigation. **Action set support** would greatly improve the experience so different control schemes could be defined for different situations in one profile. **8-way DPad mode** would have to be an option to make using the spell casting wheel easier. **Button holds** should be an option to prevent quick save and quick load options from getting fired accidentally.
 
-**Euro Truck Simulator**
+**Euro Truck Simulator 2**
 
 Improved Gyro Tilt controls will be desired to allow a DS4 to be used as a pseudo steering wheel to control a truck. The gyro would be mapped to the Xbox 360 Left Stick.
 
@@ -37,3 +37,7 @@ Allowing for mixed XInput and mouse controls will be desired for the best gamepl
 **Torchlight 2**
 
 **Absolute mouse mode** would be desired so that the mouse cursor can stay focused around the player. Enabling an **outer layer zone** for an analog stick would allow a mapping to be active the entire time that the analog stick is beyond the assigned dead zone. This would be used to hold the ` key (I think) so that a player would move in the direction of the mouse position.
+
+**Turok**
+
+This is one game that I played through with Gyro Mouse mapping in DS4Windows. It would be nice to still be able to map a gyroscope to a mouse pointer.
