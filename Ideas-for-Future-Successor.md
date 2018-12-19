@@ -1,5 +1,6 @@
 ### Tech
 
+* C# 7.2
 * WPF for interface
 * JSON for profile format
 * Dispatcher use for better utility thread control
