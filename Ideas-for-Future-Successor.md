@@ -1,6 +1,6 @@
 ### Tech
 
-* C# 7.2
+* C# 7.2 (for use of in parameter keyboard)
 * WPF for interface
 * JSON for profile format
 * Dispatcher use for better utility thread control
