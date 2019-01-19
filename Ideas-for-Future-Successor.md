@@ -4,7 +4,7 @@
 * WPF for interface
 * JSON for profile format
 * Dispatcher use for better utility thread control
-* HttpClient rather than WebClient
+* ~~HttpClient rather than WebClient~~ Continue using WebClient. System.Net.Http assembly is too bloated
 
 ### Desired Output Capabilities
 
