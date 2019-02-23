@@ -121,6 +121,9 @@ Sixaxis X Max Zone: 0.72
 
 You can use, for example, left stick X axis as an output axis. In that case remember to unmap the default mapping of LX axis to avoid conflicting values (or set big enough deadzone to LX axis to avoid it double feeding the output axis). If a game supports more than one controllers then you can install a VJoy virtual joystick driver and send steering wheel output values to a VJoy axis. This would leave all DS4 analog axies for normal usage because SA steering wheel emulation doesn't reserve any of the existing DS4/x360 axies.
 
+This feature works best with do-it-yourself rig where DS4 Controller is attached. Values from sixaxis sensor values are more consistent with a calibrated values and "a steering wheel" immersion is much better when a rig is used. 
+ 
+
 ```
 Steering wheel emulation axis: LX/LY/RX/RY/R2+L2/vJoyX/vJoyY/vJoyZ output axis
 Steering wheel range: 90/180/360/etc...
