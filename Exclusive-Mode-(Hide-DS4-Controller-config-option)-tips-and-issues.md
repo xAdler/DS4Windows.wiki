@@ -8,7 +8,7 @@ If an application or a game works just fine without Hide DS4 Controller/Exclusiv
 
 One solution to this "double controller" problem is to hide the original DS4 Controller device, so applications see and receives re-mapped button events from the virtual x360 device only. 
 
-This is the purpose of "Exclusive Mode" option. DS4Windows tool tries to hide the original DS4 controller device by acquiring an exclusive access to the original controller device and this way preventing any other application to see that device. Applications would see and receive re-mapped button presses, touchpad events and gyro events from the virtual x360 controller device only.
+This is the purpose of "Hide DS4 Controller" option. DS4Windows tool tries to hide the original DS4 controller device by acquiring an exclusive access to the original controller device and this way preventing any other application to see that device. Applications would see and receive re-mapped button presses, touchpad events and gyro events from the virtual x360 controller device only.
 
 
 **What to do if DS4Windows fails to enable exclusive mode?**
