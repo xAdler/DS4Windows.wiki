@@ -23,14 +23,17 @@ _To solve problems with exclusive mode you should try to close all other applica
 
 Following list is not a complete list of applications which may be running in your system in the background and may have an open connection to the original DS4 controller. Sometimes very unexpected application may have an open connection to Dualshock4 controller without your knowledge and this way preventing DS4Windows tool to enable "Hide DS4 Controller" exclusive mode.
 
-_* NVidia GeForce Experience and in-game overlay:_ Disable GeForce in-game overlay feature in NVidia options or enable it only after you have started DS4Windows tool.
+* **NVIDIA GeForce Experience and in-game overlay**<br>
+Disable GeForce in-game overlay feature in NVIDIA options or enable it only after you have started DS4Windows tool.
 
-_* Steam client:_ Steam client supports "big screen mode" and various gamepad controllers (including DualShock4). Disable gamepad support in Steam client at least for DualShock4 device type.
+* **Steam client**<br>
+Steam client supports "big screen mode" and various gamepad controllers (including DualShock4). Disable gamepad support in Steam client at least for DualShock4 device type.
 
-_* Windows Store application:_ Windows Store application supports gamepad controller navigations. Shutdown WinStore.app.exe process before launching DS4Windows tool. You can launch WinStore application after DS4Windows has already enabled the exclusive mode.
+* **Windows Store application**<br>
+Windows Store application supports gamepad controller navigations. Shutdown WinStore.app.exe process before launching DS4Windows tool. You can launch WinStore application after DS4Windows has already enabled the exclusive mode.
 
-_* Netflix client:_ Netflix client supports gamepad navigation. Close Netflix client before opening DS4Windows tool. 
-
+* **Netflix (Win 10 app)**<br>
+Netflix client supports gamepad navigation. Close Netflix client before opening DS4Windows tool.
 
 ***
 
