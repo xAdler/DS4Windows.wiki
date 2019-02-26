@@ -33,7 +33,7 @@ Steam client supports "big screen mode" and various gamepad controllers (includi
 Windows Store application supports gamepad controller navigations. Shutdown WinStore.app.exe process before launching DS4Windows tool. You can launch WinStore application after DS4Windows has already enabled the exclusive mode.
 
 * **Netflix (Win 10 app)**<br>
-Netflix client supports gamepad navigation. Close Netflix client before opening DS4Windows tool.
+Netflix client supports gamepad navigation. Close Netflix client and terminate its process before opening DS4Windows tool.
 
 ***
 
