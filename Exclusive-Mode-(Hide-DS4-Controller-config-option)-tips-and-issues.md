@@ -21,7 +21,7 @@ _To solve problems with exclusive mode you should try to close all other applica
 
 **Applications known to cause problems with exclusive mode**
 
-Following list is not a complete list of applications which may be running in your system in the background and may have an open connection to the original DS4 controller. Sometimes very unexpected application may have an open connection to Dualshock4 controller without your knowledge and this way preventing DS4Windows tool to enable exclusive mode.
+Following list is not a complete list of applications which may be running in your system in the background and may have an open connection to the original DS4 controller. Sometimes very unexpected application may have an open connection to Dualshock4 controller without your knowledge and this way preventing DS4Windows tool to enable "Hide DS4 Controller" exclusive mode.
 
 _* NVidia GeForce Experience and in-game overlay:_ Disable GeForce in-game overlay feature in NVidia options or enable it only after you have started DS4Windows tool.
 
