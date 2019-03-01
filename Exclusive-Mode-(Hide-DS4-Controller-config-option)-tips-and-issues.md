@@ -15,7 +15,9 @@ This is the purpose of "Hide DS4 Controller" option. DS4Windows tool tries to hi
 
 The use of exclusive mode requires that at the time when DS4Windows tool is started and a controller is connected then no other application should hold an open connection to the controller. If there are existing connections to the controller then it is too late for DS4Windows tool to acquire exclusive access, so the original HID device remains visible. In this case DS4Windows logfile shows a message "failed to enable exclusive mode". 
 
-_To solve problems with exclusive mode you should try to close all other applications which may be using the original controller and to re-connect the DS4 controller_ (or press "Stop/Start" button in DS4Windows option screen). If DS4Windows tool is the first application opening a connection to the controller then DS4Win can acquire the exclusive access and this way hide the original device.
+_**To solve problems with exclusive mode you should try to close all other applications which may be using the original controller and to re-connect the DS4 controller**_ (or press "Stop/Start" button in DS4Windows option screen). If DS4Windows tool is the first application opening a connection to the controller then DS4Win can acquire the exclusive access and this way hide the original device.
+
+If your PC starts automatically various applications on system boot then try to arrange the start order of those applications which may hold a connection to DS4 controller. Make sure DS4Windows tool is the first application using DS4 controller if "Hide DS4 Controller" (exclusive) mode is used. Alternative solution is to use HidGuardian tool because it works without exclusive mode (see bottom of this page for more info).
 
 ***
 
@@ -29,6 +31,9 @@ Disable GeForce in-game overlay feature in NVIDIA options or enable it only afte
 * **Steam client**<br>
 Steam client supports "big screen mode" and various gamepad controllers (including DualShock4). Disable gamepad support in Steam client at least for DualShock4 device type.
 
+* **Ubisoft UPlay client**<br>
+UPlay supports gamepad navigation. Close UPlay client before launching DS4Windows tool.
+
 * **Windows Store application**<br>
 Windows Store application supports gamepad controller navigations. Shutdown WinStore.app.exe process before launching DS4Windows tool. You can launch WinStore application after DS4Windows has already enabled the exclusive mode.
 
@@ -39,7 +44,7 @@ Netflix client supports gamepad navigation. Close Netflix client and terminate i
 
 **What is HidGuardian tool? Are both exclusive mode and HidGuardian tool needed at the same time?**
 
-If DS4Windows application fails to acquire exclusive access (hide the original device) in your setup then there is an alternative way to hide the original device. HidGuardian is a Windows kernel mode filter driver to hide certain devices. The driver goes under the hood (kernel model), so it can do more than application level "Exclusive Access" option in DS4Windows application can do. 
+If DS4Windows application fails to acquire exclusive access (hide the original device) in your setup and for some reason you cannot set DS4Windows tool to be the first application using DS4 Controller then there is an alternative way to hide the original gamepad device. HidGuardian is a Windows kernel mode filter driver to hide certain devices. The driver goes under the hood (kernel model), so it can do more than application level "Exclusive Access" option in DS4Windows application can do. 
 
 There is no need to use both Exclusive Mode and HidGuardian at the same time, so choose only one of these techniques if applications you use require to hide the original device.
 
