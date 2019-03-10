@@ -1,5 +1,6 @@
 ### Tech
 
+* .NET Framework version 4.6.2 (or 4.7.1)
 * C# 7.2 (for use of in parameter keyword)
 * WPF for interface
 * JSON for profile format
