@@ -30,7 +30,7 @@ This is one game that is not feasible to play using DS4Windows. The current mapp
 
 **Euro Truck Simulator 2**
 
-Improved Gyro Tilt controls will be desired to allow a DS4 to be used as a pseudo steering wheel to control a truck. The gyro would be mapped to the Xbox 360 Left Stick.
+Improved Gyro Tilt controls will be desired to allow a DS4 to be used as a pseudo steering wheel to control a truck. The gyro would be mapped to the Xbox 360 Left Stick. Additionally, migrating the current 360 steering wheel mode from DS4Windows should be done to allow greater output range than what is possible using gyro yaw tilt controls.
 
 **Half-Life 2**
 
