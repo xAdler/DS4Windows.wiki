@@ -1,18 +1,12 @@
-## **How To Install DS4Windows And HIDGuardian**
-
-Note: This is the old way to set up HIDGuardian.  It is still valid, however Ryochan7 has created an HIDGuardian installer which is easier to use. (link to be added shortly)
-
-If you wish to use the old method, read on.
+# **How To Install DS4Windows And HIDGuardian**
 
 The scope of this document covers installation and setup of the core packages and scripts.  It does not cover configuration of DS4Windows (profiles, mappings, and options).
 
 This installation uses the following software packages:<br>
 * DS4Windows
 * HIDGuardian
-* Windows Driver Kit
-* HIDGuardian Helper Files
-
-
+* Windows Driver Kit **(optional)**
+* HIDGuardian Helper Files **(optional)**
 
 ## Installing DS4Windows ##
 1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
@@ -31,10 +25,24 @@ This installation uses the following software packages:<br>
 
 4.  Copy the DS4Windows folder from the window created from step 2 to the window created in step 3.
 
-5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under 'Setting up DS4Windows'.
+5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under **Setting up DS4Windows**.
 
+## HidGuardian Test Installer
 
-## Installing HIDGuardian ##
+TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL.
+
+https://drive.google.com/open?id=1pHLtOeD_Qfo3nt9Pa3jYWo5cc5C3iuGk
+
+Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on.
+
+## Setting up DS4Windows
+1. Open DS4Windows.
+
+2. Under the Settings tab, click 'Controller/Driver Setup'.
+
+3. Follow the instructions in the newly-opened window, performing step 1 (required), and step 2 (if running Windows 7 or below), and then perform the bluetooth pairing if using wireless controllers.
+
+## Installing HIDGuardian
 1.  Download the HIDGuardian package:<br/>
     For x86 32bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x86/x86.zip<br/>
     For x64 64bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x64/HidGuardian.zip<br />
@@ -47,9 +55,7 @@ This installation uses the following software packages:<br>
 
 3.  Create a new folder called HIDGuardian, and copy the contents of the x86 or x64 folders in the HIDGuardian package into this folder.
 
-
-
-## Installing the Windows Driver Kit ##
+## Installing the Windows Driver Kit
 The Windows Driver Kit includes the devcon.exe command-line utility.<br/>
 Due to copyright, this program cannot be redistributed.
 
@@ -60,9 +66,7 @@ Due to copyright, this program cannot be redistributed.
 
 2.  Install the Windows Driver Kit.
 
-
-
-## Installing and using the HIDGuardian Helper Files ##
+## Installing and using the HIDGuardian Helper Files
 1. Download the following file:<br/>
     [HIDGuardian Helper Files.zip](https://github.com/TristanYoung/HIDGuardian-Helper-Files/raw/master/HIDGuardian%20Helper%20Files.zip)
 
@@ -76,8 +80,7 @@ Due to copyright, this program cannot be redistributed.
 
 5.  If you ever need to uninstall the HIDGuardian filter driver, I've included an uninstaller batch file, which also needs 'Run as administrator'.
 
-
-## Update Windows Registry with list of Affected Devices ##
+## Update Windows Registry with list of Affected Devices
 1.  You can update the Windows registry with the list of devices to guard manually, automatically using the supplied .reg file, or via DS4Windows.  Pick one of the next 3 steps(1a, 1b or 1c).
 
     1a. Manual method - Use notepad to edit the file 'HID Guardian AffectedDevices.reg' to retrieve the necessary info. If you need help using regedit, you probably shouldn't be using regedit ;)
@@ -86,16 +89,7 @@ Due to copyright, this program cannot be redistributed.
 
     1c. If DS4Windows is running, terminate it.  Run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   DS4Windows must be running as administrator in order to write to the Windows registry.
 
-
-## Setting up DS4Windows ##
-1. Open DS4Windows.
-
-2. Under the Settings tab, click 'Controller/Driver Setup'.
-
-3. Follow the instructions in the newly-opened window, performing step 1 (required), and step 2 (if running Windows 7 or below), and then perform the bluetooth pairing if using wireless controllers.
-
-
-## Major Windows Updates - HIDGuardian Stops Working ##
+## Major Windows Updates - HIDGuardian Stops Working
 Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the 'Install HIDGuardian' batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
 
 Quick-Start Guide Author: Tristan Young<br/>
