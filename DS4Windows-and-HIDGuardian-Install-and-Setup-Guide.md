@@ -30,7 +30,7 @@ This installation uses the following software packages:<br>
 ## Windows 7 and ViGem gamepad compatibility
 
 ViGem virtual gamepad driver is a signed driver and it is supported both in Windows 7 and Windows 10 platforms. However, Windows 7 needs few Microsoft hotfixes to support the driver signature. Please see the following "Necessary preparations for Windows 7" steps". 
-[ViGem gamepad driver and Win7 signature hotfix](https://docs.vigem.org/#!vigem-bus-driver-installation.md)
+[ViGem gamepad driver and Win7 signature hotfix](https://docs.vigem.org/#!vigem-bus-driver-installation.md) and
 [Microsoft Security Advisory 3033929](https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929)
 
 ## HidGuardian Test Installer
