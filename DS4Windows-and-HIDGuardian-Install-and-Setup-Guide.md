@@ -27,6 +27,12 @@ This installation uses the following software packages:<br>
 
 5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under **Setting up DS4Windows**.
 
+## Windows 7 and ViGem gamepad compatibility
+
+ViGem virtual gamepad driver is a signed driver and it is supported both in Windows 7 and Windows 10 platforms. However, Windows 7 needs few Microsoft hotfixes to support the driver signature. Please see the following "Necessary preparations for Windows 7" steps". 
+[ViGem gamepad driver and Win7 signature hotfix](https://docs.vigem.org/#!vigem-bus-driver-installation.md)
+[Microsoft Security Advisory 3033929](https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929)
+
 ## HidGuardian Test Installer
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL.
