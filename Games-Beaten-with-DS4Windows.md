@@ -5,6 +5,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Dead or Alive 5: Last Round
 * Dead Space
 * DiRT Showdown (Gyro stick / Steering Wheel)
+* Doom 3 BFG Edition (Mixed mode. XInput + RS mouse)
 * Gex (KB controls)
 * Grand Theft Auto 4
 * .hack//G.U. Last Recode
