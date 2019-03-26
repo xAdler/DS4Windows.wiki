@@ -8,6 +8,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Gex (KB controls)
 * Grand Theft Auto 4
 * .hack//G.U. Last Recode
+* Half-Life 2 (Mixed mode. XInput + RS mouse)
 * Judge Dredd: Dredd vs. Death (KB+M controls. RS mouse)
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
