@@ -35,7 +35,7 @@ ViGem virtual gamepad driver is a signed driver and it is supported both in Wind
 
 ## HidGuardian Test Installer
 
-TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL.
+TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2019/03/25
 
 https://drive.google.com/open?id=1hs6AgM6yLeyr3htP9kY0T4N2vklRI2s9
 
