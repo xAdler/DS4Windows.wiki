@@ -31,7 +31,7 @@ This installation uses the following software packages:<br>
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL.
 
-https://drive.google.com/open?id=1pHLtOeD_Qfo3nt9Pa3jYWo5cc5C3iuGk
+https://drive.google.com/open?id=1hs6AgM6yLeyr3htP9kY0T4N2vklRI2s9
 
 Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on.
 
