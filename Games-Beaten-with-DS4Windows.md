@@ -13,6 +13,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Judge Dredd: Dredd vs. Death (KB+M controls. RS mouse)
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
+* Remember Me
 * Rocksmith 2014
 * Turok (KB+M controls. Gyro mouse)
 * Warhammer 40000: Space Marine (KB+M controls. RS mouse)
