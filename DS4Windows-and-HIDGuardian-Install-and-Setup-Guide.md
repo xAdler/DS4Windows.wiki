@@ -33,6 +33,8 @@ ViGem virtual gamepad driver is a signed driver and it is supported both in Wind
 [ViGem gamepad driver and Win7 signature hotfix](https://docs.vigem.org/#!vigem-bus-driver-installation.md) and
 [Microsoft Security Advisory 3033929](https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929)
 
+Also, both Win7 and Win10 users of Oculus tools should be aware of potential conflicts in ViGem gamepad drivers. See the following web page for more information. [Potential conflict between Nefariou's original official ViGem gamepad driver and a rip off version in Oculus application package.](https://forums.vigem.org/topic/47/psa-oculus-software-can-crash-your-machine)
+
 ## HidGuardian Test Installer
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2019/03/25
