@@ -39,7 +39,9 @@ TLDR version. The HidGuardian filter driver is the most sure way of getting DS4W
 
 https://drive.google.com/open?id=1hs6AgM6yLeyr3htP9kY0T4N2vklRI2s9
 
-Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on.
+The linked test installer can also uninstall and install ViGem virtual gamepad driver in case you want to re-install those also, but the stock DS4Windows application installer knows how to install Nefarious's version of ViGem driver, so this test installer is used mainly if you want to use HidGuardian driver to hide the original DS4 controller (take a look at _exlusive mode tips_ wiki page for more info).
+
+Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on. 
 
 ## Setting up DS4Windows
 1. Open DS4Windows.
@@ -49,6 +51,9 @@ Manual instructions for installing and configuring HidGuardian can be found late
 3. Follow the instructions in the newly-opened window, performing step 1 (required), and step 2 (if running Windows 7 or below), and then perform the bluetooth pairing if using wireless controllers.
 
 ## Installing HIDGuardian
+
+If you used the above linked Test Installer to install HidGuardian driver then you can stop reading unless you wanna know what happens under the hood or you want to install everything manually.
+
 1.  Download the HIDGuardian package:<br/>
     For x86 32bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x86/x86.zip<br/>
     For x64 64bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x64/HidGuardian.zip<br />
