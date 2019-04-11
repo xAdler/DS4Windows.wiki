@@ -121,7 +121,7 @@ Sixaxis X Max Zone: 0.72
 
 **Steering wheel option 2** DS4Windows application has a new "steering wheel emulation" configuration option which is specifically meant to be used as a steering wheel alternative. It gives much greater precision and supports 90/180/270/360/520/720/900 steering wheel turn ranges. This option can be enabled in options screen per profile and each controller is calibrated to increase precision. Use DS4Windows options screen and "Calibrate" button to calibrate a new DS4 controller (need to do only once with a new DS4 controller). While calibrating a controller, set the wheel center point first and then 90deg left and finally 90deg right positions (all 3 calibration points required).
 
-Please note that this steering wheel option 2 doesn't require you to unmap the default behaviour of an output axis in profile editor because this feature overrides the default behavior of an output axis.
+Please note that the steering wheel option 2 doesn't require you to unmap the default behavior of an output axis because this feature overrides the default behavior of an output axis anyway.
 
 If a game supports more than one controller then you can install a VJoy virtual joystick driver and send steering wheel output values to a VJoy axis also. This would leave all DS4 analog axies for normal usage because SA steering wheel emulation would not reserve any of the existing DS4/x360 axies.
 
