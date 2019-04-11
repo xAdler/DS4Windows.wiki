@@ -109,7 +109,9 @@ When using a fully KB+M configuration in a profile, it would be better to enable
 
 Using the accelerometer built into the DS4, it is possible to play racing and other driving games by holding the DS4 so the lightbar is pointing up towards the ceiling and tilting the DS4 to each side like it were a steering wheel. There are nowadays actually two ways to use DS4 and DS4Windows app as a steering wheel. 
 
-**Steering wheel option 1** Map sixaxis X tilting as a left or right stick. Following settings have been found that get the experience pretty close though. These settings have been tested in the game DiRT Showdown. However, using tilting directly as stick axis is very limited and not very useful with serious racing games. Nowadays there is a better way to do this (see steering wheel option 2).
+**Steering wheel option 1** Map sixaxis X tilting as a left or right stick. Following settings have been found that get the experience pretty close though. These settings have been tested in the game DiRT Showdown. You can use, for example, left stick X axis (LX) as an output axis. In that case remember to unmap the default mapping of LX axis to avoid conflicting values (or set big enough deadzone to LX to avoid it double feeding the output axis). 
+
+However, using raw values of tilting sensor directly is very limited in turn range and in precision, so this option may not be very useful with serious racing games. Nowadays there is a better way to do this (see steering wheel option 2).
 
 ```
 Sixaxis X Deadzone: 0.03
@@ -119,19 +121,22 @@ Sixaxis X Max Zone: 0.72
 
 **Steering wheel option 2** DS4Windows application has a new "steering wheel emulation" configuration option which is specifically meant to be used as a steering wheel alternative. It gives much greater precision and supports 90/180/270/360/520/720/900 steering wheel turn ranges. This option can be enabled in options screen per profile and each controller is calibrated to increase precision. Use DS4Windows options screen and "Calibrate" button to calibrate a new DS4 controller (need to do only once with a new DS4 controller). While calibrating a controller, set the wheel center point first and then 90deg left and finally 90deg right positions (all 3 calibration points required).
 
-You can use, for example, left stick X axis as an output axis. In that case remember to unmap the default mapping of LX axis to avoid conflicting values (or set big enough deadzone to LX axis to avoid it double feeding the output axis). If a game supports more than one controller then you can install a VJoy virtual joystick driver and send steering wheel output values to a VJoy axis. This would leave all DS4 analog axies for normal usage because SA steering wheel emulation doesn't reserve any of the existing DS4/x360 axies.
+Please note that this steering wheel option 2 doesn't require you to unmap the default behaviour of an output axis in profile editor because this feature overrides the default behavior of an output axis.
 
-This feature works best with do-it-yourself rig for a DS4 Controller. Sixaxis sensor values are more consistent with a calibrated values and "a steering wheel" immersion is much better when DS4 controller is attached to a rig like a "real steering wheel". See following link for example pictures of a DIY rig. 
+If a game supports more than one controller then you can install a VJoy virtual joystick driver and send steering wheel output values to a VJoy axis also. This would leave all DS4 analog axies for normal usage because SA steering wheel emulation would not reserve any of the existing DS4/x360 axies.
+
+This feature works best with do-it-yourself rig for a DS4 Controller. Sixaxis sensor values are more consistent with a calibrated values and "a steering wheel" immersion is much better when DS4 controller is attached to a rig like a "real steering wheel". See following link for example pictures of a cardboard DIY rig. When you have stopped laughing then go ahead and try it. The rig, DS4 controller and DS4Windows steering wheel emulation feature works surprisingly well even in serious racing games. 
 [Details of steering wheel emulation](https://github.com/Ryochan7/DS4Windows/pull/491)
 
 ```
 Steering wheel emulation axis: None/LX/LY/RX/RY/R2+L2/vJoyX/vJoyY/vJoyZ output axis
-Steering wheel range: 90/180/360/etc
+Steering wheel range: 90/180/360/720/900/etc
 
 Sixaxis X Deadzone: 0.00 (or use 0.02 or 0.03 if deadzone is really needed in DS4Win driver level. If game supports customizable deadzone range then it may be better to set SA x deadzone to 0 in DS4Win and use the in-game setting).
 Sixaxis X Anti-Deadzone: 0.00  (if a game has built-in fixed deadzone then proper value here depends on the game). 
 ```
 Steering wheel emulation axis: Default value is None (=feature disabled). LX=Left stick X axis. LY=Left stick Y axis. R2+L2 is a combined left and right analog trigger axis. VJoy axies require installation of VJoy virtual joystick driver (see the web link shown above).
 
-Steering wheel range: Default value is 360 degrees (ie. -180 degrees left and +180 degrees right turn range from the calibrated center point, total range 360). 360 or more range is good for EuroTruckSimulator/AmericanTruckSimulator type of games with a slow pace. More arcade type of racing games might work better with 180 range because you probably don't have time to keep spinning steering wheel several rounds during a high speed chicane).
+Steering wheel range: Default value is 360 degrees (ie. -180 degrees left and +180 degrees right turn range from the calibrated center point, total range 360). 360 or more range is good for EuroTruckSimulator/AmericanTruckSimulator type of games with a slow pace. More arcade type of racing games might work better with 180 range because you probably don't have time to keep spinning steering wheel several rounds during a high speed chicane.
 
+Steering wheel axis anti-deadzone: If a game was originally made for analog sticks of a gamepad controllers then the game probably has quite a big built-in deadzone. If the game supports steering wheel settings then you probably can customize deadzone value within the game and set it even down to zero, so anti-deadzone setting in DS4Win app is not needed (set it to 0.00). However, analog sticks are "unstable" in a hardware level and resting a thumb on a stick generates slight movement all the time, so especially arcade type of racing games often have built-in deadzone for analog sticks. DIY rig and the steering wheel emulation in DS4Win app on the other hand is more precise and capable of doing small movements around the "dead zenter" position. Therefore if a racing game has a built-in fixed deadzone then you might wanna eliminate it via _sixaxis X anti-deadzone_ setting in DS4Win profile editor. The optimal value varies between games, but start with sixaxis X anti-deadzone 0.10 value and see if a car in the game turns better when you turn the "DIY steering wheel" just few degrees left and right. If you feel that there is still a deadzone gap in the game until the car actually starts to turn then increase the anti-deadzone value until you feel that there is no more unnecessary deadzone gap within the game. If you feel that the car starts to turn too much even when you turn a steering wheel just few degrees then try to decrease the anti-deadzone value.
