@@ -1,7 +1,7 @@
 ### Tech
 
 * .NET Framework version 4.6.2 (or 4.7.1)
-* C# 7.2 (for use of in parameter keyword)
+* C# 7.3 (for use of ref locals reassignment)
 * WPF for interface
 * JSON for profile format
 * ~~Dispatcher use for better utility thread control~~
