@@ -40,6 +40,14 @@ Windows Store application supports gamepad controller navigations. Shutdown WinS
 * **Netflix (Win 10 app)**<br>
 Netflix client supports gamepad navigation. Close Netflix client and terminate its process before opening DS4Windows tool.
 
+**Check which process has control of the DS4**
+
+The application **Process Explorer** can be used to find out which process currently has an open handle on the DS4 and making exclusive mode fail. The scan takes a little bit of time but it is helpful in finding problem applications. A link to a guide is provided below.
+
+http://www.imatest.com/2017/01/how-to-determine-what-processes-are-using-a-device/
+
+![Process Explorer example search](https://user-images.githubusercontent.com/581968/53046630-1a9f7380-3456-11e9-826f-c12e5c9ad293.png)
+
 ***
 
 **What is HidGuardian tool? Are both exclusive mode and HidGuardian tool needed at the same time?**
