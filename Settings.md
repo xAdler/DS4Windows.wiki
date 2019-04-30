@@ -1,3 +1,16 @@
+# Virtual controller type
+
+## Controller
+
+DS4Windows application can read input from an official Sony DS4 gamepad controllers plus from several 3rd party DS4 compatible gamepads, run through inputs via re-mapping and macro rules defined in a profile and then output the result via a virtual gamepad controller device (or via keyboard and mouse event queue if those options are used in re-mapping rules). Games would see button and analog axis movements through this virtual gamepad device.
+
+Profile can set the type of virtual output device via "Controller" option in a profile. 
+
+```
+Controller: xbox360 or DualShock4
+```  
+
+
 # Axis Zone Mapping
 
 ## Deadzone
