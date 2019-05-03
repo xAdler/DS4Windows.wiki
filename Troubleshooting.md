@@ -32,6 +32,11 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * (Required) DS4Windows application. See https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide web page for more details where to download and how to install the DS4Windows app itself and required libraries. 
 * (Required) ViGem virtual gamepad driver created by Nefarius. DS4Win app uses that driver library to create virtual output gamepad controller devices on the fly. DS4Windows application installer installs the latest supported ViGem driver version if the app detects that the driver is missing. However, you can download and install the ViGem driver manually also before installing DS4Windows app.
 
+## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
+* DS4Windows application requires Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries. See https://github.com/Ryochan7/DS4Windows/blob/jay/README.md web page for up to date information.
+* VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may upgrade to use more recent VC++ libraries by the time you read this web page).
+* Download required VC++ and .NET runtime libraries from Microsoft web page and install those before installing DS4Windows app and ViGem driver.
+
 ## "Double input" problem in games? Game does all sort of weird things when I press a button (second player drops in, cannot navigate in menus because focus moves two lines when I press a key just once etc)?
 * Use "Hide DS4 Controller" option in DS4Windows app to hide the physical controller from games. The game may see activity both from the physical controller and from a virtual output controller.
 * (Optional) HidGuardian filter driver to hide physical gamepad controllers from games. This tool is not required, but in some scenarios it is recommended tool if the "Hide DS4 Controller" option in DS4Windows app doesn't work in your system. See https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues web page for more info about exclusive mode in DS4Win app, double input problem in games and an optional HidGuardian tool.
@@ -47,14 +52,13 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * Open Device Manager in Windows OS and make sure there are no warning icons under "Human Interface Devices" (HID) devices or HID device drivers in disabled state. See the same under "System Devices" for "Virtual Gamepad Emulation Bus" and "HidGuardian Virtual Device" drivers (if you use HidGuardian driver, it is just an optional tool). 
 * Make a note about the version of "Virtual Gamepad Emulation Bus" and "HidGuardian Virtual Device" drivers if you need to post a new problem/bug report and the problem is related to a controller connectivity issue.
 
+## Gamepad inputs seem to be sometimes lost, especially when I press several buttons at the same time
+* Check your profile. Is "Flush HID" option checked? Untick this option because usually this option is not needed. This option would just cause the Windows OS level HID queue to be flushed each time DS4Windows app reads the current state of a controller. This may lead to lost inputs and causes extra burden to HID device driver level.
+* This option is a legacy option used in very early versions of DS4Windows app to overcome a potential problem of "flooding" of HID message queue. New default profiles should have this option unticked, but feel free to play around with this option if you have some latency problems in BT or in game inputs.
+
 ##  When I modify profile options and press "Save profile" button in DS4Windows app then settings are lost the next time I open the profile editor?
 * Maybe there are permission problems with the default profile folder and therefore DS4Windows app fails to write and modify profile files. This is especially true if you selected to install the profile folder under program files folder instead of under the default application profile folder. 
 * Open DS4Windows application and go to "Settings" tab page and click "Profile folder" link. It will take you to the current profile folder location (in case you don't remember where it is).
-
-## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
-* DS4Windows application requires Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries. See https://github.com/Ryochan7/DS4Windows/blob/jay/README.md web page for up to date information.
-* VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may upgrade to use more recent VC++ libraries by the time you read this web page).
-* Download required VC++ and .NET runtime libraries from Microsoft web page and install those before installing DS4Windows app and ViGem driver.
 
 ## Profile doesn't do what I expect it to do after re-mapping keys?
 * Try starting with a fresh new default profile in case there are some conflicting values. Press "new profile" button in DS4Windows app and select that profile as an active profile.
