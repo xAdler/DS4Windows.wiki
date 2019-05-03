@@ -53,7 +53,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 
 ## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
 * DS4Windows application requirs Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries.
-* VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may up upgraded to use more recent VC++ libraries by the time you read this web page).
+* VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may upgrade to use more recent VC++ libraries by the time you read this web page).
 * Download required VC++ and .NET runtime libraries from Microsoft web page and install those before installing DS4Windows app and ViGem driver.
 
 ## Profile doesn't do what I expect it to do after re-mapping keys?
