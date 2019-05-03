@@ -2,13 +2,13 @@
 
 If you have problems connecting a gamepad controller to DS4Windows or output virtual controller doesn't seem to work then please go through following troubleshooting steps at first
 
-At first you should learn how to use following tools to verify that a controller can register any button and analog axis activity
+In all cases you should learn (well, not much to be learned there) how to use following tools to verify that a controller can register any button and analog axis activity:
 * Joy.cpl = Windows gamepad/joystick control panel applet. You can run this command by typing this name in "Start menu" (press Windows key). Press "Properties" button for a selected gamepad controller and verify that it can register button activities.
 * HTML5gamepad test app = HTML5 gamepad web app in Chrome and Firefox browsers (https://html5gamepad.com/). Connect a controller to PC and press some buttons while this web page is open.
 * DS4Windows profile editor and "Controller Readings" tab page in options. This will show you input from an analog axies and the size of deadzone range (if defined in DS4Windows profile settings).
 
 ## General troubleshooting information
-* At first read "requirements" topics in the home page of DS4Windows app (https://github.com/Ryochan7/DS4Windows).
+* Read "requirements" topic in the home page of DS4Windows app (https://github.com/Ryochan7/DS4Windows).
 * Go through existing issue posts in https://github.com/Ryochan7/DS4Windows/issues web page. Try sorting issues by Newest/Recently updated/Most reactions options to see if the issue has been discussed earlier. Different sort order may reveal some old posts which are relevant to your issue.
 * Use "search" field on top left corner to search Ryochan7/DS4Windows issues by a relevant keyword. 
 * If you still cannot find a solution and get things working then post a new issue with following information: DS4Windows app version, Windows OS version, gamepad version (official DS4 Sony controller or 3rd party compatible controller), bluetooth or usb connection to PC, the content of Logs tabpage in DS4Windows application when you connect a controller and try to press buttons. And of course explaining the issue in details and what doesn't work as expected.
