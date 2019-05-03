@@ -1,0 +1,68 @@
+# Troubleshooting
+
+If you have problems connecting a gamepad controller to DS4Windows or output virtual controller doesn't seem to work then please go through following troubleshooting steps at first
+
+At first you should learn how to use following tools to verify that a controller can register any button and analog axis activity
+* Joy.cpl = Windows gamepad/joystick control panel applet. You can run this command by typing this name in "Start menu" (press Windows key). Press "Properties" button for a selected gamepad controller and verify that it can register button activities.
+* HTML5gamepad test app = HTML5 gamepad web app in Chrome and Firefox browsers (https://html5gamepad.com/). Connect a controller to PC and press some buttons while this web page is open.
+* DS4Windows profile editor and "Controller Readings" tab page in options. This will show you input from an analog axies and the size of deadzone range (if defined in DS4Windows profile settings).
+
+## General troubleshooting information
+* At first read "requirements" topics in the home page of DS4Windows app (https://github.com/Ryochan7/DS4Windows).
+* Go through existing issue posts in https://github.com/Ryochan7/DS4Windows/issues web page. Try sorting issues by Newest/Recently updated/Most reactions options to see if the issue has been discussed earlier. Different sort order may reveal some old posts which are relevant to your issue.
+* Use "search" field on top left corner to search Ryochan7/DS4Windows issues by a relevant keyword. 
+* If you still cannot find a solution and get things working then post a new issue with following information: DS4Windows app version, Windows OS version, gamepad version (official DS4 Sony controller or 3rd party compatible controller), bluetooth or usb connection to PC, the content of Logs tabpage in DS4Windows application when you connect a controller and try to press buttons. And of course explaining the issue in details and what doesn't work as expected.
+* If the issue is not just gamepad connection issue, but more like non-functioning profile re-mapping rules then zip and attach the profile file in your issue post (Github issue web page supports small attachment files and screenshot pictures).
+
+## Gamepad connection over bluetooth (BT)
+
+* At first try to connect the gamepad controller without running DS4Windows application. Windows OS should see the BT controller at first before DS4Windows has any hopes of using the controller over BT connection. 
+* If the BT controller is not detected by Windows OS then make sure your PS3/PS4 is shutdown because otherwise the controller may accidentally connect there. Unplug power cord from PS3/PS4 if the controller keeps on turning on the game console.
+* In Windows 10 you can pair BT devices via "Bluetooth and other devices" settings screen (just type in this name in Start menu or find it in Win10 settings dialogs). There should be "Add bluetooth or other devices" button. Press the button and Windows OS starts to look for bluetooth devices.
+* Now press both _Share_ and _PS_ buttons on DS4 controller at the same time for about 3-5 seconds. The DS4 lightbar should start to blink rapidly as an indication that it is trying to pair BT connection.
+* After a while the Windows OS should show you that a Wireless Controller has been connected. If the Windows asks for pairing code then enter 0000 pin code.
+* If DS4 has been successfully connected over BT then Windows OS should show it as "Wireless Controller" (run Joy.cpl command) unless you are running HidGuardian tool to hide certain physical controllers. More about HidGuardian tool later on in this web page.
+* Please note that not all bluetooth chipsets in laptops/PCs/usb dongles are compatible with DS4 controller. The BT chipset should be at least in 4.0 level and suppports BLE (Bluetooth Low Energy protocol).
+
+## Gamepad connection over USB
+* If you have any troubles connecting the controller over BT then try to connect the controller over usb cable. 
+* Run joy.cpl command to verify that the gamepad controller was detected by Windows OS (it may still be listed as Wireless Controller in Joy.cpl tool even when you connected it over usb cable).
+
+## Installing DS4Windows application and ViGem virtual gamepad driver
+* (Required) DS4Windows application. See https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide web page for more details where to download and how to install the DS4Windows app itself and required libraries. 
+* (Required) ViGem virtual gamepad driver created by Nefarius. DS4Win app uses that driver library to create virtual output gamepad controller devices on the fly. DS4Windows application installer installs the latest supported ViGem driver version if the app detects that the driver is missing. However, you can download and install the ViGem driver manually also before installing DS4Windows app.
+
+## "Double input" problem in games? Game does all sort of weird things when I press a button (second player drops in, cannot navigate in menus because focus moves two lines when I press a key just once etc)?
+* Use "Hide DS4 Controller" option in DS4Windows app to hide the physical controller from games. The game may see activity both from the physical controller and from a virtual output controller.
+* (Optional) HidGuardian filter driver to hide physical gamepad controllers from games. This tool is not required, but in some scenarios it is recommended tool if the "Hide DS4 Controller" option in DS4Windows app doesn't work in your system. See https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues web page for more info about exclusive mode in DS4Win app, double input problem in games and an optional HidGuardian tool.
+
+## DS4Windows "Logs" tabpage complains that "exclusive mode failed". What it means and what to do now?
+* See https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues web page for more details.
+* The fact is that DS4Windows application must be the first application opening a connection to a physical gamepad controller or the exclusive mode fails. Try to close apps you think may use gamepad controller and launch those apps only after you have started DS4Windows application and connected the gamepad controller.
+* HidGuardian tool is an alternative solution if exclusive mode really doesn't work in your environment.
+
+## Games don't see any controller (not the virtual gamepad controller or physical controller)?
+*  Check your DS4Window profile. If you have set "Hide DS4 Controller" option (Settings tab page) then the profile SHOULD NOT HAVE "Use DInput only" option checked. Untick this "Use DInput only" option because having both HideDS4Controller and UseDInputOnly options enabled at the same time means that DS4Windows app will hide the physical controller and it won't create an output virtual controller. The result is that you end up without any visible controllers.
+* Make sure the profile has either xbox360 or dualshock4 option selected in "Controller" option (new option in V1.7.6+ versions). This option is not directly linked to the type of physical controller you have. It is the type of output virtual gamepad controller. If a game supports DS4 controller symbols then you may want to use dualshock4 output controller type instead of the default xbox360. However, not all games support DS4 controller type.
+
+##  When I modify profile options and press "Save profile" button in DS4Windows app then settings are lost the next time I open the profile editor?
+* Maybe there are permission problems with the default profile folder and therefore DS4Windows app fails to write and modify profile files. This is especially true if you selected to install the profile folder under program files folder instead of under the default application profile folder. 
+* Open DS4Windows application and go to "Settings" tab page and click "Profile folder" link. It will take you to the current profile folder location (in case you don't remember where it is).
+
+## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
+* DS4Windows application requirs Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries.
+* VigEm driver requires Visual-C++ 2010 runtime libraries (at least the current version. Some upcoming new version of that driver may up upgraded to use more revent VC++ libraries by the time you read this web page).
+* Download VC++ 2010 runtime libraries from Microsoft web page and install it before installing DS4Windows app and ViGem driver.
+
+## Profile doesn't do what I expect it to do after re-mapping keys?
+* Try starting with a fresh new default profile in case there are some conflicting values. Press "new profile" button in DS4Windows app and select that profile as an active profile.
+* Make sure the profile is active for the controller (see DS4Windows "Logs" tab page. It should list which profile was loaded when you connected the controller).
+* Have you enabled "auto profile" option to change the profile automatically based on the foreground running application? Try disabling that feature if it helps to make sure that correct profile is picked up while you are testing a profile.
+* Make sure there are no special actions bind to a key you are trying to re-map in Controls tabpage of a profile. Having both re-map rule and special action for the same key may cause conflicts (or the key does more than you expected it to do).
+* Use Joy.cpl and html5gamepad test apps to verify button and analog axis activity.
+ 
+## Link list
+* Home page: https://github.com/Ryochan7/DS4Windows 
+* Wiki docs: https://github.com/Ryochan7/DS4Windows/wiki
+* Exclusive mode/HidGuardian tool: https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues
+* Settings: https://github.com/Ryochan7/DS4Windows/wiki/Settings
