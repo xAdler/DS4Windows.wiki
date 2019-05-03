@@ -8,7 +8,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * DS4Windows profile editor and "Controller Readings" tab page in options. This will show you input from an analog axies and the size of deadzone range (if defined in DS4Windows profile settings).
 
 ## General troubleshooting information
-* Read "requirements" topic in the home page of DS4Windows app (https://github.com/Ryochan7/DS4Windows).
+* Read "requirements" topic in the home page of DS4Windows app (https://github.com/Ryochan7/DS4Windows/blob/jay/README.md).
 * Go through existing issue posts in https://github.com/Ryochan7/DS4Windows/issues web page. Try sorting issues by Newest/Recently updated/Most reactions options to see if the issue has been discussed earlier. Different sort order may reveal some old posts which are relevant to your issue.
 * Use "search" field on top left corner to search Ryochan7/DS4Windows issues by a relevant keyword. 
 * If you still cannot find a solution and get things working then post a new issue with following information: DS4Windows app version, Windows OS version, gamepad version (official DS4 Sony controller or 3rd party compatible controller), bluetooth or usb connection to PC, the content of Logs tabpage in DS4Windows application when you connect a controller and try to press buttons. And of course explaining the issue in details and what doesn't work as expected.
@@ -52,7 +52,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * Open DS4Windows application and go to "Settings" tab page and click "Profile folder" link. It will take you to the current profile folder location (in case you don't remember where it is).
 
 ## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
-* DS4Windows application requires Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries.
+* DS4Windows application requires Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries. See https://github.com/Ryochan7/DS4Windows/blob/jay/README.md web page for up to date information.
 * VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may upgrade to use more recent VC++ libraries by the time you read this web page).
 * Download required VC++ and .NET runtime libraries from Microsoft web page and install those before installing DS4Windows app and ViGem driver.
 
