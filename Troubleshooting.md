@@ -14,6 +14,8 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * If you still cannot find a solution and get things working then post a new issue with following information: DS4Windows app version, Windows OS version, gamepad version (official DS4 Sony controller or 3rd party compatible controller), bluetooth or usb connection to PC, **the content of Logs tabpage in DS4Windows application when you connect a controller and try to press buttons**. And of course explaining the issue in details and what doesn't work as expected.
 * If the issue is not just gamepad connection issue, but more like non-functioning profile re-mapping rules then zip and attach the profile file in your issue post (Github issue web page supports small attachment files and screenshot pictures).
 
+***
+
 ## Gamepad connection over bluetooth (BT)
 
 * At first try to connect the gamepad controller without running DS4Windows application. Windows OS should see the BT controller at first before DS4Windows has any hopes of using the controller over BT connection. 
@@ -29,16 +31,23 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * If you have any troubles connecting the controller over BT then try to connect the controller over usb cable. 
 * Run joy.cpl command to verify that the gamepad controller was detected by Windows OS (it may still be listed as Wireless Controller in Joy.cpl tool even when you connected it over usb cable).
 
+***
+
 ## Installing DS4Windows application and ViGem virtual gamepad driver
 * (Required) DS4Windows application. See https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide web page for more details where to download and how to install the DS4Windows app itself and required libraries. 
 * (Required) ViGem virtual gamepad driver created by Nefarius. DS4Win app uses that driver library to create virtual output gamepad controller devices on the fly. DS4Windows application installer installs the latest supported ViGem driver version if the app detects that the driver is missing. However, you can download and install the ViGem driver manually also before installing DS4Windows app.
+
+***
 
 ## Nothing works and DS4Windows app and VigEm driver connection silently doesn't do anything?
 * DS4Windows application requires Microsoft .NET Framework 4.6.2 or newer framework and Visual-C++ 2017 runtime libraries. See https://github.com/Ryochan7/DS4Windows/blob/jay/README.md web page for up to date information.
 * VigEm driver requires Visual-C++ 2017 runtime libraries (at least the current version. Some upcoming new version of that driver may upgrade to use more recent VC++ libraries by the time you read this web page).
 * Download required VC++ and .NET runtime libraries from Microsoft web page and install those before installing DS4Windows app and ViGem driver.
+* If DS4Windows app installer keeps complaining that ViGem driver installation failed or the ViGem driver is missing then try to install ViGem driver separately before running DS4Windows application. Download the latest ViGem driver from https://github.com/ViGEm/ViGEmBus/releases web page (DS4Windows app installer uses the same site to download the driver if installer detects that ViGem driver is missing).
 * There has been cases where existing config and profile files (after upgrading from veeery old versions to the latest version) have some weird options and this causes problems. Test DS4Windows app with a new default configuration and profile files by deleting all files and _profile_ subfolder in %APPDATA%\DS4Windows\ folder (or backup existing files to a zip archive before deleting existing config files). 
 * Windows 7 needs certain Microsoft hotfixes in order to support the digital signature of ViGem driver. The original Windows 7 doesn't support more recent encryption protocols used to sign drivers, but those missing protocols can be installed by downloading and installing following Microsoft hotfixes. Make sure to download either 64 bit or 32 bit version depending on the bitness of your Windows 7 installation and install Win7 service pack 1 if it is missing. https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929. See also https://docs.vigem.org/#!vigem-bus-driver-installation.md for more information.
+
+***
 
 ## "Double input" problem in games? Game does all sort of weird things when I press a button (second player drops in, cannot navigate in menus because focus moves two lines when I press a key just once etc)?
 * Use "Hide DS4 Controller" option in DS4Windows app to hide the physical controller from games. The game may see activity both from the physical controller and from a virtual output controller.
@@ -49,15 +58,21 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * The fact is that DS4Windows application must be the first application opening a connection to a physical gamepad controller or the exclusive mode fails. Try to close apps you think may use gamepad controller and launch those apps only after you have started DS4Windows application and connected the gamepad controller.
 * HidGuardian tool is an alternative solution if exclusive mode really doesn't work in your environment.
 
+***
+
 ## Games don't see any controller (not the virtual gamepad controller or physical controller)?
 *  Check your DS4Window profile. If you have set "Hide DS4 Controller" option (Settings tab page) then the profile SHOULD NOT HAVE "Use DInput only" option checked. Untick this "Use DInput only" option because having both HideDS4Controller and UseDInputOnly options enabled at the same time means that DS4Windows app will hide the physical controller and it won't create an output virtual controller. The result is that you end up without any visible controllers.
 * Make sure the profile has either xbox360 or dualshock4 option selected in "Controller" option (new option in V1.7.6+ versions). This option is not directly linked to the type of physical controller you have. It is the type of output virtual gamepad controller. If a game supports DS4 controller symbols then you may want to use dualshock4 output controller type instead of the default xbox360. However, not all games support DS4 controller type.
 * Open Device Manager in Windows OS and make sure there are no warning icons under "Human Interface Devices" (HID) devices or HID device drivers in disabled state. See the same under "System Devices" for "Virtual Gamepad Emulation Bus" and "HidGuardian Virtual Device" drivers (if you use HidGuardian driver, it is just an optional tool). 
 * Make a note about the version of "Virtual Gamepad Emulation Bus" and "HidGuardian Virtual Device" drivers if you need to post a new problem/bug report and the problem is related to a controller connectivity issue.
 
+***
+
 ## Gamepad inputs seem to be sometimes lost, especially when I press several buttons at the same time
 * Check your profile. Is "Flush HID" option checked? Untick this option because usually this option is not needed. This option would just cause the Windows OS level HID queue to be flushed each time DS4Windows app reads the current state of a controller. This may lead to lost inputs and causes extra burden to HID device driver level.
 * This option is a legacy option used in very early versions of DS4Windows app to overcome a potential problem of "flooding" of HID message queue. New default profiles should have this option unticked, but feel free to play around with this option if you have some latency problems in BT or in game inputs.
+
+***
 
 ##  When I modify profile options and press "Save profile" button in DS4Windows app then settings are lost the next time I open the profile editor?
 * Maybe there are permission problems with the default profile folder and therefore DS4Windows app fails to write and modify profile files. This is especially true if you selected to install the profile folder under program files folder instead of under the default application profile folder. 
@@ -69,6 +84,8 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * Have you enabled "auto profile" option to change the profile automatically based on the foreground running application? Try disabling that feature if it helps to make sure that correct profile is picked up while you are testing a profile.
 * Make sure there are no special actions bind to a key you are trying to re-map in Controls tabpage of a profile. Having both re-map rule and special action for the same key may cause conflicts (or the key does more than you expected it to do).
 * Use Joy.cpl and html5gamepad test apps to verify button and analog axis activity.
+
+***
  
 ## Link list
 * Home page: https://github.com/Ryochan7/DS4Windows 
