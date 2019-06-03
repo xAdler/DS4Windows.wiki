@@ -37,6 +37,10 @@ Improved Gyro Tilt controls will be desired to allow a DS4 to be used as a pseud
 
 Allowing for mixed XInput and mouse controls will be desired for the best gameplay experience for Half-Life 2. RS would be mapped to mouse controls and the rest of a DS4 would be mapped to an XInput controller
 
+**Star Wars: Shadows of the Empire**
+
+This note is about the PC port of the game. **Square stick output** is required in order to have a decent corner turn speed. Some enemies can be quite fast and the normal turn speed at a diagonal can be very slow and put you at a disadvantage. The game expects an analog stick to have (1.0, 1.0) output but using a normal circle output range at a diagonal outputs values around (0.75, 0.75). The Boba Fett fight would be almost impossible without that square stick range.
+
 **Torchlight 2**
 
 **Absolute mouse mode** would be desired so that the mouse cursor can stay focused around the player. Enabling an **outer layer zone** for an analog stick would allow a mapping to be active the entire time that the analog stick is beyond the assigned dead zone. This would be used to hold the ` key (I think) so that a player would move in the direction of the mouse position.
