@@ -2,9 +2,9 @@
 
 ## Controller
 
-DS4Windows application can read input from an official Sony DS4 gamepad controllers plus from several 3rd party DS4 compatible gamepads, run through inputs via re-mapping and macro rules defined in a profile and then output the result via a virtual gamepad controller device (or via keyboard and mouse event queue if those options are used in re-mapping rules). Games would see button and analog axis movements through this virtual gamepad device.
+DS4Windows application can read input from an official Sony DS4 gamepad controllers plus from several 3rd party DS4 compatible gamepads, run through inputs via re-mapping and macro rules defined in a profile and then output the result to a virtual gamepad controller device (or into keyboard and mouse event queues if those options are used in re-mapping rules). Games would see button and analog axis movements through this virtual output gamepad device.
 
-Profile can set the type of virtual output device via "Controller" option in a profile. 
+Profile can set the type of virtual output device using "Controller" option. The default type of the virtual output gamepad device is xbox360 controller, because most games on Windows support this xinput device. If a game supports DS4 gamepad then you can alternatively set the output device type as dualshock4. 
 
 ```
 Controller: xbox360 or DualShock4
