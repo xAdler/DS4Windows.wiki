@@ -16,7 +16,6 @@ This page is dedicated to list all Bluetooth adapters/dongles known to be compat
 ## USB Adapters
 |Adapter| Version of DS4Windows | Comment |
 |---|---|---|
-|[ASUS BT-400](#)   | 1.7.12  |  |
 ## Chipsets
 | Chipset | Version of DS4Windows | Comment |
 |---|---|---|
