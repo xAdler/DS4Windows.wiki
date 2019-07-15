@@ -16,6 +16,7 @@ This page is dedicated to list all Bluetooth devices known to be compatible or i
 ## USB Adapters
 |Adapter| Version of DS4Windows | Comment |
 |---|---|---|
+|[TP-Link UB400] (#)|? ||
 ## Chipsets
 | Chipset | Version of DS4Windows | Comment |
 |---|---|---|
