@@ -1,4 +1,4 @@
-This page is dedicated to list all Bluetooth adapters/dongles known to be compatible or incompatible with PS4 Controllers. Feel free to add items to this list.
+This page is dedicated to list all Bluetooth devices known to be compatible or incompatible with PS4 Controllers + DS4Windows. Feel free to add items to this list.
 
 # Compatible
 ## USB Adapters
