@@ -70,6 +70,13 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 
 ***
 
+## Steam doesn't see the virtual output controller if a profile uses the Dualshock4 output type. Steam see the virtual controller only if DS4Windows uses xbox360 output controller type.
+* There has been few reports about how the latest version of Steam client actively ignores its DS4 gamepad support if it detects that DS4Windows.exe (and few others) process is running. The simple solution is to rename DS4Windows.exe executable to for example DS4WinApp.exe name.
+* Please note that you have to do this renaming again when you update the DS4Windows to a new version (manually or letting the DS4Windows autoupdater to do t).
+https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
+
+***
+
 ## Gamepad inputs seem to be sometimes lost, especially when I press several buttons at the same time
 * Check your profile. Is "Flush HID" option checked? Untick this option because usually this option is not needed. This option would just cause the Windows OS level HID queue to be flushed each time DS4Windows app reads the current state of a controller. This may lead to lost inputs and causes extra burden to HID device driver level.
 * This option is a legacy option used in very early versions of DS4Windows app to overcome a potential problem of "flooding" of HID message queue. New default profiles should have this option unticked, but feel free to play around with this option if you have some latency problems in BT or in game inputs.
