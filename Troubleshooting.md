@@ -70,7 +70,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 
 ***
 
-## Steam doesn't see the virtual output controller if a profile uses the Dualshock4 output type. Steam see the virtual controller only if DS4Windows uses xbox360 output controller type.
+## Steam doesn't see the virtual output controller if a profile uses the Dualshock4 output type. Steam sees the DS4 controller only if DS4Windows uses xbox360 output controller type.
 * There has been few reports about how the latest version of Steam client actively ignores its DS4 gamepad support if it detects that DS4Windows.exe (and few others) process is running. The simple solution is to rename DS4Windows.exe executable to for example DS4WinApp.exe name.
 * Please note that you have to do this renaming again when you update the DS4Windows to a new version (manually or letting the DS4Windows autoupdater to do t).
 https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
