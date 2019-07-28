@@ -180,6 +180,8 @@ Steering wheel axis anti-deadzone: If a game was originally made for analog stic
 DS4Windows application has a built-in UDP server which various applications (CemuHook, PadTest) can use to read gamepad status and feed gamepad events. By default this is disabled, but if you enable it then you can define optional listen address of the UDP Server and UDP port number. The default address is 127.0.0.1 which allows only local host connections (no remote incoming connections allowed). Other addresses allow remote incoming connections, but use those only if you can trust your network or secure the UDP server and port address using a VPN tunnel (PC or network router vpn tool).
 
 ```
-UDP Server 127.0.0.1 (default, localhost only, no remote connections) | 0.0.0.0 (all ipv4 interfaces, remote connections allowed) | specific IP address (ipv4 interface to listen incoming connections, remote connections allowed) 
+UDP Server 127.0.0.1 (default, localhost only, no remote connections)
+           0.0.0.0 (all ipv4 interfaces, remote connections allowed)
+           specific IP address (ipv4 interface to listen incoming connections, remote connections allowed) 
 UDP Port 26760
 ```
