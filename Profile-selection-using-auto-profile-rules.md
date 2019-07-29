@@ -2,9 +2,9 @@
 
 DS4Windows application supports several profiles with different mapping rules for keys and buttons, because not all games work the best using the same gamepad setup.
 
-User can manually choose an active profile via DS4Windows settings screen, through command line interface or setting up an automatic bind between foreground processes and profiles.
+User can manually choose an active profile via DS4Windows settings screen, through command line interface or setting up an automatic linking between foreground processes and profiles.
 
-Automatic bind is done via Auto-Profile list in DS4Windows settings. The auto-profile setting can change a profile automatically when an active foreground process is changed (ie. a new application is launched). A match between a profile and process is defined using a process path and/or window title keywords (since V1.7.13 version).
+Automatic profile switching is defined via Auto-Profile list in DS4Windows settings. The auto-profile setting can change a profile automatically when an active foreground process is changed (ie. a new application is launched). A match between a profile and process is defined using a process path and/or window title keywords (since V1.7.13 version).
 
 Path = Process path (fex c:\apps\steam\eurotruck2.exe).
 Window title = The title of an active window (fex Calculator).
