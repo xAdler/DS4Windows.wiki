@@ -88,7 +88,7 @@ Custom: User customized output curve (a graphical web app to draw the curve)
 The custom option uses bezier curve to tweak the output curve. In practice bezier curve supports both easein and easeout curves (or both at the same time). 
 [Custom output curve web app](http://htmlpreview.github.io/?https://github.com/Ryochan7/DS4Windows/blob/jay/DS4Windows/BezierCurveEditor/index.html)
 
-To some degree it is possible to achieve similar results just using the custom output curve setting than using dead-zone, sensitivity and max zone settings together to tweak the input and output curve of an analog axis. 
+To some degree it is possible to achieve similar results just using the custom output curve setting than using dead-zone, sensitivity and max zone settings together to tweak the output curve of an analog axis. 
 
 
 # Sensitivity
