@@ -14,6 +14,6 @@ Stop/Start commands does the same as "Stop/Start" button in DS4Windows settings 
  
 Shutdown command disconnects all controllers and shutdowns the DS4Windows main process (ie. the application is closed).
 
-LoadProfile/LoadTempProfile commands load and activates a profile. For example "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. This is useful command if you use a batch files to launch certain games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
+LoadProfile/LoadTempProfile commands load and activates a profile. For example "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
 
 Note! The -command keyword needs to be in lowercase letters.
