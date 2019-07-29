@@ -70,7 +70,26 @@ RS: 4
 
 ## Output Curve
 
-Assigning an output curve is mainly useful for RS when emulating a mouse. When emulating a mouse with RS, I would recommend using the **Enhanced Precision** setting. Otherwise, using the **Linear** setting and tweaking the other mapping settings will be what you will probably want.
+You can assign an output curve to LS/RS/L2/R2/SA axies when the normal linear curve doesn't work well in some use cases. This is especially useful if LS/RS stick is used to emulate a mouse because the normal linear output curve doesn't give a "mouse like feeling" or precision. Predefined _enhanced precision_ output curve works well when a stick is used as a mouse. 
+
+Custom output curve is useful when you need, for example, more accurate aiming precision in a game and the default linear curve is too fast in the beginning of the curve. The custom output curve option lets you to tweak the curve to feel better.
+
+DS4Windows supports following output curve options:
+```
+Linear: The normal default output curve.
+Enhanced Precision: Slower output curve in the beginning, but gets faster towards the end of the curve.
+Quadratic: Slow easein curve (easein quadratic).
+Cubic: Very slow easein curve (easein cubic).
+Easeout quad: Fast in, but the curve gets slower towards the end of the curve.
+Easeout cubic: Very fast in, but slow easeout.
+Custom: User customized output curve (a graphical web app to draw the curve)
+```
+
+The custom option uses bezier curve to tweak the output curve. In practice bezier curve supports both easein and easeout curves (or both at the same time). 
+[Custom output curve web app](http://htmlpreview.github.io/?https://github.com/Ryochan7/DS4Windows/blob/jay/DS4Windows/BezierCurveEditor/index.html)
+
+To some degree it is possible to achieve similar results just using the custom output curve setting than using dead-zone, sensitivity and max zone settings together to tweak the input and output curve of an analog axis. 
+
 
 # Sensitivity
 
