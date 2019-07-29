@@ -21,8 +21,17 @@ For example "notepad.exe$" path keyword would match with "C:\windows\notepad.exe
 Using both path and window title keywords at the same time allows to setup different profiles for Windows Store applications (before V1.7.13 version this was not possible). WinStore apps share the same _c:\windows\system32\applicationFrameHost.exe_ process name, but have a different window title.
 
  
-** Show auto-profile debug messages
+## Show auto-profile debug messages
 
 If this option is enabled in auto-profile settings screen then the "Logs" tab page of DS4Windows screens shows detailed debug messages about process and window title names and how those match an auto-profile rules. This is useful when a new process needs a special auto-profile rule, but the correct path or window title is not obvious. Enable this option only when you need to fine tune auto-profile rules, but keep it off in a normal usage of DS4Windows because it generates lots of debug messages.
+
+## Setting "do not change profile" rule
+
+By default the DS4Windows app reverts back to default profile when an unknown process is the active foreground process and none of the auto-profile rules match with the process or window title. Sometimes it may be useful to indicate DS4Windows that a profile should not be reverted back to default profile and just leave the currently active profile as is when certain process is running in foreground. 
+
+For example _c:\windows\explorer.exe_ process is activated during task switching or when a desktop is an active. If the auto-profile rule doesn't choose any custom profiles and leaves all controllers in "(none)" profile option then this kind of auto-profile rule would not do anything (ie. the rule would not change a profile nor it would not revert back to default profile).
+
+
+***
 
 ![Auto-Profile rule editor](https://user-images.githubusercontent.com/35538525/61087286-e137c680-a43d-11e9-837a-fb72f62e489f.png)
