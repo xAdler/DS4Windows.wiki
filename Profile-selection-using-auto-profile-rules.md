@@ -18,9 +18,9 @@ ABC$ = Match ABC keyword at the end of the path or title
 ```
 For example "notepad.exe$" path keyword would match with "C:\windows\notepad.exe" and "c:\windows\system32\notepad.exe" process names, but does not match with "c:\apps\notepad.exe.plusplus.exe".
 
-Using both path and window title keywords at the same time allows to setup different profiles for Windows Store applications (before V1.7.13 version this was not possible). WinStore apps share the same _c:\windows\system32\applicationFrameHost.exe_ process name, but have a different window title.
+Using both path and window title keywords at the same time allows to setup auto-profile rules to select different profiles for applications which share the same process but different window title. For example Windows Store apps share the same _c:\windows\system32\applicationFrameHost.exe_ process name. Before V1.7.13 version it was not possible to choose a different profile automatically for WinStore apps, but now it is possible by setting up both path and title keywords.
 
- 
+
 ## Show auto-profile debug messages
 
 If this option is enabled in auto-profile settings screen then the "Logs" tab page of DS4Windows screens shows detailed debug messages about process and window title names and how those match an auto-profile rules. This is useful when a new process needs a special auto-profile rule, but the correct path or window title is not obvious. Enable this option only when you need to fine tune auto-profile rules, but keep it off in a normal usage of DS4Windows because it generates lots of debug messages.
