@@ -101,3 +101,5 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * Wiki docs: https://github.com/Ryochan7/DS4Windows/wiki
 * Exclusive mode/HidGuardian tool: https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues
 * Settings: https://github.com/Ryochan7/DS4Windows/wiki/Settings
+* The latest Microsoft .NET framework runtime library installation: https://dotnet.microsoft.com/download/dotnet-framework
+* The latest Visual C++ runtime library installation: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
