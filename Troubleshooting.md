@@ -104,3 +104,4 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * Settings: https://github.com/Ryochan7/DS4Windows/wiki/Settings
 * The latest Microsoft .NET framework runtime library installation: https://dotnet.microsoft.com/download/dotnet-framework
 * The latest Visual C++ runtime library installation: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+* HTML5 gamepad web app to test controller activity: https://html5gamepad.com
