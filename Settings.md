@@ -18,7 +18,7 @@ Controller: xbox360 or DualShock4
 A deadzone represents the region of an axis that should be considered as having zero output.
 Having a deadzone in place will better ensure that there is no accidental output value generated
 by having your finger at rest on an analog stick or trigger and no accidental output value is generated
-from an axis that does not return to the absolute resting position.
+from an axis that does not return to the absolute resting position. This is especially important if you re-map an analog LS or RS axis to digital buttons (for example D-pad buttons). A digital button is either on or off, so having a deadzone in LS/RS analog axis makes sure that an analog axis drifting is not constantly converted as digital button event. Some controllers may require bigger deadzone than others because of hardware differences.
 
 ```
 LS: 0.09
