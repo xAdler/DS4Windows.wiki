@@ -183,6 +183,14 @@ Steering wheel axis anti-deadzone: If a game was originally made for analog stic
 
 DS4Windows app has a special actions functionality where a gamepad key or keys can be linked to a certain special action. The special action can run macros, load profiles, launch external programs and so on.
 
+## Special action "Record macro" (=run a macro) options
+* Scan code = Sends out keyboard key events using Windows scan code values (sometimes this works better than using ascii key codes).
+* Run on trigger release = The special action macro is NOT run when a trigger key was pressed down. The macro is run when the trigger key is released.
+* Synchronized run = It is possible to define multiple macros to the same trigger key. For example one macro as a normal key down macro and other macro as a "run on trigger release" macro. In this scenario it is often required that the key down macro is completed before the key release macro is run. If these two macros don't have "synchronized run" option then those macros may run interleaved if the trigger key was pressed and immediately released (ie. key release macro is fired already before the key down macro was completed). Synchronized option makes sure that previous macro is completed before the next macro is run for the same trigger key (FirstIn-FirstOut order of macros).
+* Keep key state = By default macro resets all keys used in a macro back to their default state then a macro is completed. If macro doesn't explicitly send key up event then DS4Windows will do it automatically. If this "keep key state" option is set then DS4Windows won't automatically reset key states, so if macro leaves a key state in down state then it continues to be in that state until you press that key to generate a key up event.
+* Repeat while held = Macro is automatically repeated as long the trigger key is held down.
+
+
 ## How to do "auto-fire" type of trigger button using a special actions?
 
 Auto-fire trigger in this context means that you keep holding a trigger key down and then DS4Windows application will automatically send out periodic key down/key up/key down/key up and so on events to a game as long you keep holding down a game.
