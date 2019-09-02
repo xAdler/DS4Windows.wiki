@@ -198,7 +198,7 @@ If you want to do this via special actions then in V1.7.16+ version you can do i
 
 
 
-## How to change a profile on the fly via a certain gamepad button?
+## How to change a profile on the fly via a certain gamepad button using a special action?
 * DS4Windows application supports a general "Swipe touchpad to change profile" option. However, it cycles through all profiles. You cannot define which profiles are cycled through. Also, using touchpad for mouse and swipe to change profiles may be a bit difficult because of DS4Windows app may sometimes detect the swipe as "mouse movement" event.
 * To load a certain profile you can create a special action with a type of "Load profile" and then bind a certain gamepad key (or multiple keys) to that action. 
 * Load Profile -special action supports three operating modes: 
