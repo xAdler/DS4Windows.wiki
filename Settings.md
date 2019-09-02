@@ -195,7 +195,7 @@ If you want to do this via special actions then in V1.7.16+ version you can do i
 * Modify delays between key down and key up events to something you want to have as a rate of auto-firing (for example 40 ms). Make sure there is a delay after the key up event also because otherwise the next key down event would be fired too fast (see the picture).
 * Choose "Repeat while held" option in a special action options.
 * Note! If you use the same gamepad key as a special action trigger key and in a macro then you have to unbind the regular key rule from the trigger key and let only the macro to drive the status of that key.
-
+![SpecAction_AutoFireGamepadKey](https://user-images.githubusercontent.com/35538525/64101556-c6673b80-cd76-11e9-99e3-69eedd05454c.png)
 
 
 ## How to change a profile on the fly via a certain gamepad button using a special action?
