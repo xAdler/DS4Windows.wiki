@@ -94,6 +94,7 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * Have you enabled "auto profile" option to change the profile automatically based on the foreground running application? Try disabling that feature if it helps to make sure that correct profile is picked up while you are testing a profile.
 * Make sure there are no special actions bind to a key you are trying to re-map in Controls tabpage of a profile. Having both re-map rule and special action for the same key may cause conflicts (or the key does more than you expected it to do).
 * If you have re-mapped an analog RS or LS stick to a digital button or key, but it is causing constant on/off button events even when a stick is not moved around then check the deadzone setting of the analog axis. Analog sticks are hardly ever completely stable or don't always return to absolute center position when a stick is released (springs wear out or dust inside a controller). By setting a deadzone to analog axis solves this issue. See Settings documentation page for more info.
+* If you use "gyro mouse" or "gyro joystick" functionality (ie. motion sensor drives mouse or LS/RS stick) then make sure you have set a big enough deadzone to LS/RS stick to avoid double feeding the mouse or LS/RS output events. If LS/RS doesn't have deadzone then it may override gyro events because stick is never completely stable in a hardware level even when you don't touch the stick.
 * Use Joy.cpl and html5gamepad test apps to verify button and analog axis activity.
 
 ***
