@@ -181,14 +181,26 @@ Steering wheel axis anti-deadzone: If a game was originally made for analog stic
 
 # Macros and Special Actions
 
-## How to do "auto-fire" type of trigger button?
-* Auto-fire trigger in this context means that you keep holding a trigger key down and the DS4Windows application will automatically send out periodic key down/key up/key down/key up and so on events to a game.
-* _TODO better explanation_. For now see the following issue post: https://github.com/Ryochan7/DS4Windows/issues/678
+DS4Windows app has a special actions functionality where a gamepad key or keys can be linked to a certain special action. The special action can run macros, load profiles, launch external programs and so on.
+
+## How to do "auto-fire" type of trigger button using a special actions?
+
+Auto-fire trigger in this context means that you keep holding a trigger key down and then DS4Windows application will automatically send out periodic key down/key up/key down/key up and so on events to a game as long you keep holding down a game.
+
+DS4Windows V1.7.16+ version supports new options in "Record Macro" (=run macro) special action which makes it easy to implement auto-fire type of macro. Earlier versions of DS4Windows made this possible only via macros defined via keybord/gamepad key mapping table. See following issue post for more info about this kind of solution: https://github.com/Ryochan7/DS4Windows/issues/678
+
+If you want to do this via special actions then in V1.7.16+ version you can do it like this:
+* Define a special action with type of "Record Macro" and select for example "Cross" key as trigger key.
+* Record a macro with "record delays" option and record one key down and key up event using a gamepad key you want to auto-fire.
+* Modify delays between key down and key up events to something you want to have as a rate of auto-firing (for example 40 ms). Make sure there is a delay after the key up event also because otherwise the next key down event would be fired too fast (see the picture).
+* Choose "Repeat while held" option in a special action options.
+* Note! If you use the same gamepad key as a special action trigger key and in a macro then you have to unbind the regular key rule from the trigger key and let only the macro to drive the status of that key.
+
+
 
 ## How to change a profile on the fly via a certain gamepad button?
 * DS4Windows application supports a general "Swipe touchpad to change profile" option. However, it cycles through all profiles. You cannot define which profiles are cycled through. Also, using touchpad for mouse and swipe to change profiles may be a bit difficult because of DS4Windows app may sometimes detect the swipe as "mouse movement" event.
-* DS4Windows app supports also binding special actions to a gamepad keys. Special action can run macros, load profiles, launch external programs and so on.
-* You can create a special action with "Load profile" action, bind that special action to a certain key (or key combination) and select a profile to be loaded. 
+* To load a certain profile you can create a special action with a type of "Load profile" and then bind a certain gamepad key (or multiple keys) to that action. 
 * Load Profile -special action supports three operating modes: 
 * _Mode 1: Trigger+Untrigger key defined_ (trigger and untrigger keys can be the same or different keys): Pressing the trigger will load the specified profile. This profile remains active until you press the untrigger key to unload the loaded profile and go back to default profile. You cannot change to yet-another profile until you press untrigger key.
 * _Mode 2: Only trigger key defined_ (ie. untrigger undefined): Pressing the trigger key will load the specified profile. This profile remains active, but if the new profile has another load profile special action defined then you can move on to that profile by pressing the trigger key (the trigger key of the another special action can be the same as in the previous special action). This allows you to link unlimited number of certain profiles to a gamepad key and each time you press the key DS4Windows app will move on to the next profile. Until "the last profile" loads the first profile again and the profile sequence starts again from the beginning. Tip. Each profile may have a different lightbar color to indicate which profile is active. 
