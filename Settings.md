@@ -193,7 +193,7 @@ DS4Windows app has a special actions functionality where a gamepad key or keys c
 
 ## How to do "auto-fire" type of trigger button using a special action?
 
-Auto-fire trigger in this context means that you keep holding a trigger key down and then DS4Windows application will automatically send out periodic key down/key up/key down/key up and so on events to a game as long you keep holding down a game.
+Auto-fire trigger in this context means that you keep holding a trigger key down and DS4Windows application will automatically send out periodic _key down/key up/key down/key up_ events to a game as long you keep holding down the trigger key.
 
 DS4Windows V1.7.16+ version supports new options in "Record Macro" (=run macro) special action which makes it easy to implement auto-fire type of macro. Earlier versions of DS4Windows made this possible only via macros defined via keybord/gamepad key mapping table. See following issue post for more info about this kind of solution: https://github.com/Ryochan7/DS4Windows/issues/678
 
@@ -202,7 +202,7 @@ If you want to do this via special actions then in V1.7.16+ version you can do i
 * Record a macro with "record delays" option and record one key down and key up event using a gamepad key you want to auto-fire.
 * Modify delays between key down and key up events to something you want to have as a rate of auto-firing (for example 40 ms). Make sure there is a delay after the key up event also because otherwise the next key down event would be fired too fast (see the picture).
 * Choose "Repeat while held" option in a special action options.
-* Note! If you use the same gamepad key as a special action trigger key and in a macro then you have to unbind the regular key rule from the trigger key and let only the macro to drive the status of that key.
+* Note! If you use the same gamepad key both as an auto-fired macro key and as a trigger key then you have to unbind the regular key rule from the trigger key and let only the macro to drive the status of that key.
 ![SpecAction_AutoFireGamepadKey](https://user-images.githubusercontent.com/35538525/64101556-c6673b80-cd76-11e9-99e3-69eedd05454c.png)
 
 
