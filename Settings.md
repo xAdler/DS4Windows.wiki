@@ -191,7 +191,7 @@ DS4Windows app has a special actions functionality where a gamepad key or keys c
 * Repeat while held = Macro is automatically repeated as long the trigger key is held down.
 
 
-## How to do "auto-fire" type of trigger button using a special actions?
+## How to do "auto-fire" type of trigger button using a special action?
 
 Auto-fire trigger in this context means that you keep holding a trigger key down and then DS4Windows application will automatically send out periodic key down/key up/key down/key up and so on events to a game as long you keep holding down a game.
 
