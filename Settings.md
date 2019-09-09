@@ -123,7 +123,7 @@ Smoothing: On
 Smooth Weight: 0.500
 ```
 
-Gyro Mouse Joystick
+# Gyro Mouse Joystick
 
 Mouse Joystick is an output type for the gyro that is useful for games that do not allow simultaneous XInput + mouse input. Using that output mode, the gyro will be mapped to the Xbox 360 Right Stick but it will fake relative motion to mimic mouse control. Although not as precise as Gyro Mouse, Mouse Joystick works pretty well for games that only work well with a controller. The sensitivity of the stick can be customized along with the minimum output of the right stick that will be seen by the game. It will also be necessary to increase the stick/camera sensitivity in game to minimize controller rotation.
 
