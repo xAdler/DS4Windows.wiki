@@ -25,6 +25,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * After a while the Windows OS should show you that a Wireless Controller has been connected. If the Windows asks for pairing code then enter 0000 pin code.
 * If DS4 has been successfully connected over BT then Windows OS should show it as "Wireless Controller" (run Joy.cpl command) unless you are running HidGuardian tool to hide certain physical controllers. More about HidGuardian tool later on in this web page.
 * If the DS4 controller seems to have significant input lag over BT connection then check at least following things: Set the power saving plan of the PC to "High Performance" (usually the default in Win10 is balanced), check Windows Device Manager and disable "turn off this device to save power" option in bluetooth device driver (untick the option).  
+* There has been reports that GeForce Overlay support has caused extra lag in BT communication. Try to disable GeForce Overlay supports in NVidia GeForce settings.
 * Please note that not all bluetooth chipsets in laptops/PCs/usb dongles are compatible with DS4 controller. The BT chipset should be at least in 4.0 level and suppports BLE (Bluetooth Low Energy protocol). Sony sells an additional "_Sony Dualshock 4 USB Wireless Adapter_" gadget which supports DS4 bluetooth connection for sure.
 
 ## Gamepad connection over USB
