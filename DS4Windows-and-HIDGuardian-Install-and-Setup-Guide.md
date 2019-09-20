@@ -30,7 +30,7 @@ This installation uses the following software packages:<br>
 ## Windows 7 and ViGem virtual gamepad driver compatibility fix
 
 ViGem virtual gamepad driver is a signed driver and it is supported both in Windows 7 and Windows 10 platforms. However, Windows 7 needs few Microsoft hotfixes to support the driver signature. Please see the following "Necessary preparations for Windows 7" steps". 
-[ViGem gamepad driver and Win7 signature hotfix](https://docs.vigem.org/#!vigem-bus-driver-installation.md) and
+[ViGem gamepad driver and Win7 signature hotfix](https://github.com/ViGEm/ViGEmBus/releases) and
 [Microsoft Security Advisory 3033929](https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929)
 
 Also, both Win7 and Win10 users of Oculus tools should be aware of potential conflicts in ViGem gamepad drivers. See the following web page for more information. [Potential conflict between Nefariou's original official ViGem gamepad driver and a rip off version in Oculus application package.](https://forums.vigem.org/topic/47/psa-oculus-software-can-crash-your-machine)
