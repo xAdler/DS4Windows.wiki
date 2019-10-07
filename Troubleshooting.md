@@ -110,6 +110,13 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 
 [DS4Windows_DeviceDetectDebug7.zip](https://github.com/Ryochan7/DS4Windows/files/3667934/DS4Windows_DeviceDetectDebug7.zip)
 
+
+## Are 3rd party DS4 compatible controllers supported (non-Sony gamepads)?
+* Some non-Sony gamepad controllers work, but others don't. 
+* Some unofficial controllers work in PC only using USB connection even when the controller does have a bluetooth connection also.
+* If DS4Windows application doesn't detect a gamepad (ie. it doesn't show up in Controllers list in DS4Win and Logs tab page in DS4Win doesn't show any details about the gamepad) then the current version of DS4Windows may not support that particular 3rd party controller. But, all hope is not lost yet. Please download the DeviceDetect debug version of DS4Windows application linked above and try to run it. It should show more details about the connection issue in Logs tab page.
+* Alternative way to try is that you dig out the vendorID/productID (VID/PID) values from DeviceManager and provide that information to developers. See the following post for more information: https://github.com/Ryochan7/DS4Windows/issues/803
+
 ***
  
 ## Link list
