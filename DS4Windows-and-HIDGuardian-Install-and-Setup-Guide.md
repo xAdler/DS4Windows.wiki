@@ -43,7 +43,7 @@ https://drive.google.com/open?id=1hs6AgM6yLeyr3htP9kY0T4N2vklRI2s9
 
 The linked test installer can also uninstall and install ViGem virtual gamepad driver in case you want to re-install those also, but the stock DS4Windows application installer knows how to install Nefarious's version of ViGem driver, so this test installer is used mainly if you want to use HidGuardian driver to hide the original DS4 controller (take a look at _exlusive mode tips_ wiki page for more info).
 
-Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on. 
+Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on. If you used the "Test Installer" linked above to install HidGuardian then you can stop reading unless you are interested to know what happens under the hood.
 
 ## Setting up DS4Windows
 1. Open DS4Windows.
@@ -67,6 +67,8 @@ If you used the above linked Test Installer to install HidGuardian driver then y
     For x64 64bit Windows:  C:\Program Files<br/>
 
 3.  Create a new folder called HIDGuardian, and copy the contents of the x86 or x64 folders in the HIDGuardian package into this folder.
+
+Here is a link to one post which explains a bit more how HidGuardian uses system registry settings: https://github.com/Ryochan7/DS4Windows/issues/844#issuecomment-541345798 
 
 ## Installing the Windows Driver Kit
 The Windows Driver Kit includes the devcon.exe command-line utility.<br/>
