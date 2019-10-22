@@ -108,7 +108,7 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * Do this with both USB and BT connected gamepads to see if there are differences.
 * Press "Export" button to export the debug log file as an external text file (different log files from USB and BT connection test cases).
 
-[DS4Windows_DeviceDetectDebug9.zip](https://github.com/mika-n/DS4Windows/raw/debugVer/extras/DS4Windows_DeviceDetectDebug9.zip)
+[DS4Windows_DeviceDetectDebug.zip](https://github.com/mika-n/DS4Windows/raw/debugVer/extras/DS4Windows_DeviceDetectDebug.zip)
 
 
 ## Are 3rd party DS4 compatible controllers supported (non-Sony gamepads)?
