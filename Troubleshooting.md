@@ -103,10 +103,10 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 ## Detailed debug log file from gamepad connection problems
 * If previous tips didn't help and a gamepad device doesn't work in DS4Windows application then try to run a debug version of DS4Windows.exe executable.
 * The debug version generates a detailed log file (shown in Logs tab page of DS4Windows app) from a gamepad connection events. This may tell us more about the issue (Windows PC settings, gamepad incompatibility, DS4Windows bug?).
-* Download the following ZIP file and replace the existing DS4Windows.exe file with the version in this debug ZIP file (re-use all other files from the official DS4Windows installation).
-* Launch DS4Windows debug executable, open Logs tab page of DS4Windows app and connect the controller. You should see more detailed messages about the gamepad connection handshaking.
+* Download the following ZIP file and extract it into the same folder as your existing DS4Windows installation (the latest official DS4Windows release). The DS4WindowsDebug.exe executable re-uses all other files from the official DS4Windows installation.
+* Launch DS4WindowsDebug.exe debug executable, open Logs tab page of DS4Windows app and connect the controller. You should see more detailed messages in the Logs tabpage about the gamepad connection handshaking.
 * Do this with both USB and BT connected gamepads to see if there are differences.
-* Press "Export" button to export the debug log file as an external text file (different log files from USB and BT connection test cases).
+* Press "Export" button to export the debug log file as an external text file (export different log files from USB and BT connection test cases. Use only one controller at a time when generating the debug logfile. Close the debug app before changing the connection type because some debug messages are shown only for the first detected controller).
 
 [DS4Windows_DeviceDetectDebug.zip](https://github.com/mika-n/DS4Windows/raw/debugVer/extras/DS4Windows_DeviceDetectDebug.zip)
 
