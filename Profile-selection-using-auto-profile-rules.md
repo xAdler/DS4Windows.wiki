@@ -20,6 +20,9 @@ For example "notepad.exe$" path keyword would match with "C:\windows\notepad.exe
 
 Using both path and window title keywords at the same time allows to setup auto-profile rules to select different profiles for applications which share the same process but different window title. For example Windows Store apps share the same _c:\windows\system32\applicationFrameHost.exe_ process name. Before V1.7.13 version it was not possible to choose a different profile automatically for WinStore apps, but now it is possible by setting up both path and title keywords.
 
+## Order of rules in an auto-profile list
+
+If you use wildchars in path or window title search keywords then it may be possible that several rules match the same process. DS4Windows picks up the first matching rule, so you may have to re-order rules to do what you want. However, there is one minor problem in DS4Windows GUI. It doesn't support (yet) rule re-ordering, so you either have to add rules in a specific order or change the order of existing rules by opening "%APPDATA%\DS4Windows\Auto Profiles.xml" configuration file in a text editor (close DS4Windows app before modifying XML config files outside of the app). 
 
 ## Show auto-profile debug messages
 
@@ -27,10 +30,11 @@ If this option is enabled in auto-profile settings screen then the "Logs" tab pa
 
 ## Setting "do not change profile" rule
 
-By default the DS4Windows app reverts back to default profile when an unknown process is the active foreground process and none of the auto-profile rules match with the process or window title. Sometimes it may be useful to indicate DS4Windows that a profile should not be reverted back to default profile and just leave the currently active profile as is when certain process is running in foreground. 
+By default the DS4Windows app reverts back to default profile when an unknown process is the active foreground process and none of the auto-profile rules match with the process or window title. Sometimes it might be useful to indicate DS4Windows that a profile should not be reverted back to default profile and just leave the currently active profile as is when certain process is running in foreground. 
 
-For example _c:\windows\explorer.exe_ process is activated during task switching or when a desktop is an active. If the auto-profile rule doesn't choose any custom profiles and leaves all controllers in "(none)" profile option then this kind of auto-profile rule would not do anything (ie. the rule would not change a profile nor it would not revert back to default profile).
+For example _c:\windows\explorer.exe_ process is activated during task switching or when a desktop is active. If the auto-profile rule doesn't choose any custom profiles and leaves all controllers in _"(none)"_ profile option then this rule would not do anything (ie. the rule would not change a profile nor it would not revert back to default profile).
 
+Another example would be to define _"^c:"_ rule (ie. match all process path values beginning with C: keyword) and set it as the last rule with _"(none)"_ profile selection. Then "unknown/unspecified" processes would not change an active profile unless a more specific rule before this "catch all" rule would choose a different profile.
 
 ***
 
