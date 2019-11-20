@@ -105,8 +105,9 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * The debug version generates a detailed log file (shown in Logs tab page of DS4Windows app) from a gamepad connection events. This may tell us more about the issue (Windows PC settings, gamepad incompatibility, DS4Windows bug?).
 * Download the following ZIP file and extract it into the same folder as your existing DS4Windows installation (the latest official DS4Windows release). The DS4WindowsDebug.exe executable re-uses all other files from the official DS4Windows installation.
 * Launch DS4WindowsDebug.exe debug executable, open Logs tab page of DS4Windows app and connect the controller. You should see more detailed messages in the Logs tabpage about the gamepad connection handshaking.
-* Do this with both USB and BT connected gamepads to see if there are differences.
+* Do this with both USB and BT connected gamepads to see if there are differences. Remember to close and re-launch DS4Windows debug app and shutdown DS4 gamepad while changing the connection method to generate a new fresh log dump.
 * Press "Export" button to export the debug log file as an external text file (export different log files from USB and BT connection test cases. Use only one controller at a time when generating the debug logfile. Close the debug app before changing the connection type because some debug messages are shown only for the first detected controller).
+* The debug ZIP file has two executable. DS4WindowsDebug.exe is the normal debug file you should run at first. This version tries to use DS4 specific special features (touchpad, gyro, rumble, lightbar, battery level indicator). Some non-official DS4 gamepads may have problems with those extra features over BT connection. DS4WindowsDebug_NoDS4Mode.exe debug version tries to use the gamepad without those extra features in BT.
 
 [DS4Windows_DeviceDetectDebug.zip](https://github.com/mika-n/DS4Windows/raw/debugVer/extras/DS4Windows_DeviceDetectDebug.zip)
 
