@@ -39,7 +39,7 @@ Also, both Win7 and Win10 users of Oculus tools should be aware of potential con
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2019/03/25
 
-https://drive.google.com/open?id=1hs6AgM6yLeyr3htP9kY0T4N2vklRI2s9
+**Link removed. Need newer executable**
 
 The linked test installer can also uninstall and install ViGem virtual gamepad driver in case you want to re-install those also, but the stock DS4Windows application installer knows how to install Nefarious's version of ViGem driver, so this test installer is used mainly if you want to use HidGuardian driver to hide the original DS4 controller (take a look at _exlusive mode tips_ wiki page for more info).
 
