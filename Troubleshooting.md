@@ -37,6 +37,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 ## Installing DS4Windows application and ViGem virtual gamepad driver
 * (Required) DS4Windows application. See https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide web page for more details where to download and how to install the DS4Windows app itself and required libraries. 
 * (Required) ViGem virtual gamepad driver created by Nefarius. DS4Win app uses that driver library to create virtual output gamepad controller devices on the fly. DS4Windows application installer installs the latest supported ViGem driver version if the app detects that the driver is missing. However, you can download and install the ViGem driver manually also before installing DS4Windows app.
+* Sometimes DS4Windows installer fails to download or install ViGem driver files. If the DS4Windows stucks at 0% downloading or the app complains that ViGem driver installation failed then try to download the latest version of ViGem driver directly and running the ViGem installer outside of DS4Windows app. See the "Link list" at the end of this page.
 
 ***
 
