@@ -19,5 +19,6 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Remember Me
 * Rocksmith 2014
 * Star Wars: Shadows of the Empire (Mixed mode. LS to Left Stick. Rest KB+M bindings)
+* Star Wars Episode 1: Racer (360 Steering Wheel)
 * Turok (KB+M controls. Gyro mouse)
 * Warhammer 40000: Space Marine (KB+M controls. RS mouse)
