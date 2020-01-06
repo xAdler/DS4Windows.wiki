@@ -1,6 +1,6 @@
 This page will just serve as a way to show a list of games that I have beaten using DS4Windows. Maintaining a list like this does help show progress that has been made in regards to mapping flexibility and input lag reduction. Extra notes will be made regarding what mapping template was used if the standard XInput mapping is not used.
 
-* American Truck Simulator (360 steering wheel mode)
+* American Truck Simulator (360 Steering Wheel)
 * Alice: Madness Returns
 * Assassin’s Creed 3: Tyranny of King Washington
 * Dead or Alive 5: Last Round
