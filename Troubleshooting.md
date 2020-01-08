@@ -102,22 +102,22 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 ***
 
 ## Detailed debug log file from gamepad connection problems
-* If previous tips didn't help and a gamepad device doesn't work in DS4Windows application then try to run a debug version of DS4Windows.exe executable.
-* The debug version generates a detailed log file (shown in Logs tab page of DS4Windows app) from a gamepad connection events. This may tell us more about the issue (Windows PC settings, gamepad incompatibility, DS4Windows bug?).
-* Download the following ZIP file and extract it into the same folder as your existing DS4Windows installation (the latest official DS4Windows release). The DS4WindowsDebug.exe executable re-uses all other files from the official DS4Windows installation.
-* Launch DS4WindowsDebug.exe debug executable, open Logs tab page of DS4Windows app and connect the controller. You should see more detailed messages in the Logs tabpage about the gamepad connection handshaking.
-* Do this with both USB and BT connected gamepads to see if there are differences. Remember to close and re-launch DS4Windows debug app and shutdown DS4 gamepad while changing the connection method to generate a new fresh log dump.
-* Press "Export" button to export the debug log file as an external text file (export different log files from USB and BT connection test cases. Use only one controller at a time when generating the debug logfile. Close the debug app before changing the connection type because some debug messages are shown only for the first detected controller).
-* The debug ZIP file has two executable. DS4WindowsDebug.exe is the normal debug file you should run at first. This version tries to use DS4 specific special features (touchpad, gyro, rumble, lightbar, battery level indicator). Some non-official DS4 gamepads may have problems with those extra features over BT connection. DS4WindowsDebug_NoDS4Mode.exe debug version tries to use the gamepad without those extra features in BT.
+* If previous tips didn't help and a gamepad device doesn't work in DS4Windows application then try to run a debug version of DS4Windows application.
+* The debug version generates a detailed log file (shown in Logs tab page of DS4Windows app and in "%APPDATA%\DS4Windows\Logs folder) from a gamepad connection events. This may tell us more about the issue.
+* Download the following ZIP file and extract it into the same folder as your existing DS4Windows V2.x installation (the latest official DS4Windows V2.x release). The DS4WindowsDebug.exe executable re-uses all other files from the official DS4Windows installation (if the debug version doesn't work with the latest official version then try some older V2.x version).
+* Launch DS4WindowsDebug.exe debug executable, open Logs tab page of DS4Windows app and connect the controller. 
+* Do this with both USB and BT connected gamepads to see if there are differences. Remember to close and re-launch DS4WindowsDebug.exe app and shutdown DS4 gamepad while changing the connection method to generate a new fresh log dump.
+* Use only one controller at a time when generating the debug logfile.
+* Close and re-launch the debug application if you try several different gamepads.
+* DS4WindowsDebug.exe.config configuration file has additional options to tweak and test a gamepad compatibility. Close the debug app when modifying values in this configuration file.
 
-[DS4Windows_DeviceDetectDebug.zip](https://github.com/mika-n/DS4Windows/raw/debugVer/extras/DS4Windows_DeviceDetectDebug.zip)
+[DS4WindowsWPF_DeviceDetectDebug.zip](https://github.com/mika-n/DS4Windows/raw/debugVerWPF/extras/DS4WindowsWPF_DeviceDetectDebug.zip)
 
 
 ## Are 3rd party DS4 compatible controllers supported (non-Sony gamepads)?
 * Some non-Sony gamepad controllers work, but others don't. 
-* Some unofficial controllers work in PC only using USB connection even when the controller does have a bluetooth connection also.
-* If DS4Windows application doesn't detect a gamepad (ie. it doesn't show up in Controllers list in DS4Win and Logs tab page in DS4Win doesn't show any details about the gamepad) then the current version of DS4Windows may not support that particular 3rd party controller. But, all hope is not lost yet. Please download the DeviceDetect debug version of DS4Windows application linked above and try to run it. It should show more details about the connection issue in Logs tab page.
-* Alternative way to try is that you dig out the vendorID/productID (VID/PID) values from DeviceManager and provide that information to developers. See the following post for more information: https://github.com/Ryochan7/DS4Windows/issues/803
+* Some controllers work only using USB connection in PC.
+* If DS4Windows application doesn't detect a gamepad (ie. it doesn't show up in Controllers list in DS4Win and Logs tab page in DS4Win doesn't show any details about the gamepad) then the current official version of DS4Windows may not support that particular 3rd party controller. But, all hope is not lost yet. Please download the debug version linked above and try to run it. It should show more details about the connection issue in Logs tab page.
 
 ***
  
