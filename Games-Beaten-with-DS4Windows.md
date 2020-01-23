@@ -3,6 +3,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * American Truck Simulator (360 Steering Wheel)
 * Alice: Madness Returns
 * Assassin’s Creed 3: Tyranny of King Washington
+* Dark Messiah of Might and Magic (KB+M controls. RS mouse)
 * Dead or Alive 5: Last Round
 * Dead Space
 * DiRT Showdown (Gyro stick / Steering Wheel)
