@@ -41,7 +41,8 @@ Windows Store application supports gamepad controller navigations. Shutdown WinS
 Netflix client supports gamepad navigation. Close Netflix client and terminate its process before opening DS4Windows tool.
 
 * **Microsoft Edge**<br>
-The Microsoft Edge browser window needs to be closed and the background task must be ended in Task Manager.
+The Microsoft Edge browser window needs to be closed and the background task must be ended in Task Manager. You can use local group policy tool to disable automatic startup of Edge background processes on system boot. See the following web page https://docs.microsoft.com/en-us/microsoft-edge/deploy/group-policies/prelaunch-preload-gp how to disable two Edge related group policy entries.
+
 
 **Check which process has control of the DS4**
 
