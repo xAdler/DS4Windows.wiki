@@ -19,6 +19,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
 * Remember Me
 * Rocksmith 2014
+* Space Hulk: Deathwing (Mixed mode. XInput + RS mouse)
 * Star Wars Episode 1: Racer (360 Steering Wheel)
 * Star Wars: Shadows of the Empire (Mixed mode. LS to Left Stick. Rest KB+M bindings)
 * Turok (KB+M controls. Gyro mouse)
