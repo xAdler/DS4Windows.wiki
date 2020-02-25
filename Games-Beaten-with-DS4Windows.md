@@ -15,6 +15,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Half-Life 2 (Mixed mode. XInput + RS mouse)
 * Halo: Reach (XInput + Mouse Joystick gyro)
 * Judge Dredd: Dredd vs. Death (KB+M controls. RS mouse)
+* Legacy of Kain: Soul Reaver 2 (DS4 emulation)
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
 * Remember Me
