@@ -5,7 +5,7 @@
 * WPF for interface
 * JSON for profile format
 * ~~Dispatcher use for better utility thread control~~
-* ~~HttpClient rather than WebClient~~ Continue using WebClient. System.Net.Http assembly is too bloated
+* HttpClient rather than WebClient
 * ViGEmBus
 
 ### Desired Output Capabilities
@@ -36,6 +36,10 @@ Improved Gyro Tilt controls will be desired to allow a DS4 to be used as a pseud
 **Half-Life 2**
 
 Allowing for mixed XInput and mouse controls will be desired for the best gameplay experience for Half-Life 2. RS would be mapped to mouse controls and the rest of a DS4 would be mapped to an XInput controller
+
+**Halo: The Master Chief Collection**
+
+Due to the game not supporting mixed input, using the Gyro in Halo requires emulating the Xbox 360 analog stick. Using normal Tilt controls is not a good way to perform aiming though. Instead **Mouse Joystick** mode is needed so that the relative movement of the Gyro is mapped to RS like how Gyro Mouse works. RS will return to the dead zone once Gyro movement has stopped and RS will max out when moved past a certain rotation speed. Using Mouse Joystick mode for the Gyro is a decent compromise when full gamepad support is needed and the aiming actually handles well.
 
 **Star Wars: Shadows of the Empire**
 
