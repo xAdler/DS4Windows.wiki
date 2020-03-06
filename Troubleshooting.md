@@ -128,8 +128,8 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 * Wiki docs: https://github.com/Ryochan7/DS4Windows/wiki
 * The latest version of DS4Windows app: https://github.com/Ryochan7/DS4Windows/releases
 * The latest version of ViGem gamepad driver: https://github.com/ViGEm/ViGEmBus/releases
-* The latest Microsoft .NET framework runtime library installation: https://dotnet.microsoft.com/download/dotnet-framework
-* The latest Visual C++ runtime library installation: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+* The latest Microsoft .NET runtime library: https://dotnet.microsoft.com/download/dotnet-framework
+* The latest Visual C++ runtime library: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 * Exclusive mode and HidGuardian explanation: https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues
 * Settings: https://github.com/Ryochan7/DS4Windows/wiki/Settings
 * HTML5 gamepad web app to test controller activity: https://html5gamepad.com
