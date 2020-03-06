@@ -126,7 +126,7 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 ## Link list
 * Home page: https://github.com/Ryochan7/DS4Windows 
 * Wiki docs: https://github.com/Ryochan7/DS4Windows/wiki
-* The latest version of DS4Windows application: https://github.com/Ryochan7/DS4Windows/releases
+* The latest version of DS4Windows app: https://github.com/Ryochan7/DS4Windows/releases
 * The latest version of ViGem gamepad driver: https://github.com/ViGEm/ViGEmBus/releases
 * The latest Microsoft .NET framework runtime library installation: https://dotnet.microsoft.com/download/dotnet-framework
 * The latest Visual C++ runtime library installation: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
