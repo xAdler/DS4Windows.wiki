@@ -18,6 +18,7 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Legacy of Kain: Soul Reaver 2 (DS4 emulation)
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
+* Quake Champions (KB+M controls. RS mouse)
 * Remember Me
 * Rocksmith 2014
 * Space Hulk: Deathwing (Mixed mode. XInput + RS mouse)
