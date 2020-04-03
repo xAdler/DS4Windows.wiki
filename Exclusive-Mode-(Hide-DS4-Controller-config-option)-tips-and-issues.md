@@ -61,3 +61,6 @@ If DS4Windows application fails to acquire exclusive access (hide the original d
 There is no need to use both Exclusive Mode and HidGuardian at the same time, so choose only one of these techniques if applications you use require to hide the original device.
 
 There is a separate page in this documentation about HidGuardian tool (installation and how to use it with DS4Windows application). Please see that page for more details. However, you should know that HidGuardian tool is a 3rd party tool and not part of DS4Windows application, so if you have problems with the HidGuardian tool then you should reach out for help by contacting HidGuardian maintainers.
+
+HidGuardian helper installer (if you don't want to install HidGuardian manually):
+https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide#hidguardian-test-installer
