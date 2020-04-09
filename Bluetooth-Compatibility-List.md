@@ -6,6 +6,7 @@ This page is dedicated to list all Bluetooth devices known to be compatible or i
 |---|---|---|
 |[ASUS BT-400](#)   | 1.7.12  |  |
 | NS-PCY5BMA2 | 2.0.0| |
+|TP-Link UB400|2.0.15||
 ## Chipsets
 | Chipset | Latest known supported version of DS4Windows | Comment |
 |---|---|---|
