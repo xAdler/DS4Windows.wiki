@@ -176,7 +176,9 @@ Sixaxis X Anti-Deadzone: 0.41
 Sixaxis X Max Zone: 0.72
 ```
 
-**Steering wheel option 2** DS4Windows application has a new "steering wheel emulation" configuration option which is specifically meant to be used as a steering wheel alternative. It gives much greater precision and supports 90/180/270/360/520/720/900 steering wheel turn ranges. This option can be enabled in options screen per profile and each controller is calibrated to increase precision. Use DS4Windows options screen and "Calibrate" button to calibrate a new DS4 controller (need to do only once with a new DS4 controller). While calibrating a controller, set the wheel center point first and then 90deg left and finally 90deg right positions (all 3 calibration points required).
+**Steering wheel option 2** DS4Windows application has a new "steering wheel emulation" configuration option which is specifically meant to be used as a steering wheel alternative. It gives much greater precision and supports 90/180/270/360/520/720/900 steering wheel turn ranges. This option can be enabled in options screen per profile and each controller is calibrated to increase precision. Use DS4Windows options screen and "Calibrate" button to calibrate a new DS4 controller (need to do only once with a new DS4 controller). 
+
+While calibrating a controller, set the wheel center point first and then 90deg left and finally 90deg right positions (all 3 calibration points required). You must keep the controller steady while setting each of those calibration points. Sometimes it may be a bit hard to keep the controller steady and consistent enough with "free hands in the middle of the air". This is why do-it-yourself steering wheel rig is recommended to get the best "steering wheel" like immersion and precision ([DIY steering wheel rig](https://github.com/Ryochan7/DS4Windows/pull/491#issuecomment-439821245).
 
 Please note that the steering wheel option 2 doesn't require you to unmap the default behavior of an output axis because this feature overrides the default behavior of an output axis anyway.
 
@@ -192,7 +194,7 @@ Steering wheel range: 90/180/360/720/900/etc
 Sixaxis X Deadzone: 0.00 (or use 0.02 or 0.03 if deadzone is really needed in DS4Win driver level. If game supports customizable deadzone range then it may be better to set SA x deadzone to 0 in DS4Win and use the in-game setting).
 Sixaxis X Anti-Deadzone: 0.00  (if a game has built-in fixed deadzone then proper value here depends on the game). 
 ```
-Steering wheel emulation axis: Default value is None (=feature disabled). LX=Left stick X axis. LY=Left stick Y axis. R2+L2 is a combined left and right analog trigger axis. VJoy axies require installation of VJoy virtual joystick driver (see the web link shown above).
+Steering wheel emulation axis: Default value is None (=feature disabled). LX=Left stick X axis. LY=Left stick Y axis. R2+L2 is a combined left and right analog trigger axis. VJoy axies require installation of VJoy virtual joystick driver (see the [vJoyInterface](https://github.com/Ryochan7/DS4Windows/pull/491#issuecomment-450970522) web link for vJoy installation tips).
 
 Steering wheel range: Default value is 360 degrees (ie. -180 degrees left and +180 degrees right turn range from the calibrated center point, total range 360). 360 or more range is good for EuroTruckSimulator/AmericanTruckSimulator type of games with a slow pace. More arcade type of racing games might work better with 180 range because you probably don't have time to keep spinning steering wheel several rounds during a high speed chicane.
 
