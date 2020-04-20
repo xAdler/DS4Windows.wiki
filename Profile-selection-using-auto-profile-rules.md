@@ -22,7 +22,7 @@ Using both path and window title keywords at the same time allows to setup auto-
 
 ## Order of rules in an auto-profile list
 
-If you use wildchars in path or window title search keywords then it may be possible that several rules match the same process. DS4Windows picks up the first matching rule, so you may have to re-order rules to do what you want. However, there is one minor problem in DS4Windows GUI. It doesn't support (yet) rule re-ordering, so you either have to add rules in a specific order or change the order of existing rules by opening "%APPDATA%\DS4Windows\Auto Profiles.xml" configuration file in a text editor (close DS4Windows app before modifying XML config files outside of the app). Re-ordering auto-rules through the application interface is coming in some of the upcoming versions.
+If you use wildchars in path or window title search keywords then it may be possible that several rules match the same process. DS4Windows picks up the first matching rule, so you may have to re-order rules to do what you want. Click right mouse button on top of rule list to move items up or down in the list.
 
 ## Show auto-profile debug messages
 
