@@ -41,6 +41,9 @@ TLDR version. The HidGuardian filter driver is the most sure way of getting DS4W
 
 https://drive.google.com/file/d/1PNL3uv_4KektN00S9fm61djypSQ-3HED/view?usp=sharing
 
+After installing HidGuardian driver (manually or via the above linked automatic installer) then the following little helper app may be useful to fine tune HidGuardian configuration (which DS4 gamepad hardware IDs you want to hide or not to hide).
+https://github.com/Ryochan7/DS4Windows/issues/1219
+
 Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on. If you used the "Test Installer" linked above to install HidGuardian then you can stop reading unless you are interested to know what happens under the hood.
 
 ## Setting up DS4Windows
@@ -101,7 +104,7 @@ Due to copyright, this program cannot be redistributed.
     1c. If DS4Windows is running, terminate it.  Run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   DS4Windows must be running as administrator in order to write to the Windows registry.
 
 Here is a link to one post which explains a bit more how HidGuardian uses system registry settings: https://github.com/Ryochan7/DS4Windows/issues/844#issuecomment-541345798 
-
+https://github.com/Ryochan7/DS4Windows/issues/1219
 
 ## Major Windows Updates - HIDGuardian Stops Working
 Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the 'Install HIDGuardian' batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
