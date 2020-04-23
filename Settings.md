@@ -74,6 +74,13 @@ You can assign an output curve to LS/RS/L2/R2/SA axies when the normal linear cu
 
 Custom output curve is useful when you need, for example, more accurate aiming precision in a game and the default linear curve is too fast in the beginning of the curve. The custom output curve option lets you to tweak the curve to feel better.
 
+
+## Square Stick
+
+Normally when LS/RS stick is fully extended to one direction (N/S/E/W compass directions) and you start to move move the stick along the vertical or horizontal axis side ways (NW/NE/SW/NE compass directions) the output value of LS/RS stick follows an arc curve. This means that the 1.0 output value of the axis starts to move slightly towards 0.0 value. This might be an issue especially in games where LS/RS stick is re-mapped as digital d-pad keys. You can tweak how DS4Windows smooths out the output value of LS/RS stick corners by tweaking Square Stick setting and 0..5 roundness value. The following post has pictures explaining this better than words can do. 
+[Square Stick - Roundness option value](https://github.com/Ryochan7/DS4Windows/issues/1168#issuecomment-603801142)
+
+
 DS4Windows supports following output curve options:
 ```
 Linear: The normal default output curve.
