@@ -13,6 +13,7 @@ This page is dedicated to list all Bluetooth devices known to be compatible or i
 ## Motherboards
 |Motherboard| Latest known supported version of DS4Windows | Comment |
 |---|---|---|
+| MSI b450 Gaming Pro Carbon AC | 2.0.16| |
 
 # Incompatible
 ## USB Adapters
