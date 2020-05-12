@@ -86,7 +86,9 @@ https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
 
 ## When a profile uses dualshock4 output controller with HidGuardian tool then both physical and virtual controllers are hidden
 
-This is an issue in HidGuardian AffectedDevices sysreg configuration setting. By default HidGuardian hides both physical and virtual gamepad controllers, because those both share the same Sony DS4 hardware ID. However, there is a solution if you have DS4 revision2 gamepad. DS4Windows app and ViGem creates a DS4 virtual gamepad with DS4 revision1 hardware ID, so you can simply instruct HidGuardian NOT to hide DS4v1 gamepads and to hide only DS4v2 gamepads. 
+* This is an issue in HidGuardian AffectedDevices sysreg configuration setting. By default HidGuardian hides both physical and virtual gamepad controllers, because those both share the same Sony DS4 hardware ID. 
+* The solution for people using DS4 revision2 gamepad is to instruct HidGuardian NOT to hide DS4v1 gamepad type.
+* DS4Windows app and ViGem creates a DS4 virtual gamepad with DS4 revision1 hardware ID, so you can simply instruct HidGuardian NOT to hide DS4v1 gamepads and to hide only DS4v2 gamepads by tweaking HidGuardian AffectedDevices sysreg option. 
 
 Easiest way to modify HidGuardian AffectedDevices sysreg entry is to use HidHider tool or you can do it manually via WinOS regedit editor (remove or comment out DS4v1 hardware ID strings).
 
