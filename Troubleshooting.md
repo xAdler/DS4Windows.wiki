@@ -81,6 +81,7 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * This is some questionable decision made by Valve/Steam app instead of providing an option to let users to decide how Steam should behave with DS4 controllers.
 * Please note that you have to do this renaming again when you update the DS4Windows to a new version (manually or letting the DS4Windows autoupdater to do t).
 https://github.com/Ryochan7/DS4Windows/issues/750#issuecomment-512657735
+* Some users have reported that there are few games itself (not just Steam client) doing the same "disable DS4 gamepad support if certain apps are running in the background" thing. _Games_: Shovel Knight.
 
 ***
 
