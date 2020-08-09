@@ -28,7 +28,7 @@ Re-EnableDevice enables a gamepad device in exclusive mode if it's stuck in disa
 
 ## Additional DS4WindowsCmd.exe command line tool for easier batch script integration (optional tool)
 
-Here is an example script using the DS4WindowsCmd.exe cmdline tool query certain DS4Windows runtime properties. The same would be possible with DS4Windows.exe host app also, but it would require additional Windows batch script tricks because of lack of console and "fire and forget" type of command calls. DS4WindowsCmd.exe tool makes it easier to query DS4Windows option values and synchronize the result with standard Windows batch scripts.
+Here is an example script using the optional DS4WindowsCmd.exe cmdline tool to query certain DS4Windows runtime properties. The same would be possible with DS4Windows.exe host app also, but it would require additional Windows batch script tricks because of lack of console and "fire and forget" type of command calls. DS4WindowsCmd.exe tool makes it easier to query DS4Windows option values and synchronize the result with standard Windows batch scripts.
 
 Download the DS4WindowsCmd.exe tool from https://github.com/mika-n/DS4WindowsCmd site if you want to use the easier Windows batch script integration logic. However, this is optional and not required to run DS4Windows app or you can use the DS4Windows.exe host command directly, but it has few Windows OS related issues (command line calls are not synchronized and the console is missing, so query output is not shown in a console).
 
