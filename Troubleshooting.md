@@ -118,6 +118,12 @@ Easiest way to modify HidGuardian AffectedDevices sysreg entry is to use HidHide
 
 ***
 
+## How to run certain tasks when DS4Windows application is launched or stopped?
+* DS4Windows profiles have "Launch program with profile" option. The linked application (EXE or BAT/CMD batch file) is launched when the profile is activated. If you set it to a default profile then the application is launched whenever the default profile is activated at program launch time (or when you switch between profiles).
+* KiwiMonitor is a freeware application (basic version) which runs in a background and can do all sort of things when a certain application is launched or stopped. If the built-in "Launch program with profile" option doesn't do what you want then maybe KiwiMonitor does what you need. [KiwiMonitor - App monitoring tool](https://www.kiwimonitor.com/kiwi_application_monitor.php)
+
+***
+
 ## Detailed debug log file from gamepad connection problems
 * If previous tips didn't help and a gamepad device doesn't work in DS4Windows application then try to run a debug version of DS4Windows application.
 * The debug version generates a detailed log file (shown in Logs tab page of DS4Windows app and in "%APPDATA%\DS4Windows\Logs folder) from a gamepad connection events. This may tell us more about the issue.
