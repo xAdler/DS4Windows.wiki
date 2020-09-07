@@ -52,6 +52,8 @@ GameBar.exe may hold a open connection to the original DualShock4 controller. Yo
 * **Oculus Rift tools**<br>
 If you have installed Oculus Rift VR tools then there may be a background process using a gamepad. Stop "Oculus Rift VR runtime service" background service and launch it after DS4Windows application has started and acquired the exclusive lock to a DS4 gamepad.
 
+***
+
 **Check which process has control of the DS4**
 
 The application **Process Explorer** can be used to find out which process currently has an open handle on the DS4 and making exclusive mode fail. The scan takes a little bit of time but it is helpful in finding problem applications. A link to a guide is provided below.
