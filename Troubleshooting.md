@@ -30,6 +30,10 @@ In all cases you should learn (well, not much to be learned there) how to use fo
 * if you have an usb BT dongle then try plugin it to front usb ports instead of to ports in the back of the PC, try different usb2/usb3 ports or try using usb extension cable and this way moving the dongle further away from the "radio storm" caused by the PC chassis.
 * If there are BT lag and connection issues then try testing while WLAN is disabled in a PC and nearby WLAN client machines have been shutdown (mobile phones, tablets). Older WLAN standard and BT shares the same 2.4Ghz radio frequency and some cheap BT chipsets are integrated into WLAN chipsets. These may cause interference to each other.
 * Please note that not all bluetooth chipsets in laptops/PCs/usb dongles are compatible with DS4 controller. The BT chipset should be at least in BT2.1 level. Sony sells an additional "_Sony Dualshock 4 USB Wireless Adapter_" gadget which supports DS4 bluetooth connection for sure.
+* If you have any issues with high latency(especially using a CSR bluetooth adapter) you can try disabling "Enable output data to DS4".
+You can do this by editing your controller settings like this:
+Edit => Other(tab on the right) => Disable "Enable output data to ds4"
+Afterwards click 'save' and restart DS4Windows to apply the changes.
 
 ## Gamepad connection over USB
 * If you have any troubles connecting the controller over BT then try to connect the controller over usb cable. 
