@@ -13,11 +13,13 @@ DS4Windows.exe -driverinstall
 DS4Windows.exe -re-enabledevice
 ```
 
-Stop/Start commands does the same as "Stop/Start" button in DS4Windows settings screen. Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application.
+**Stop/Start** commands does the same as "Stop/Start" button in DS4Windows settings screen. 
+``Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application.
  
-Shutdown command disconnects all controllers and shutdowns the DS4Windows main process (ie. the application is closed).
+**Shutdown **command disconnects all controllers and shutdowns the DS4Windows main process (ie. the application is closed).
 
-LoadProfile/LoadTempProfile commands load and activates a profile. For example "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
+**LoadProfile/LoadTempProfile** commands load and activates a profile. 
+``For example "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
 
 Query command queries a value of certain profile or app setting and prints out the result. For example "_DS4Windows.exe -command Query.1.ProfileName_" would return the name of the current profile. Supported property names are: ProfileName, OutContType, ActiveOutDevType, UseDInputOnly, DeviceVIDPID, DevicePath, MacAddress, DisplayName, ConnType, ExclusiveStatus, AppRunning
 
