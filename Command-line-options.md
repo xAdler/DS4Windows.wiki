@@ -63,7 +63,12 @@ for /f "tokens=*" %%i in ('DS4WindowsCmd.exe -command Query.1.OutContType')  do 
 for /f "tokens=*" %%i in ('DS4WindowsCmd.exe -command Query.1.ConnType')     do set DS_CONNTYPE=%%i
 for /f "tokens=*" %%i in ('DS4WindowsCmd.exe -command Query.1.DeviceVidPid') do set DS_VIDPID=%%i
 
-echo Results are %DS_PROFNAME% %DS_CONTROLLERTYPE% %DS_CONNTYPE% %DS_VIDPID%
+DS4WindowsCmd.exe -command Query.1.Battery
+set DS_BATTERY=%errorlevel%
+
+if "%DS_BATTERY%" == "1000" echo ERROR. Could not read the battery level. Maybe DS4Windows app is not running or the controller is disconnected.
+
+echo Results are %DS_PROFNAME% %DS_CONTROLLERTYPE% %DS_CONNTYPE% %DS_VIDPID% %DS_BATTERY%
 ```
 See also "https://github.com/Ryochan7/DS4Windows/pull/1394" post for more info about the DS4WindowsCmd.exe tool.
 
