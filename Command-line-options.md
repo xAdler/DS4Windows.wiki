@@ -14,25 +14,39 @@ DS4Windows.exe -re-enabledevice
 ```
 
 **Stop/Start** commands does the same as "Stop/Start" button in DS4Windows settings screen. 
-Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application.
+* Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application. The next time you call START command (or press START button in DS4Windows GUI) then all controllers are re-connected.
  
-**Shutdown **command disconnects all controllers and shutdowns the DS4Windows main process (ie. the application is closed).
+**Shutdown** command disconnects all controllers and shutdowns the DS4Windows application.
 
 **LoadProfile/LoadTempProfile** commands load and activates a profile.
-For example "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
+* "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. 
+* This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
 
-Query command queries a value of certain profile or app setting and prints out the result. For example "_DS4Windows.exe -command Query.1.ProfileName_" would return the name of the current profile. Supported property names are: ProfileName, OutContType, ActiveOutDevType, UseDInputOnly, DeviceVIDPID, DevicePath, MacAddress, DisplayName, ConnType, ExclusiveStatus, AppRunning
+**Query** command queries a value of profile or app setting and prints out the result to a console.
+* "_DS4Windows.exe -command Query.1.ProfileName > mydata.txt_" would write the name of the current profile to the mydata.txt text file. 
+* Supported property names are: 
+* * ProfileName = The name of the current profile
+* * OutContType = The virtual output controller type set in a profile (xbox360 or dualshock4)
+* * ActiveOutDevType = The virtual output controller type (active status, usually the same as OutContType value, but if the controller is in disconnected state then this returns NONE value).
+* * UseDInputOnly = The value of "Use DInput Only" profile option
+* * DeviceVIDPID = The vendor and product hardware ID of the specified controller
+* * DevicePath = The hardware device path of the controller
+* * MacAddress = The MAC hardware address of the controller
+* * DisplayName = The display name of the controller device (as set by vendor)
+* * ConnType = The connection type (USB, BT, SONYWA)
+* * ExclusiveStatus = The status of exclusive controller access (see "Hide DS4 Controller" option explanation in this documentation)
+* * AppRunning = The running status of the background DS4Windows application process (TRUE=DS4Windows app is running, FALSE=DS4Windows app is not running). 
 
-DriverInstall shows a dialog and prompts to install required ViGem virtual gamepad driver. Normally DS4Windows does this automatically when the app detects that the virtual gamepad driver is missing.
+**DriverInstall** shows a dialog and prompts to install required ViGem virtual gamepad driver. Normally DS4Windows does this automatically when the app detects that the virtual gamepad driver is missing.
 
-Re-EnableDevice enables a gamepad device in exclusive mode if it's stuck in disabled state. Normally DS4Windows does this automatically when the app is closed and exclusive mode is no longer needed.
+**Re-EnableDevice** enables a gamepad device in exclusive mode if it's stuck in disabled state. Normally DS4Windows does this automatically when the app is closed and exclusive mode is no longer needed.
 
 
 ## Additional DS4WindowsCmd.exe command line tool for easier batch script integration (optional tool)
 
-Here is an example script using the optional DS4WindowsCmd.exe cmdline tool to query certain DS4Windows runtime properties. The same would be possible with DS4Windows.exe host app also, but it would require additional Windows batch script tricks because of lack of console and "fire and forget" type of command calls. DS4WindowsCmd.exe tool makes it easier to query DS4Windows option values and synchronize the result with standard Windows batch scripts.
+Here is an example script using the optional *DS4WindowsCmd.exe* cmdline tool to query certain DS4Windows runtime properties. The same would be possible with DS4Windows.exe app also, but it would require additional Windows batch script tricks because of lack of console and "fire and forget" type of command calls. The problem is that the normal DS4Windows.exe app you use is not a WinOS console appliction, but a GUI application. This makes it a bit more difficult to integrate WinOS GUI applications with a batch script. The solution is an optional DS4WindowsCmd tool. The DS4WindowsCmd.exe tool makes it easier to query property values and synchronize the result with standard Windows batch scripts.
 
-Download the DS4WindowsCmd.exe tool from https://github.com/mika-n/DS4WindowsCmd site if you want to use the easier Windows batch script integration logic. However, this is optional and not required to run DS4Windows app or you can use the DS4Windows.exe host command directly, but it has few Windows OS related issues (command line calls are not synchronized and the console is missing, so query output is not shown in a console).
+Download the DS4WindowsCmd.exe tool from https://github.com/mika-n/DS4WindowsCmd site if you want to use the easier Windows batch script integration logic. This is optional and not required to run DS4Windows app or to use command line interface. You can use the normal DS4Windows.exe app directly, but it has those couple WinOS related limitations with batch scripts (command line calls are not synchronized and the output console is missing).
 
 ```
 @echo off
