@@ -35,6 +35,8 @@ DS4Windows.exe -re-enabledevice
 * * DisplayName = The display name of the controller device (as set by vendor)
 * * ConnType = The connection type (USB, BT, SONYWA)
 * * ExclusiveStatus = The status of exclusive controller access (see "Hide DS4 Controller" option explanation in this documentation)
+* * Battery = The current battery level 0..100
+* * Charging = The charging status (true/false)
 * * AppRunning = The running status of the background DS4Windows application process (TRUE=DS4Windows app is running, FALSE=DS4Windows app is not running). 
 
 **DriverInstall** shows a dialog and prompts to install required ViGem virtual gamepad driver. Normally DS4Windows does this automatically when the app detects that the virtual gamepad driver is missing.
