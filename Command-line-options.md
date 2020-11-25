@@ -14,7 +14,7 @@ DS4Windows.exe -re-enabledevice
 ```
 
 **Stop/Start** commands does the same as "Stop/Start" button in DS4Windows settings screen. 
-* _DS4Windows.exe -command Start_ command would start DS4Windows and connect all supported gamepads to DS4Windows app.
+* _DS4Windows.exe -command Start_ command would start DS4Windows and connect all supported gamepads to DS4Windows app if the DS4Windows background process is running (ie. this command won't launch the DS4Windows background process if it is not already running. Run DS4Windows.exe without any options to launch the background process).
 * Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application. The next time you call START command (or press START button in DS4Windows GUI) then all controllers are re-connected.
  
 **Shutdown** command disconnects all controllers and shutdowns the DS4Windows application.
