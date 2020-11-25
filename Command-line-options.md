@@ -14,16 +14,18 @@ DS4Windows.exe -re-enabledevice
 ```
 
 **Stop/Start** commands does the same as "Stop/Start" button in DS4Windows settings screen. 
+* _DS4Windows.exe -command Start_ command would start DS4Windows and connect all supported gamepads to DS4Windows app.
 * Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application. The next time you call START command (or press START button in DS4Windows GUI) then all controllers are re-connected.
  
 **Shutdown** command disconnects all controllers and shutdowns the DS4Windows application.
 
 **LoadProfile/LoadTempProfile** commands load and activates a profile.
-* "_DS4Windows.exe -command LoadProfile.1.SnakeGame_" command would load a profile named SnakeGame for the first connected controller. 
+* _DS4Windows.exe -command LoadProfile.1.SnakeGame_ command would load a profile named SnakeGame for the first connected controller. 
 * This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
+* LoadProfile cmd loads and sets a new default profile (as shown in Controllers tab page in DS4Windows GUI). LoadTempProfile loads a profile and uses it until you load a new profile, but doesn't change the default profile configuration selection (the next time you start DS4Windows app the default profile is what it used to be originally).
 
 **Query** command queries a value of profile or app setting and prints out the result to a console.
-* "_DS4Windows.exe -command Query.1.ProfileName > mydata.txt_" would write the name of the current profile to the mydata.txt text file. 
+* _DS4Windows.exe -command Query.1.ProfileName > mydata.txt_ would write the name of the current profile to the mydata.txt text file. 
 * Supported property names are: 
 * * ProfileName = The name of the current profile
 * * OutContType = The virtual output controller type set in a profile (xbox360 or dualshock4)
@@ -35,9 +37,9 @@ DS4Windows.exe -re-enabledevice
 * * DisplayName = The display name of the controller device (as set by vendor)
 * * ConnType = The connection type (USB, BT, SONYWA)
 * * ExclusiveStatus = The status of exclusive controller access (see "Hide DS4 Controller" option explanation in this documentation)
-* * Battery = The current battery level 0..100
-* * Charging = The charging status (true/false)
-* * AppRunning = The running status of the background DS4Windows application process (TRUE=DS4Windows app is running, FALSE=DS4Windows app is not running). 
+* * Battery = The current battery level 0..100  (the value returned as text output and in the numerical errorlevel environment variable)
+* * Charging = The charging status (the value returned as True/False text output and in the numerical errorlevel environment variable as 1 or 0)
+* * AppRunning = The running status of the background DS4Windows application process (True=DS4Windows app is running, False=DS4Windows app is not running. The boolean value is also set in errorlevel environment variable). 
 
 **DriverInstall** shows a dialog and prompts to install required ViGem virtual gamepad driver. Normally DS4Windows does this automatically when the app detects that the virtual gamepad driver is missing.
 
