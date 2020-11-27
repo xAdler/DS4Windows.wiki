@@ -1,6 +1,6 @@
 ### Tech
 
-* .NET Framework version 4.6.2 (or 4.7.1)
+* .NET Framework version 4.8
 * C# 7.3 (for use of ref locals reassignment)
 * WPF for interface
 * JSON for profile format
