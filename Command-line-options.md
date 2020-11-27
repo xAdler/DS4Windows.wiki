@@ -8,6 +8,9 @@ DS4Windows.exe -command start
 DS4Windows.exe -command shutdown
 DS4Windows.exe -command LoadProfile.<controller#>.<profile name>
 DS4Windows.exe -command LoadTempProfile.<controller#>.<profile name>
+DS4Windows.exe -command OutputSlot.<slot#>.Unplug
+DS4Windows.exe -command OutputSlot.<slot#>.PlugDS4
+DS4Windows.exe -command OutputSlot.<slot#>.PlugX360
 DS4Windows.exe -command Query.<controller#>.<property name>
 DS4Windows.exe -driverinstall
 DS4Windows.exe -re-enabledevice
@@ -39,6 +42,10 @@ DS4Windows.exe -re-enabledevice
 * * ExclusiveStatus = The status of exclusive controller access (see "Hide DS4 Controller" option explanation in this documentation)
 * * Battery = The current battery level 0..100  (the value returned as text output and in the numerical errorlevel environment variable)
 * * Charging = The charging status (the value returned as True/False text output and in the numerical errorlevel environment variable as 1 or 0)
+* * OutputSlotType = The current type of the slot (DS4 or X360)
+* * OutputSlotPermanentType = The permanent type of the slot (None, DS4 or X360. None means that the slot is dynamic). Unplug command can unload virtual output devices from a permanent slot if the slot is bound to an input device (physical device)
+* * OutputSlotAttachedStatus = The status of attached device in the slot (Attached or Unattached)
+* * OutputSlotInputBound = The status of input bound (Bound or Unbound)
 * * AppRunning = The running status of the background DS4Windows application process (True=DS4Windows app is running, False=DS4Windows app is not running. The boolean value is also set in errorlevel environment variable). 
 
 **DriverInstall** shows a dialog and prompts to install required ViGem virtual gamepad driver. Normally DS4Windows does this automatically when the app detects that the virtual gamepad driver is missing.
