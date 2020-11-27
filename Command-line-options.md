@@ -43,7 +43,7 @@ DS4Windows.exe -re-enabledevice
 * * Battery = The current battery level 0..100  (the value returned as text output and in the numerical errorlevel environment variable)
 * * Charging = The charging status (the value returned as True/False text output and in the numerical errorlevel environment variable as 1 or 0)
 * * OutputSlotType = The current type of the slot (DS4 or X360)
-* * OutputSlotPermanentType = The permanent type of the slot (None, DS4 or X360. None means that the slot is dynamic). Unplug command can unload virtual output devices from a permanent slot if the slot is bound to an input device (physical device)
+* * OutputSlotPermanentType = The permanent type of the slot (None, DS4 or X360. None means that the slot is dynamic). Unplug command can unload virtual output devices from a permanent slot if the slot is not bound (=unbound) to an input device (physical device)
 * * OutputSlotAttachedStatus = The status of attached device in the slot (Attached or Unattached)
 * * OutputSlotInputBound = The status of input bound (Bound or Unbound)
 * * AppRunning = The running status of the background DS4Windows application process (True=DS4Windows app is running, False=DS4Windows app is not running. The boolean value is also set in errorlevel environment variable). 
