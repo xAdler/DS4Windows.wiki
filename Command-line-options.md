@@ -27,6 +27,10 @@ DS4Windows.exe -re-enabledevice
 * This is useful command if you use batch files to launch games and want to automate the selection of correct profile without using auto-profile feature of DS4Windows.
 * LoadProfile cmd loads and sets a new default profile (as shown in Controllers tab page in DS4Windows GUI). LoadTempProfile loads a profile and uses it until you load a new profile, but doesn't change the default profile configuration selection (the next time you start DS4Windows app the default profile is what it used to be originally).
 
+**OutputSlot** command unplugs or plugs a virtual output controller into a specified output slot (OutputSlot tab page in DS4Windows GUI). 
+* _DS4Windows.exe -command OutputSlot.1.Unplug_ would unplug a virtual output controller from slot 1 (if the slot has permanent output controller and it is at unbound state without physical gamepad connection).
+* _DS4Windows.exe -command OutputSlot.1.PlugX360_ would plug a virtual output controller with X360 output mode (PlugDS4 would do the same, but using DS4 output controller type).
+
 **Query** command queries a value of profile or app setting and prints out the result to a console.
 * _DS4Windows.exe -command Query.1.ProfileName > mydata.txt_ would write the name of the current profile to the mydata.txt text file. 
 * Supported property names are: 
