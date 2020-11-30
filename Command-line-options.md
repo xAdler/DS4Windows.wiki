@@ -85,5 +85,6 @@ echo Results are %DS_PROFNAME% %DS_CONTROLLERTYPE% %DS_CONNTYPE% %DS_VIDPID% %DS
 ```
 See also "https://github.com/Ryochan7/DS4Windows/pull/1394" post for more info about the DS4WindowsCmd.exe tool.
 
+Here is an example script using the DS4WindowsCmd.exe tool and various cmdline commands: https://github.com/mika-n/DS4WindowsCmd/blob/master/ExampleScript.bat
 
 **Note! The first command line parameter (-command/driverinstall/re-enabledevice) needs to be in lowercase letters.**
