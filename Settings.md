@@ -164,7 +164,7 @@ If you have enabled the "touchpad - Use as mouse" option and you have this "enab
 
 ## Use DInput only
 
-When using a fully KB+M configuration in a profile, it would be better to enable **Use DInput only**. When this option is enabled then DS4Windows app won't create a virtual output controller. Games can use the native DS4 controller directly and DS4Windows app will output only keyboard and mouse related key mappings. If you want to use any DS4 controller key remaps then this option should be disabled (=unchecked). 
+When using a fully KB+M configuration in a profile, you can enable **Use DInput only** option. When this option is enabled then DS4Windows app won't create a virtual output controller. Games can use the native physical DS4 controller directly and DS4Windows app will output only keyboard and mouse related key mappings (ie. DS4Windows app won't do any gamepad key re-maps with LS/RS/Triangle/Cross/Square/outputCurves and so on). If you want to use any of those DS4 controller key remaps or LS/RS output curve modifiers then this option should be disabled (=unchecked) because the virtual output device is required to do those fancy DS4 key/stick output modifications on the fly. 
 
 If you use "Hide DS4 Controller" option or HidGuardian tool to hide the physical DS4 controller from games then do not enable this option because then you would not have any gamepad controllers (the physical gamepad controller is hidden but because this option is enabled DS4Windows app won't open a virtual gamepad controller either).
 
