@@ -37,9 +37,10 @@ Also, both Win7 and Win10 users of Oculus tools should be aware of potential con
 
 ## HidGuardian Test Installer
 
-TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1.14.3.0 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2019/12/18
+TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for a custom HidGuardian driver has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2021/01/12
 
-https://drive.google.com/file/d/1PNL3uv_4KektN00S9fm61djypSQ-3HED/view?usp=sharing
+HidGuardianInstaller_20210112.7z
+https://drive.google.com/file/d/1VOOXVPvp-vgkAauck3H7nVUGQ78tYD08/view?usp=sharing
 
 After installing HidGuardian driver (manually or via the above linked automatic installer) then the following little helper app may be useful to fine tune HidGuardian configuration (which DS4 gamepad hardware IDs you want to hide or not to hide).
 https://github.com/Ryochan7/DS4Windows/issues/1219
