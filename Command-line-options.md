@@ -5,6 +5,7 @@ DS4Windows (since version V1.7.13) supports following command line options when 
 ```
 DS4Windows.exe -command stop 
 DS4Windows.exe -command start
+DS4Windows.exe -command cycle
 DS4Windows.exe -command shutdown
 DS4Windows.exe -command LoadProfile.<controller#>.<profile name>
 DS4Windows.exe -command LoadTempProfile.<controller#>.<profile name>
@@ -16,9 +17,10 @@ DS4Windows.exe -driverinstall
 DS4Windows.exe -re-enabledevice
 ```
 
-**Stop/Start** commands does the same as "Stop/Start" button in DS4Windows settings screen. 
+**Stop/Start/Cycle** commands does the same as "Stop/Start" button in DS4Windows settings screen. Cycle option switches between stop and start states.
 * _DS4Windows.exe -command Start_ command would start DS4Windows and connect all supported gamepads to DS4Windows app if the DS4Windows background process is running (ie. this command won't launch the DS4Windows background process if it is not already running. Run DS4Windows.exe without any options to launch the background process).
 * Stop command doesn't shutdown the DS4Windows process, but just disconnects all controllers from the application. The next time you call START command (or press START button in DS4Windows GUI) then all controllers are re-connected.
+* Cycle command switches between stop and start states.
  
 **Shutdown** command disconnects all controllers and shutdowns the DS4Windows application.
 
