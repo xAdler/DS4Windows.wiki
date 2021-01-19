@@ -39,6 +39,10 @@ Also, both Win7 and Win10 users of Oculus tools should be aware of potential con
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for a custom HidGuardian driver has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2021/01/12
 
+### NOTICE
+
+**This current release uses a fake signed driver with an expired certificate. Although it should work on many systems, it looks like it might not work on any PC that has *SecureBoot* enabled on their motherboard. Please check your UEFI settings and disable *SecureBoot* if you want to use this driver.** Once it is confirmed that this is a problem, this version of the driver will likely be removed and the older version will be used again.
+
 HidGuardianInstaller_20210112.7z
 https://drive.google.com/file/d/1VOOXVPvp-vgkAauck3H7nVUGQ78tYD08/view?usp=sharing
 
