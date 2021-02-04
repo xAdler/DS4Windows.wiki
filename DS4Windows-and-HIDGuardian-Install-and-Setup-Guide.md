@@ -56,44 +56,7 @@ Manual instructions for installing and configuring HidGuardian can be found late
 
 ## Installing HIDGuardian
 
-If you used the above linked Test Installer to install HidGuardian driver then you can stop reading unless you wanna know what happens under the hood or you want to install everything manually.
-
-1.  Download the HIDGuardian package:<br/>
-    For x86 32bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x86/x86.zip<br/>
-    For x64 64bit Windows: https://downloads.vigem.org/projects/HidGuardian/stable/1.14.3.0/windows/x64/HidGuardian.zip<br />
-
-2.  Open the HIDGuardian package, and navigate to either the x86 or x64 folder.
-
-2.  Open another File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
-    For x86 32bit Windows:  C:\Program Files (x86)<br/>
-    For x64 64bit Windows:  C:\Program Files<br/>
-
-3.  Create a new folder called HIDGuardian, and copy the contents of the x86 or x64 folders in the HIDGuardian package into this folder.
-
-## Installing the Windows Driver Kit
-The Windows Driver Kit includes the devcon.exe command-line utility.<br/>
-Due to copyright, this program cannot be redistributed.
-
-1.  Download the Windows Driver Kit from the Microsoft website.<br/>
-    https://docs.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk
-
-    On the Microsoft WDK site, skip over step 1, download the WDK in step 2.
-
-2.  Install the Windows Driver Kit.
-
-## Installing and using the HIDGuardian Helper Files
-1. Download the following file:<br/>
-    [HIDGuardian Helper Files.zip](https://github.com/TristanYoung/HIDGuardian-Helper-Files/raw/master/HIDGuardian%20Helper%20Files.zip)
-
-2.  Open a File Explorer window (Press WIN + E) and navigate to the HIDGuardian installation folder.<br/>
-    For x86 32bit Windows:  C:\Program Files (x86)\HIDGuardian<br/>
-    For x64 64bit Windows:  C:\Program Files\HIDGuardian<br/>
-
-3.  Open the HIDGUardian Helper Files package, and copy the contents into the HIDGUardian installation folder.
-
-4.  In the HIDGuardian installation folder, right-click on 'Install HIDGuardian' and select 'Run as administrator'.  This will install the HIDGuardian filter driver.
-
-5.  If you ever need to uninstall the HIDGuardian filter driver, I've included an uninstaller batch file, which also needs 'Run as administrator'.
+If you used the above linked Test Installer to install HidGuardian driver then you can stop reading unless you wanna know what happens under the hood. The only recommended method is to use the Test Installer.
 
 ## Update Windows Registry with list of Affected Devices
 1.  You can update the Windows registry with the list of devices to guard manually, automatically using the supplied .reg file, or via DS4Windows.  Pick one of the next 3 steps(1a, 1b or 1c).
