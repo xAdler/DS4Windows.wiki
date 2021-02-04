@@ -5,8 +5,6 @@ The scope of this document covers installation and setup of the core packages an
 This installation uses the following software packages:<br>
 * DS4Windows
 * HIDGuardian
-* Windows Driver Kit **(optional)**
-* HIDGuardian Helper Files **(optional)**
 
 ## Installing DS4Windows ##
 1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
