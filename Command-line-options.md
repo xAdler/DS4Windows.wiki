@@ -12,6 +12,8 @@ DS4Windows.exe -command LoadTempProfile.<controller#>.<profile name>
 DS4Windows.exe -command OutputSlot.<slot#>.Unplug
 DS4Windows.exe -command OutputSlot.<slot#>.PlugDS4
 DS4Windows.exe -command OutputSlot.<slot#>.PlugX360
+DS4Windows.exe -command Disconnect.<controller#>
+DS4Windows.exe -command Disconnect
 DS4Windows.exe -command Query.<controller#>.<property name>
 DS4Windows.exe -driverinstall
 DS4Windows.exe -re-enabledevice
@@ -32,6 +34,10 @@ DS4Windows.exe -re-enabledevice
 **OutputSlot** command unplugs or plugs a virtual output controller in a specified output slot (OutputSlot tab page in DS4Windows GUI). 
 * _DS4Windows.exe -command OutputSlot.1.Unplug_ would unplug a virtual output controller from slot 1 (if the slot has permanent output controller and it is at unbound state without physical gamepad connection).
 * _DS4Windows.exe -command OutputSlot.1.PlugX360_ would plug a virtual output controller with X360 output mode (PlugDS4 would do the same, but using DS4 output controller type).
+
+**Disconnect** command disconnects a specified controller or all controllers.
+* _DS4Windows.exe -command Disconnect.1_ would disconnect the first controller.
+* _DS4Windows.exe -command Disconnect_ would disconnect all controllers.
 
 **Query** command queries a value of profile or app setting and prints out the result to a console.
 * _DS4Windows.exe -command Query.1.ProfileName > mydata.txt_ would write the name of the current profile to the mydata.txt text file. 
