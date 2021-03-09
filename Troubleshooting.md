@@ -4,7 +4,7 @@ If you have problems connecting a gamepad controller to DS4Windows or output vir
 
 In all cases you should learn (well, not much to be learned there) how to use following tools to verify that a controller can register any button and analog axis activity:
 * Joy.cpl = Windows gamepad/joystick control panel applet. You can run this command by typing this name in "Start menu" (press Windows key). Press "Properties" button for a selected gamepad controller and verify that it can register button activities.
-* HTML5gamepad test app = HTML5 gamepad web app in Chrome and Firefox browsers (https://html5gamepad.com/). Connect a controller to PC and press some buttons while this web page is open.
+* HTML5gamepad test app = HTML5 gamepad web app in Chrome and Firefox browsers (https://greggman.github.io/html5-gamepad-test/). Connect a controller to PC and press some buttons while this web page is open.
 * DS4Windows profile editor and "Controller Readings" tab page in options. This will show you input from an analog axies and the size of deadzone range (if defined in DS4Windows profile settings).
 
 ## General troubleshooting information
