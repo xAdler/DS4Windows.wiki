@@ -5,7 +5,7 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 |Gamepad| DS4Windows version* | Comment |
 |---|---|---|
 | DS4v1 | 1.4.156 | first forked release |
-| DS4v2 | not sure | First mention was 1.4.96 so it's assumed that works on any version that v1 works |
+| DS4v2 | 1.4.156 | The support was added in the original ds4win by jay2kings |
 | Razer Raiju | 1.4.99 ||
 | Hori PS4 Mini controller | 1.4.119 ||
 | PS4 Fun Controller | 1.7.4 ||
