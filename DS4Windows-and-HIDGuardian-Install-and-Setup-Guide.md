@@ -46,9 +46,11 @@ If you used the above linked Test Installer to install HidGuardian driver then y
 Manual directions for Registry edits have been removed. Please utilize **HidNinja** application bundled with DS4Windows to configure HidGuardian and block devices from other applications.
 
 ## Major Windows Updates - HIDGuardian Stops Working
-Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the 'Install HIDGuardian' batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
+
+Performing a major Windows update clears the HIDGuardian filter driver. This is an issue with how the filter driver is connected to Windows and there isn't much to do about it. You will have to re-install HidGuardian in order to have device blocking working again; if using the Test Installer, you might have to perform a full uninstall first to remove the old driver file in the Driver Store. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
 
 ## HidGuardian driver removed until it was properly uninstalled. Now keyboard and mouse doesn't work. What to do?
+
 Something like this could theoretically happen if HidGuardian device driver files are deleted before the driver registration is removed from WinOS registry. The worst case scenario is that usb keyboard and mouse doesn't work anymore (PS/2 kbd and mouse would work). Please see the following post for more info how to solve this issue via Windows safe boot. https://github.com/Ryochan7/DS4Windows/issues/1525#issuecomment-706096639
 
 
