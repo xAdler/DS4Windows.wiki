@@ -30,11 +30,12 @@ https://github.com/Ryochan7/DS4Windows/issues/1219
 Manual instructions for installing and configuring HidGuardian can be found later in the section **Installing HIDGuardian** and later. If you wish to configure HidGuardian manually, read on. If you used the "Test Installer" linked above to install HidGuardian then you can stop reading unless you are interested to know what happens under the hood.
 
 ## Setting up DS4Windows
-1. Open DS4Windows.
+
+1. Open DS4Windows executable.
 
 2. Under the Settings tab, click 'Controller/Driver Setup'.
 
-3. Follow the instructions in the newly-opened window, performing step 1 (required), and step 2 (if running Windows 7 or below), and then perform the bluetooth pairing if using wireless controllers.
+3. Follow the instructions in the newly-opened window, performing step 1 (required), and step 2 (if running Windows 7 or below), and then perform the Bluetooth pairing if using wireless controllers.
 
 ## Installing HIDGuardian
 
