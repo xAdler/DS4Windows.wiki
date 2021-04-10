@@ -1,5 +1,7 @@
 # **How To Install DS4Windows And HIDGuardian**
 
+**This document will likely be deleted soon. HidGuardian has been officially replaced with the *[HidHide](https://vigem.org/projects/HidHide/)* filter driver. DS4Windows will likely use HidHide in some capacity in the future.**
+
 The scope of this document covers installation and setup of the core packages and scripts.  It does not cover configuration of DS4Windows (profiles, mappings, and options).
 
 This installation uses the following software packages:<br>
