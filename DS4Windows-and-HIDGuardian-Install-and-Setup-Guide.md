@@ -42,16 +42,8 @@ Manual instructions for installing and configuring HidGuardian can be found late
 If you used the above linked Test Installer to install HidGuardian driver then you can stop reading unless you wanna know what happens under the hood. The only recommended method is to use the Test Installer.
 
 ## Update Windows Registry with list of Affected Devices
-1.  You can update the Windows registry with the list of devices to guard manually, automatically using the supplied .reg file, or via DS4Windows.  Pick one of the next 3 steps(1a, 1b or 1c).
 
-    1a. Manual method - Use notepad to edit the file 'HID Guardian AffectedDevices.reg' to retrieve the necessary info. If you need help using regedit, you probably shouldn't be using regedit ;)
-
-    1b. Registry file import - double-click the registry file 'HID Guardian AffectedDevices.reg' and merge it into your Windows registry.
-
-    1c. If DS4Windows is running, terminate it.  Run DS4Windows as administrator by opening the folder where DS4Windows is saved, right-click on DS4Windows and select 'Run as administrator'.  Then under the Settings tab, select 'Write HID Guardian Device List'.   DS4Windows must be running as administrator in order to write to the Windows registry.
-
-Here is a link to one post which explains a bit more how HidGuardian uses system registry settings: https://github.com/Ryochan7/DS4Windows/issues/844#issuecomment-541345798 
-https://github.com/Ryochan7/DS4Windows/issues/1219
+Manual directions for Registry edits have been removed. Please utilize **HidNinja** application bundled with DS4Windows to configure HidGuardian and block devices from other applications.
 
 ## Major Windows Updates - HIDGuardian Stops Working
 Performing a major Windows update clears the HIDGuardian filter driver.  To fix, re-run the 'Install HIDGuardian' batchfile from step 4 of the 'Installing and using the HIDGuardian Helper Files' section. This includes updating from Windows 2017 Fall Creator's Update to Windows 2018 Spring Creator's Update (and any future updates), or if you subscribe to the Windows Insider Preview and receive preview updates.
