@@ -7,23 +7,15 @@ This installation uses the following software packages:<br>
 * HIDGuardian
 
 ## Installing DS4Windows ##
-1.  Download the latest DS4Windows package.  The latest can be found here:<br/>
+1.  Download the latest DS4Windows package.  The latest release list can be found here:<br/>
     https://github.com/Ryochan7/DS4Windows/releases<br/>
 
-    Minimum required version for HIDGuardian support: v1.4.111<br/>
-    Recommended version: latest<br/>
+2.  Open the DS4Windows archive file (.7z or .zip). [7-Zip](https://www.7-zip.org/) use is **highly** recommended over using File Explorer.
 
-2.  Open the DS4Windows package.
+3.  Extract the contents of the DS4Windows archive file to a local folder of your choosing (such as **Downloads**). **Please
+DO NOT extract the contents to a folder under *Program Files***.
 
-3.  Open a File Explorer window (press WIN + E) and navigate to one of the following folders:<br/>
-    For x86 32bit Windows:  C:\Program Files (x86)<br/>
-    For x64 64bit Windows:  C:\Program Files<br/>
-
-    Simply copy and paste one of the above locations to the address bar in File Explorer.
-
-4.  Copy the DS4Windows folder from the window created from step 2 to the window created in step 3.
-
-5.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps.  Otherwise, proceed to the steps under **Setting up DS4Windows**.
+4.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps. Otherwise, proceed to the steps under **Setting up DS4Windows**.
 
 ## Windows 7 and ViGem virtual gamepad driver compatibility fix
 
