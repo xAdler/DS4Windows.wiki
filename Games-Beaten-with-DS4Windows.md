@@ -20,9 +20,12 @@ This page will just serve as a way to show a list of games that I have beaten us
 * Legacy of Kain: Soul Reaver 2 (DS4 emulation)
 * Lego Star Wars: The Complete Saga
 * Narcissu 10th Anniversary (KB+M controls. RS mouse)
+* Oddworld: Abe's Exoddus (DS4 emulation)
+* Oddworld: Abe's Oddysee (DS4 emulation)
 * Quake Champions (KB+M controls. RS mouse)
 * Remember Me
 * Rocksmith 2014
+* Senran Kagura Peach Beach Splash (Mixed mode. XInput + Gyro Mouse. JoyCon)
 * Space Hulk: Deathwing (Mixed mode. XInput + RS mouse)
 * Star Wars Episode 1: Racer (360 Steering Wheel)
 * Star Wars: Shadows of the Empire (Mixed mode. LS to Left Stick. Rest KB+M bindings)
