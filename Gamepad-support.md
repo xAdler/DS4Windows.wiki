@@ -19,6 +19,7 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 | Astro C40 | 2.1.4 ||
 | Specialist PS4 controllers | 2.1.6 | Three Specialist controllers without identification were added in this version |
 | SnakeByte Game:Pad | 2.1.8 ||
+| Sony Wireless Adapter | 1.4.53 | The support was added in the original ds4win by Jay2Kings |
 | Switch JoyCon | 2.1.17 ||
 | Switch Pro | 2.1.16 ||
 | DualSense | 2.1.17 | Initial support |
