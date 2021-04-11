@@ -6,7 +6,7 @@
 * JSON for profile format
 * ~~Dispatcher use for better utility thread control~~
 * HttpClient rather than WebClient
-* ViGEmBus
+* ViGEmBus (min. version 1.7.133.0)
 
 ### Desired Output Capabilities
 
