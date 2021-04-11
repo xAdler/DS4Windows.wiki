@@ -20,6 +20,7 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 | Specialist PS4 controllers | 2.1.6 | Three Specialist controllers without identification were added in this version |
 | SnakeByte Game:Pad | 2.1.8 ||
 | Switch JoyCon | 2.1.17 ||
+| Switch Pro | 2.1.16 ||
 | DualSense | 2.1.17 | Initial support |
 | Gioteck VX4 | 2.2.2 ||
 | DS3 | 2.2.10 | Need to be running under DsHidMini drivers |
