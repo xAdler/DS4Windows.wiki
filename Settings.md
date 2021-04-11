@@ -139,7 +139,7 @@ Sixaxis Z: 1.00
 
 ## Two Stage Triggers
 
-Utilizing Two Stage Triggers allows two actions to be bound to the L2 or R2 triggers. When using Two Stage Triggers, one Soft Pull action will be bound for most of the trigger and a Full Pull action can be bound when the trigger hits its maximum value. There are several different modes of operation for how the two zones behave.
+Utilizing Two Stage Triggers allows two actions to be bound to the L2 or R2 trigger. When using Two Stage Triggers, one Soft Pull action will be bound for most of the trigger and a Full Pull action can be bound when the trigger hits its maximum value. There are several different modes of operation for how the two zones behave.
 
 ### Two Stage Modes
 
