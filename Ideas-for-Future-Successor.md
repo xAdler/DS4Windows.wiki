@@ -14,6 +14,8 @@ Just a raw list for now
 
 * XInput device output support
 * Mixed XInput + virtual mouse output support
+* Allow DS4 emulation for some older DirectInput games
+* Possibly leave room for emulating other controllers as well if ViGEmBus adds options in the future
 * Map multiple bindings to one input control (Shift+Tab mapped to Share Button)
 * Action set support in profiles
 
