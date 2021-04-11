@@ -6,6 +6,7 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 |---|---|---|
 | DS4 v.1 | 1.4.53 | first forked release |
 | DS4 v.2 | 1.4.53 | The support was added in the original ds4win by Jay2Kings |
+| Sony Wireless Adapter | 1.4.53 | The support was added in the original ds4win by Jay2Kings |
 | Razer Raiju | 1.4.99 ||
 | Hori PS4 Mini controller | 1.4.119 ||
 | PS4 Fun Controller | 1.7.4 ||
@@ -19,9 +20,8 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 | Astro C40 | 2.1.4 ||
 | Specialist PS4 controllers | 2.1.6 | Three Specialist controllers without identification were added in this version |
 | SnakeByte Game:Pad | 2.1.8 ||
-| Sony Wireless Adapter | 1.4.53 | The support was added in the original ds4win by Jay2Kings |
-| Switch JoyCon | 2.1.17 ||
 | Switch Pro | 2.1.16 ||
+| Switch JoyCon | 2.1.17 ||
 | DualSense | 2.1.17 | Initial support |
 | Gioteck VX4 | 2.2.2 ||
 | DS3 | 2.2.10 | Need to be running under DsHidMini drivers |
