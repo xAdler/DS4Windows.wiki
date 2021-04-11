@@ -137,6 +137,36 @@ Sixaxis X: 1.00
 Sixaxis Z: 1.00
 ```
 
+## Two Stage Triggers
+
+Utilizing Two Stage Triggers allows two actions to be bound to the L2 or R2 triggers. When using Two Stage Triggers, one Soft Pull action will be bound for most of the trigger and a Full Pull action can be bound when the trigger hits its maximum value. There are several different modes of operation for how the two zones behave.
+
+### Two Stage Modes
+
+#### Disabled
+
+Disables use of Two Stage Triggers. Only bind one action to L2 or R2
+
+#### Normal
+
+Normal (simple) Two Stage Trigger activation. Activates Soft Pull action when under maximum output. Activates Full Pull action as well when trigger reaches maximum value.
+
+#### Exclusive
+
+Activates Soft Pull action when under maximum output. When trigger reaches maximum output, deactivate Soft Pull action and then activate Full Pull action
+
+#### Hair Trigger
+
+Similar to Normal Two Stage Trigger mode with one difference. Activates Soft Pull action when under maximum output. Activates Full Pull action as well when trigger reaches maximum value. When the trigger is partially released from Full Pull, both Full Pull and Soft Pull actions deactivate. Activating Full Pull action will activate the Soft Pull again as well.
+
+#### Hip Fire
+
+Takes the **Hip Fire Delay** time into account. The trigger will not activate an action until the time has expired. Once the time has expired, the current action for the trigger output will be determined. This mode allows skipping the activation of Soft Pull and only firing a Full Pull action.
+
+#### Hip Fire Exclusive
+
+Similar to Hip Fire mode. The main difference is only one action will ever be activated.
+
 # Gyro As Mouse
 
 One new way to control the camera in a game is to use the gyroscope built into the DS4 as opposed to the traditional
