@@ -55,6 +55,27 @@ L2: 1.00
 R2: 1.00
 ```
 
+## Max Output
+
+In some situations, it might be useful to limit the maximum value that is output by the output analog stick. Max
+Output allows throttling the final output value of the analog stick. The default is **1.00**.
+
+```
+LS: 1.00
+RS: 1.00
+```
+
+## Vertical Scale
+
+Allows scaling the vertical output (Y axis) of the analog stick compared to the value of the X axis. It an be useful depending
+on POV settings in a game. It can also be useful when mapping an analog stick to Mouse Controls and you want to have a different
+vertical mouse speed. The default is **1.00**.
+
+```
+LS: 1.00
+RS: 1.00
+```
+
 ## Rotation
 
 The rotation setting is meant to help correct the orientation of an analog stick if your thumb is slightly
@@ -96,8 +117,16 @@ To some degree it is possible to achieve similar results just using the custom o
 Normally when LS/RS stick is fully extended to one direction (N/S/E/W compass directions) and you start to move move the stick along the vertical or horizontal axis side ways (NW/NE/SW/NE compass directions) the output value of LS/RS stick follows an arc curve. This means that the 1.0 output value of the axis starts to move slightly towards 0.0 value. This might be an issue especially in games where LS/RS stick is re-mapped as digital d-pad keys. You can tweak how DS4Windows smooths out the output value of LS/RS stick corners by tweaking Square Stick setting and 0..5 roundness value. The following post has pictures explaining this better than words can do. 
 [Square Stick - Roundness option value](https://github.com/Ryochan7/DS4Windows/issues/1168#issuecomment-603801142)
 
+## Fuzz
 
-# Sensitivity
+Fuzz specifies the minimum number of units the analog stick moves before the output is registered as changed in the mapper. This setting can be useful for worn sticks that cannot maintain a constant position. The value is expressed in raw stick units. The default value is **0 units**.
+
+```
+LS: 0
+RS: 0
+```
+
+## Sensitivity
 
 ```
 LS: 1.00
