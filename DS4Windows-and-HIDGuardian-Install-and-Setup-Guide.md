@@ -6,7 +6,7 @@ The scope of this document covers installation and setup of the core packages an
 
 This installation uses the following software packages:<br>
 * DS4Windows
-* HIDGuardian
+* HIDGuardian (EDITED: 2021-04-22. HidGuardian is an obsolete tool. It has been replaced by HidHide tool. https://github.com/ViGEm/HidHide/releases)
 
 ## Installing DS4Windows ##
 1.  Download the latest DS4Windows package.  The latest release list can be found here:<br/>
@@ -20,6 +20,8 @@ DO NOT extract the contents to a folder under *Program Files***.
 4.  If you're planning on using HIDGuardian to guarantee exclusive access to the game controller, proceed with the next steps. Otherwise, proceed to the steps under **Setting up DS4Windows**.
 
 ## HidGuardian Test Installer
+
+(EDITED: 2021-04-22. HidGuardian is an obsolete tool. It has been replaced by HidHide tool. https://github.com/ViGEm/HidHide/releases). This HidGuardian doc here will be updated soon to talk about HidHide tool, so please download HidHide tool and forget the HidGuardian TestInstaller and driver mentioned in this old document.
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1.14.3.0 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2021/02/04
 
