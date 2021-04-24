@@ -70,6 +70,8 @@ http://www.imatest.com/2017/01/how-to-determine-what-processes-are-using-a-devic
 
 **What is HidGuardian tool? Are both exclusive mode and HidGuardian tool needed at the same time?**
 
+(NOTE! HidGuardian is an obsolete tool. It is nowadays replaced by HidHide tool which does the same, but is more reliable and easier tool to hide physical gamepads)
+
 If DS4Windows application fails to acquire exclusive access (hide the original device) in your setup and for some reason you cannot set DS4Windows tool to be the first application using DS4 Controller then there is an alternative way to hide the original gamepad device. HidGuardian is a Windows kernel mode filter driver to hide certain devices. The driver goes under the hood (kernel model), so it can do more than application level "Exclusive Access" option in DS4Windows application can do. 
 
 There is no need to use both Exclusive Mode and HidGuardian at the same time, so choose only one of these techniques if applications you use require to hide the original device.
@@ -78,3 +80,5 @@ There is a separate page in this documentation about HidGuardian tool (installat
 
 HidGuardian helper installer (if you don't want to install HidGuardian manually):
 https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide#hidguardian-test-installer
+
+(NOTE! HidGuardian is an obsolete tool. It is nowadays replaced by HidHide tool which does the same, but is more reliable and easier tool to hide physical gamepads)
