@@ -1,5 +1,7 @@
 # Command line options of DS4Windows executable
 
+(EDITED. Now when DS4Windows 3.x version is released and it uses new technical platform the recommended way to send command line commands to DS4Windows is the optional DS4WindowsCmd.exe addon tool. See the DS4WindowsCmd paragraph in this page for more info)
+
 DS4Windows (since version V1.7.13) supports following command line options when a main DS4Windows process is already running in the background. Windows BAT/CMD batch file or 3rd party application can use these commands to automate stop/start/shutdown or loadProfile operations.
 
 ```
