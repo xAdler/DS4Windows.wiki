@@ -21,7 +21,7 @@ DO NOT extract the contents to a folder under *Program Files***.
 
 ## HidGuardian Test Installer
 
-(EDITED: 2021-04-22. HidGuardian is an obsolete tool. It has been replaced by HidHide tool. https://github.com/ViGEm/HidHide/releases). This HidGuardian doc here will be updated soon to talk about HidHide tool, so please download HidHide tool and forget the HidGuardian TestInstaller and driver mentioned in this old document.
+(EDITED: 2021-04-22. **HidGuardian is an obsolete tool**. It is nowadays **replaced by HidHide** tool which does the same, but is more reliable and easier tool to hide physical gamepads. This documentation haven't been updated yet, but please follow this instructions to uninstall existing HidGuardian driver and install HidHide. Whenever documentation pages here talk about HidGuardian reader should make a mental correction to HidHide name until documentation is properly updated. https://vigem.org/projects/HidHide/Simple-Setup-Guide/)
 
 TLDR version. The HidGuardian filter driver is the most sure way of getting DS4Windows exclusive access to the DS4 controller. A test installer for HidGuardian version 1.14.3.0 has been made to help make installing and getting a base configuration easier to set up. You can download the installer program at the following URL. Updated 2021/02/04
 
