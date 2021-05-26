@@ -78,8 +78,7 @@ There is no need to use both Exclusive Mode and HidGuardian at the same time, so
 
 There is a separate page in this documentation about HidGuardian tool (installation and how to use it with DS4Windows application). Please see that page for more details. However, you should know that HidGuardian tool is a 3rd party tool and not part of DS4Windows application, so if you have problems with the HidGuardian tool then you should reach out for help by contacting HidGuardian maintainers.
 
-~~ HidGuardian helper installer (if you don't want to install HidGuardian manually):
-https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide#hidguardian-test-installer 
-~~ (EDITED: HidGuardian is an obsolete tool, use HidHide instead nowadays)
+~~HidGuardian helper installer (if you don't want to install HidGuardian manually):
+https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide#hidguardian-test-installer~~ (EDITED: HidGuardian is an obsolete tool, use HidHide instead nowadays)
 
 (NOTE! **HidGuardian is an obsolete tool**. It is nowadays **replaced by HidHide** tool which does the same, but is more reliable and easier tool to hide physical gamepads. This documentation haven't been updated yet, but please follow this instructions to uninstall existing HidGuardian driver and install HidHide. Whenever documentation pages here talk about HidGuardian reader should make a mental correction to HidHide name until documentation is properly updated. https://vigem.org/projects/HidHide/Simple-Setup-Guide/)
