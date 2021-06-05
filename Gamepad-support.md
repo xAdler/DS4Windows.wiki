@@ -25,5 +25,6 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 | DualSense | 2.1.17 | Initial support |
 | Gioteck VX4 | 2.2.2 ||
 | DS3 | 2.2.10 | Need to be running under DsHidMini drivers |
+| virtual KB+M driver FakerInput v. 0.1 | 3.0.7 | Needed to play Valorant and other apps that block SendInput events |
 
 This list was build using changelog information.
