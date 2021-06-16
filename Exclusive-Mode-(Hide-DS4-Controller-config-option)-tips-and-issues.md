@@ -68,15 +68,15 @@ http://www.imatest.com/2017/01/how-to-determine-what-processes-are-using-a-devic
 
 ***
 
-**What is HidGuardian and HidHide tools? Are both exclusive mode and HidGuardian or HidHide tool needed at the same time?**
+**What is HidHide tool? Are both HideDS4Controller option and additional HidHide tool needed at the same time?**
 
 (NOTE! **HidGuardian is an obsolete tool**. It is nowadays **replaced by HidHide** tool which does the same, but is more reliable and easier tool to hide physical gamepads. This documentation haven't been updated yet, but please follow HidHide Setup Guide -instructions to uninstall existing HidGuardian driver and replace it with HidHide solution. Whenever documentation pages here talk about HidGuardian reader should make a mental correction to HidHide name until documentation is properly updated. https://vigem.org/projects/HidHide/Simple-Setup-Guide/)
 
-If DS4Windows application fails to acquire exclusive access (hide the original device) in your setup and for some reason you cannot set DS4Windows tool to be the first application using DS4 Controller then there is an alternative way to hide the original gamepad device. HidGuardian is a Windows kernel mode filter driver to hide certain devices. The driver goes under the hood (kernel model), so it can do more than application level "Exclusive Access" option in DS4Windows application can do. 
+If DS4Windows application fails to acquire exclusive access (_Hide DS4 Controller_ option in DS4Windows settings) in your setup and for some reason you cannot set DS4Windows tool to be the first application using DS4 Controller then there is an alternative way to hide the original gamepad device. HidHide is a Windows kernel mode driver to hide certain devices. The driver goes under the hood (kernel model), so it can do more than application level "exclusive access" option in DS4Windows application can do. 
 
-There is no need to use both Exclusive Mode and HidGuardian or HidHide at the same time, so choose only one of these techniques if applications you use require to hide the original gamepad device (required in 97% cases to avoid double controller input problems).
+There is no need to use both exclusive mode and HidHide at the same time, so choose only one of these techniques if applications you use require to hide the original gamepad device (required in 97% cases to avoid double controller input problems).
 
-There is a separate page in this documentation about HidGuardian tool (installation and how to use it with DS4Windows application). Please see that page for more details. However, you should know that HidGuardian tool is a 3rd party tool and not part of DS4Windows application, so if you have problems with the HidGuardian tool then you should reach out for help by contacting HidGuardian maintainers.
+There is a separate documentation page explaining [how to install and setup HidHide](https://vigem.org/projects/HidHide/Simple-Setup-Guide/). However, you should be aware of that HidHide tool is a 3rd party tool and not part of DS4Windows application installation package, so whenever you update DS4Windows application the HidHide driver is not updated. Sometimes DS4Windows documentation and web page may recommend users to upgrade HidHide in case there is a new version available.
 
 ~~HidGuardian helper installer (if you don't want to install HidGuardian manually):
 https://github.com/Ryochan7/DS4Windows/wiki/DS4Windows-and-HIDGuardian-Install-and-Setup-Guide#hidguardian-test-installer~~ (EDITED: HidGuardian is an obsolete tool, use HidHide instead nowadays)
