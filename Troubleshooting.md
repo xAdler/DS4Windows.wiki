@@ -158,6 +158,6 @@ Easiest way to modify HidGuardian AffectedDevices sysreg entry is to use HidHide
 * The latest Microsoft .NET runtime library: https://dotnet.microsoft.com/download/dotnet-framework
 * The latest Visual C++ runtime library: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 * HidHide setup guide (recommended way to hide the physical gamepad from games): https://vigem.org/projects/HidHide/Simple-Setup-Guide/
-* Exclusive mode and HidGuardian explanation: https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues
+* Exclusive mode and HidGuardian/HidHide explanation: https://github.com/Ryochan7/DS4Windows/wiki/Exclusive-Mode-(Hide-DS4-Controller-config-option)-tips-and-issues
 * Settings: https://github.com/Ryochan7/DS4Windows/wiki/Settings
 * HTML5 gamepad web app to test controller activity: https://greggman.github.io/html5-gamepad-test/
