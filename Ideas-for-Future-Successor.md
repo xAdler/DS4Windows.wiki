@@ -1,9 +1,10 @@
 ### Tech
 
-* .NET 5.0
-* C# 7.3 (for use of ref locals reassignment)
-* WPF for interface
-* JSON for profile format
+* .NET 6.0
+* C# 8.0 (for use of using declaration)
+* WPF for interface.
+  * Currently testing HandyControl package to provide extra controls
+* JSON for profile format. Use Newtonsoft JSON.NET library since vanilla .NET JSON support does not have some features
 * ~~Dispatcher use for better utility thread control~~
 * HttpClient rather than WebClient
 * ViGEmBus (min. version 1.7.133.0)
@@ -18,6 +19,7 @@ Just a raw list for now
 * Possibly leave room for emulating other controllers as well if ViGEmBus adds options in the future
 * Map multiple bindings to one input control (Shift+Tab mapped to Share Button)
 * Action set support in profiles
+* Stackable Action Layers for sub-configs (think Steam Input but more reliable)
 
 ### Games for Mapping Examples
 
