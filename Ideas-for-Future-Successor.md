@@ -1,7 +1,7 @@
 ### Tech
 
 * .NET 6.0
-* C# 8.0 (for use of using declaration)
+* C# 8.0 (for use of using declaration and Nullable value types)
 * WPF for interface.
   * Currently testing HandyControl package to provide extra controls
 * JSON for profile format. Use Newtonsoft JSON.NET library since vanilla .NET JSON support does not have some features
