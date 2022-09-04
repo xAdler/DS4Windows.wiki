@@ -23,7 +23,6 @@ This page is dedicated to list all gamepad that DS4Win will recognise as usable 
 | Switch Pro | 2.1.16 ||
 | Switch JoyCon | 2.1.17 ||
 | DualSense | 2.1.17 | Initial support |
-| Gioteck VX4 | 2.2.2 ||
 | DS3 | 2.2.10 | Need to be running under DsHidMini drivers |
 
 This list was build using changelog information.
