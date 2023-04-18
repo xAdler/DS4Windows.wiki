@@ -300,7 +300,7 @@ If you want to do this via special actions then in V1.7.16+ version you can do i
 * _Mode 2: Only trigger key defined_ (ie. untrigger undefined): Pressing the trigger key will load the specified profile. This profile remains active, but if the new profile has another load profile special action defined then you can move on to that profile by pressing the trigger key (the trigger key of the another special action can be the same as in the previous special action). This allows you to link unlimited number of certain profiles to a gamepad key and each time you press the key DS4Windows app will move on to the next profile. Until "the last profile" loads the first profile again and the profile sequence starts again from the beginning. Tip. Each profile may have a different lightbar color to indicate which profile is active. 
 * _Mode 3: Only trigger key defined and "unload on trigger release" option checked_. Pressing the trigger key will load the specified profile. The profile remains active until you release the trigger key (ie. profile is automatically unloaded when the trigger key is released and goes back to previous profile). This mode is a bit like "shift modifier" for the whole profile instead of key specific shift modifier. For example you could have a profile-A while moving around and another profile-B when you need to occasionally aim in a game. This mode 3 allows you to quickly switch between profiles.
 
-# OSC Server
+# External OSC Control & Monitoring
 
 This feature allows you to control your devices with OSC messages. By sending the appropriate commands, you can interact with buttons, sticks, and triggers on your device, as well as request battery levels.
 
