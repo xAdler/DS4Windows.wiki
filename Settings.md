@@ -300,6 +300,35 @@ If you want to do this via special actions then in V1.7.16+ version you can do i
 * _Mode 2: Only trigger key defined_ (ie. untrigger undefined): Pressing the trigger key will load the specified profile. This profile remains active, but if the new profile has another load profile special action defined then you can move on to that profile by pressing the trigger key (the trigger key of the another special action can be the same as in the previous special action). This allows you to link unlimited number of certain profiles to a gamepad key and each time you press the key DS4Windows app will move on to the next profile. Until "the last profile" loads the first profile again and the profile sequence starts again from the beginning. Tip. Each profile may have a different lightbar color to indicate which profile is active. 
 * _Mode 3: Only trigger key defined and "unload on trigger release" option checked_. Pressing the trigger key will load the specified profile. The profile remains active until you release the trigger key (ie. profile is automatically unloaded when the trigger key is released and goes back to previous profile). This mode is a bit like "shift modifier" for the whole profile instead of key specific shift modifier. For example you could have a profile-A while moving around and another profile-B when you need to occasionally aim in a game. This mode 3 allows you to quickly switch between profiles.
 
+# OSC Server
+
+This feature allows you to control your devices with OSC messages. By sending the appropriate commands, you can interact with buttons, sticks, and triggers on your device, as well as request battery levels.
+
+To use this feature, enable "Enable Control Server" under "External OSC Control & Monitoring" in the settings. Please note, that only already connected controllers can be monitored and actively controlled.
+
+Once you have it set up, you can control DS4Windows using messages in the following format: `/ds4windows/{deviceId}/{action}/{control}`.
+
+Expected actions:
+
+- `press`: to press or release a button, followed by the control (e.g., cross, square, circle) and a value (1 for press, 0 for release).
+- `stick`: to set a stick's position or reset it, followed by the control (e.g., left or right) and x, y values (0.5, 0.5 for the origin).
+- `trigger`: to set a trigger's value or reset it, followed by the control (e.g., r2 or l2) and a value from 0 to 255 (0 for reset).
+
+Here are some examples of messages:
+
+- `/ds4windows/0/press/cross 1` to press the cross button. To release the cross button, send `/ds4windows/0/press/cross 0`.
+- `/ds4windows/0/stick/left 0.5 0` to set the left stick the middle top. To reset the left stick, send `/ds4windows/0/stick/left 0.5 0.5` to move it to the origin.
+- `/ds4windows/0/trigger/r2 204` to set the right trigger (R2) to a value of 80%. To reset the right trigger, send `/ds4windows/0/trigger/r2 0`.
+- `/ds4windows/{deviceId}/battery` to request the battery level for your device, then receive an OSC message in the following format: `/ds4windows/monitor/{deviceId}/battery`.
+
+Enabling "Enable Monitoring Service" results in sent monitoring messages to the destination receiver in the following format: `/ds4windows/monitor/{deviceId}/{attribute}`. Attributes can be:
+
+- `lx`, `ly`, `rx`, `ry` (byte): Stick positions with the origin at `128`.
+- `l1`, `r1`, `l3`, `r3`, `square`, `cross`, `circle`, `triangle`, `dpadUp`, `dpadDown`, `dpadLeft`, `dpadRight`, `ps`, `options`, `share` (int): Button press states, with `1` for pressed and `0` for not pressed.
+- `l2`, `r2` (byte): Trigger values with `255` as fully depressed.
+
+If "Interpret Monitoring Messages" is enabled, monitoring messages are reformatted internally, to match the receiving API. This allows DS4Windows to send input data to another DS4Windows instance.
+
 # UDP Server
 
 DS4Windows application has a built-in UDP server which various applications (CemuHook, PadTest) can use to read gamepad status and feed gamepad events. By default this is disabled, but if you enable it then you can define optional listen address of the UDP Server and UDP port number. The default address is 127.0.0.1 which allows only local host connections (no remote incoming connections allowed). Other addresses allow remote incoming connections, but use those only if you can trust your network or secure the UDP server and port address using a VPN tunnel (PC or network router vpn tool).
